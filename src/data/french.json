@@ -1,0 +1,2164 @@
+{
+  "id": "french",
+  "name": "French",
+  "nativeName": "Français",
+  "tamilName": "பிரெஞ்சு மொழி",
+  "speechLang": "fr-FR",
+  "scriptLabel": "Latin + Accents (É, È, Ç)",
+  "levelRange": "Zero to Intermediate",
+  "overviewEnglish": "Learn French from absolute zero: master French accent marks and silent final letters first, then progress step by step into vocabulary, all core grammar topics, and sentence building.",
+  "overviewTamil": "பிரெஞ்சு மொழியின் சிறப்பு அழுத்தக் குறிகள் (É, È, Ç) மற்றும் உச்சரிப்பு விதிகளில் இருந்து தொடங்கி சொற்களஞ்சியம், இலக்கணம், வாக்கிய உருவாக்கம் வரை கற்போம்.",
+  "units": [
+    {
+      "id": "fr-unit-1",
+      "stageNumber": 1,
+      "stageName": "Alphabet A–Z & French Accents",
+      "tamilStageName": "எழுத்துக்களும் குறிகளும்",
+      "description": "Learn every French letter from A to Z plus key accents (É, È, Ç) with audio, Tamil sound guides, and writing practice.",
+      "lessons": [
+        {
+          "id": "fr-alpha-1",
+          "unitId": "fr-unit-1",
+          "order": 1,
+          "type": "alphabet",
+          "title": "French Alphabet A – G",
+          "tamilTitle": "பிரெஞ்சு எழுத்துக்கள் A முதல் G வரை",
+          "subtitle": "Learn A, B, C, D, E, F, G one character at a time",
+          "estimatedMinutes": 10,
+          "passScore": 90,
+          "teachingIntroEnglish": "Start the French A–Z alphabet with letters A through G. Pay special attention to soft C before E/I and soft G before E/I.",
+          "teachingIntroTamil": "A முதல் G வரையிலான பிரெஞ்சு எழுத்துக்களை ஒலி, தமிழ் விளக்கம் மற்றும் எழுதும் பயிற்சியுடன் கற்போம்.",
+          "alphabetItems": [
+            {
+              "id": "fr-char-a",
+              "character": "A",
+              "uppercase": "A",
+              "lowercase": "a",
+              "pronunciation": "ah",
+              "phoneticGuide": "IPA: /a/ · Letter name: ah",
+              "audioText": "a",
+              "englishExplanation": "French A makes a bright, open 'ah' sound as in 'ami' (friend).",
+              "tamilExplanation": "பிரெஞ்சு A எப்போதும் தெளிவான 'அ/ஆ' (ah) ஒலியைத் தரும்.",
+              "howToPronounceEnglish": "Open your mouth naturally and say a crisp 'ah'.",
+              "howToPronounceTamil": "வாயைத் திறந்து 'அ' எனத் தெளிவாக ஒலிக்கவும்.",
+              "strokeHint": "Slant up to top center, slant down right, then connect across the middle.",
+              "exampleWord": {
+                "word": "ami",
+                "pronunciation": "ah-MEE",
+                "englishMeaning": "friend",
+                "tamilMeaning": "நண்பர்",
+                "audioText": "ami"
+              }
+            },
+            {
+              "id": "fr-char-b",
+              "character": "B",
+              "uppercase": "B",
+              "lowercase": "b",
+              "pronunciation": "beh / b",
+              "phoneticGuide": "IPA: /b/ · Letter name: bé",
+              "audioText": "bé",
+              "englishExplanation": "French B sounds like English 'b' (bonjour = hello).",
+              "tamilExplanation": "பிரெஞ்சு B ஆங்கில 'b' போலவே 'ப' என ஒலிக்கும்.",
+              "howToPronounceEnglish": "Press both lips together gently and release cleanly.",
+              "howToPronounceTamil": "இரு உதடுகளையும் மூடித் திறந்து 'ப' எனச் சொல்லவும்.",
+              "strokeHint": "Draw vertical line down, then two rounded loops on the right.",
+              "exampleWord": {
+                "word": "bonjour",
+                "pronunciation": "bohn-ZHOOR",
+                "englishMeaning": "hello",
+                "tamilMeaning": "வணக்கம்",
+                "audioText": "bonjour"
+              }
+            },
+            {
+              "id": "fr-char-c",
+              "character": "C",
+              "uppercase": "C",
+              "lowercase": "c",
+              "pronunciation": "k or s",
+              "phoneticGuide": "IPA: /k/ or /s/ · Letter name: cé",
+              "audioText": "cé",
+              "englishExplanation": "Before A, O, U, French C sounds like 'k' (café). Before E, I, Y, it sounds like 's' (merci).",
+              "tamilExplanation": "A, O, U முன் C என்பது 'க' (k) எனவும், E, I, Y முன் 'ஸ' (s) எனவும் ஒலிக்கும்.",
+              "howToPronounceEnglish": "Say 'k' in 'café' and soft 's' in 'merci'.",
+              "howToPronounceTamil": "'café'-இல் 'க' எனவும் 'merci'-இல் 'ஸ' எனவும் ஒலிக்கவும்.",
+              "strokeHint": "Curve cleanly from top right down and around in an open arc.",
+              "exampleWord": {
+                "word": "café",
+                "pronunciation": "kah-FAY",
+                "englishMeaning": "coffee",
+                "tamilMeaning": "காபி",
+                "audioText": "café"
+              }
+            },
+            {
+              "id": "fr-char-d",
+              "character": "D",
+              "uppercase": "D",
+              "lowercase": "d",
+              "pronunciation": "deh / d",
+              "phoneticGuide": "IPA: /d/ · Letter name: dé",
+              "audioText": "dé",
+              "englishExplanation": "French D is a crisp dental 'd' (demain = tomorrow). At the very end of a word, D is usually silent!",
+              "tamilExplanation": "சொல்லின் தொடக்கத்தில் D 'ட/த' போல ஒலிக்கும்; சொல்லின் கடைசியில் வந்தால் பெரும்பாலும் ஒலிக்காது.",
+              "howToPronounceEnglish": "Touch your tongue lightly behind your upper front teeth for 'demain'.",
+              "howToPronounceTamil": "நாக்கு நுனியை மேல் பற்களின் பின் வைத்து 'ட' என ஒலிக்கவும்.",
+              "strokeHint": "Draw straight down, then one large smooth curve from top to bottom.",
+              "exampleWord": {
+                "word": "demain",
+                "pronunciation": "duh-MAHN",
+                "englishMeaning": "tomorrow",
+                "tamilMeaning": "நாளை",
+                "audioText": "demain"
+              }
+            },
+            {
+              "id": "fr-char-e",
+              "character": "E",
+              "uppercase": "E",
+              "lowercase": "e",
+              "pronunciation": "uh / eh",
+              "phoneticGuide": "IPA: /ə/ · Letter name: euh",
+              "audioText": "e",
+              "englishExplanation": "Unaccented E sounds like a soft 'uh' inside words ('je' = zhuh), and at the end of words it is usually silent!",
+              "tamilExplanation": "குறியீடு இல்லாத E நடுவில் மென்மையான 'அ' (uh) போலவும், சொல்லின் முடிவில் மௌனமாகவும் இருக்கும்.",
+              "howToPronounceEnglish": "Relax your lips and make a gentle central 'uh' vowel.",
+              "howToPronounceTamil": "உதடுகளைத் தளர்வாக வைத்து மென்மையாக 'அ' (uh) எனச் சொல்லவும்.",
+              "strokeHint": "Draw vertical line down, then add top, middle, and bottom horizontal bars.",
+              "exampleWord": {
+                "word": "le",
+                "pronunciation": "luh",
+                "englishMeaning": "the (masculine)",
+                "tamilMeaning": "அந்த (ஆண்பால்)",
+                "audioText": "le"
+              }
+            },
+            {
+              "id": "fr-char-f",
+              "character": "F",
+              "uppercase": "F",
+              "lowercase": "f",
+              "pronunciation": "ef / f",
+              "phoneticGuide": "IPA: /f/ · Letter name: effe",
+              "audioText": "effe",
+              "englishExplanation": "French F sounds just like English 'f' (fleur = flower).",
+              "tamilExplanation": "பிரெஞ்சு F ஆங்கில 'f' போலவே 'ஃப' என ஒலிக்கும்.",
+              "howToPronounceEnglish": "Place upper teeth gently on lower lip and exhale cleanly.",
+              "howToPronounceTamil": "மேல் பற்களை கீழ் உதட்டில் வைத்து 'ஃப' என ஒலிக்கவும்.",
+              "strokeHint": "Draw vertical line down, then add top bar and middle bar.",
+              "exampleWord": {
+                "word": "fleur",
+                "pronunciation": "fluhr",
+                "englishMeaning": "flower",
+                "tamilMeaning": "மலர்",
+                "audioText": "fleur"
+              }
+            },
+            {
+              "id": "fr-char-g",
+              "character": "G",
+              "uppercase": "G",
+              "lowercase": "g",
+              "pronunciation": "g or zh",
+              "phoneticGuide": "IPA: /g/ or /ʒ/ · Letter name: gé",
+              "audioText": "gé",
+              "englishExplanation": "Before A, O, U, G is hard 'g' (grand). Before E, I, Y, it makes a soft 'zh' sound (manger).",
+              "tamilExplanation": "A, O, U முன் G 'க' (g) எனவும், E, I, Y முன் 'ழ/ஜ' (zh) எனவும் ஒலிக்கும்.",
+              "howToPronounceEnglish": "Say hard 'g' in 'grand' and soft 'zh' in 'rouge'.",
+              "howToPronounceTamil": "'grand'-இல் 'க' எனவும் 'rouge'-இல் 'ழ' எனவும் ஒலிக்கவும்.",
+              "strokeHint": "Draw a large C curve, then add a short inward bar at the middle.",
+              "exampleWord": {
+                "word": "grand",
+                "pronunciation": "grahn",
+                "englishMeaning": "big / tall",
+                "tamilMeaning": "பெரிய",
+                "audioText": "grand"
+              }
+            }
+          ],
+          "quiz": [
+            {
+              "id": "fr-a1-q1",
+              "type": "sound_to_char",
+              "prompt": "Listen to 'ami' (friend) and choose its starting vowel.",
+              "tamilPrompt": "'ami' (நண்பர்) தொடங்கும் எழுத்தைத் தேர்ந்தெடுக்கவும்.",
+              "audioText": "ami",
+              "options": [
+                "A",
+                "E",
+                "B",
+                "F"
+              ],
+              "correctAnswer": "A",
+              "explanationEnglish": "'Ami' begins with open 'ah' (A).",
+              "explanationTamil": "'Ami' A எழுத்தில் தொடங்குகிறது."
+            },
+            {
+              "id": "fr-a1-q2",
+              "type": "multiple_choice",
+              "prompt": "What sound does French C make before A, O, or U (as in 'café')?",
+              "tamilPrompt": "A, O, U முன் பிரெஞ்சு C எவ்வாறு ஒலிக்கிறது?",
+              "displayTarget": "C",
+              "audioText": "café",
+              "options": [
+                "Hard 'k' sound",
+                "Soft 's' sound",
+                "Silent",
+                "Like 'zh'"
+              ],
+              "correctAnswer": "Hard 'k' sound",
+              "explanationEnglish": "Before A, O, U, C is pronounced 'k' ('café' = kah-FAY).",
+              "explanationTamil": "A, O, U முன் C எப்போதும் 'க' (k) என ஒலிக்கும்."
+            },
+            {
+              "id": "fr-a1-q3",
+              "type": "char_to_sound",
+              "prompt": "How does unaccented E sound in 'le' (the)?",
+              "tamilPrompt": "'le' என்பதில் குறியீடு இல்லாத E எவ்வாறு ஒலிக்கும்?",
+              "displayTarget": "E",
+              "audioText": "le",
+              "options": [
+                "Soft 'uh'",
+                "Hard 'k'",
+                "Like 'f'",
+                "Like 'b'"
+              ],
+              "correctAnswer": "Soft 'uh'",
+              "explanationEnglish": "Unaccented E in 'le' makes a soft central 'uh' sound.",
+              "explanationTamil": "'le' என்பதில் E மென்மையான 'அ' (uh) போல ஒலிக்கும்."
+            },
+            {
+              "id": "fr-a1-q4",
+              "type": "multiple_choice",
+              "prompt": "Which word begins with B and means 'hello'?",
+              "tamilPrompt": "B எழுத்தில் தொடங்கும் 'வணக்கம்' என்ற சொல் எது?",
+              "audioText": "bonjour",
+              "options": [
+                "bonjour",
+                "café",
+                "demain",
+                "fleur"
+              ],
+              "correctAnswer": "bonjour",
+              "explanationEnglish": "'Bonjour' begins with B and means hello / good day.",
+              "explanationTamil": "'Bonjour' என்றால் 'வணக்கம்'."
+            },
+            {
+              "id": "fr-a1-q5",
+              "type": "recognition_writing",
+              "prompt": "Which letter begins 'fleur' (flower)?",
+              "tamilPrompt": "'fleur' (மலர்) தொடங்கும் எழுத்து எது?",
+              "audioText": "fleur",
+              "options": [
+                "F",
+                "D",
+                "G",
+                "C"
+              ],
+              "correctAnswer": "F",
+              "explanationEnglish": "'Fleur' starts with F.",
+              "explanationTamil": "'Fleur' F எழுத்தில் தொடங்குகிறது."
+            }
+          ]
+        },
+        {
+          "id": "fr-alpha-2",
+          "unitId": "fr-unit-1",
+          "order": 2,
+          "type": "alphabet",
+          "title": "French Alphabet H – N",
+          "tamilTitle": "பிரெஞ்சு எழுத்துக்கள் H முதல் N வரை",
+          "subtitle": "Master silent H, soft J (zh), I, K, L, M, and N",
+          "estimatedMinutes": 10,
+          "passScore": 90,
+          "teachingIntroEnglish": "Continue from H to N! Notice that French H is always silent and J makes a gentle 'zh' sound as in 'je'.",
+          "teachingIntroTamil": "H முதல் N வரையிலான எழுத்துக்களைக் கற்போம். H மௌன எழுத்து என்பதையும், J 'ழ' என ஒலிப்பதையும் கவனியுங்கள்.",
+          "alphabetItems": [
+            {
+              "id": "fr-char-h",
+              "character": "H",
+              "uppercase": "H",
+              "lowercase": "h",
+              "pronunciation": "ahsh / silent",
+              "phoneticGuide": "IPA: ∅ · Letter name: ache",
+              "audioText": "hache",
+              "englishExplanation": "French H is ALWAYS silent! Never pronounce an English 'h' breath ('hier' = yehr).",
+              "tamilExplanation": "பிரெஞ்சில் H எப்போதும் மௌன எழுத்தாகும்; எங்கும் ஒலிக்காது.",
+              "howToPronounceEnglish": "Go straight to the vowel right after H without breathing out.",
+              "howToPronounceTamil": "H-ஐ ஒலிக்காமல் அதற்கு அடுத்த உயிரெழுத்தை நேரடியாகச் சொல்லவும்.",
+              "strokeHint": "Draw left vertical line, right vertical line, then connect across the center.",
+              "exampleWord": {
+                "word": "hier",
+                "pronunciation": "yehr",
+                "englishMeaning": "yesterday",
+                "tamilMeaning": "நேற்று",
+                "audioText": "hier"
+              }
+            },
+            {
+              "id": "fr-char-i",
+              "character": "I",
+              "uppercase": "I",
+              "lowercase": "i",
+              "pronunciation": "ee",
+              "phoneticGuide": "IPA: /i/ · Letter name: i",
+              "audioText": "i",
+              "englishExplanation": "French I always sounds like a pure bright 'ee' as in 'livre' (book).",
+              "tamilExplanation": "பிரெஞ்சு I எப்போதும் 'இ/ஈ' (ee) எனத் தெளிவாக ஒலிக்கும்.",
+              "howToPronounceEnglish": "Smile lightly and say a pure 'ee' without gliding.",
+              "howToPronounceTamil": "லேசாகச் சிரித்த நிலையில் 'ஈ' எனத் தெளிவாக ஒலிக்கவும்.",
+              "strokeHint": "Draw vertical line down, optionally adding top and bottom serifs.",
+              "exampleWord": {
+                "word": "ici",
+                "pronunciation": "ee-SEE",
+                "englishMeaning": "here",
+                "tamilMeaning": "இங்கே",
+                "audioText": "ici"
+              }
+            },
+            {
+              "id": "fr-char-j",
+              "character": "J",
+              "uppercase": "J",
+              "lowercase": "j",
+              "pronunciation": "zhee / zh",
+              "phoneticGuide": "IPA: /ʒ/ · Letter name: ji",
+              "audioText": "ji",
+              "englishExplanation": "French J sounds like the soft 's' in English 'measure' or 'treasure' ('je' = I).",
+              "tamilExplanation": "பிரெஞ்சு J என்பது 'measure'-இல் வரும் மென்மையான 'ழ/ஜ' (zh) ஒலி தரும்.",
+              "howToPronounceEnglish": "Keep your tongue back slightly and buzz smoothly like 'zh' instead of hard 'j'.",
+              "howToPronounceTamil": "அழுத்தமான 'ஜ' அல்லாமல் மென்மையான 'ழ' ஒலியைச் சொல்லவும்.",
+              "strokeHint": "Draw straight down and hook smoothly to the left at the bottom.",
+              "exampleWord": {
+                "word": "je",
+                "pronunciation": "zhuh",
+                "englishMeaning": "I",
+                "tamilMeaning": "நான்",
+                "audioText": "je"
+              }
+            },
+            {
+              "id": "fr-char-k",
+              "character": "K",
+              "uppercase": "K",
+              "lowercase": "k",
+              "pronunciation": "kah / k",
+              "phoneticGuide": "IPA: /k/ · Letter name: ka",
+              "audioText": "ka",
+              "englishExplanation": "K appears in international words like 'kilo' and sounds like a crisp 'k'.",
+              "tamilExplanation": "K என்பது 'kilo' போன்ற சொற்களில் 'க' (k) என ஒலிக்கும்.",
+              "howToPronounceEnglish": "Pronounce a clean, light 'k' sound.",
+              "howToPronounceTamil": "மென்மையான 'க' ஒலியுடன் உச்சரிக்கவும்.",
+              "strokeHint": "Draw vertical line down, then add two angled strokes from the center.",
+              "exampleWord": {
+                "word": "kilo",
+                "pronunciation": "kee-LOH",
+                "englishMeaning": "kilogram",
+                "tamilMeaning": "கிலோ",
+                "audioText": "kilo"
+              }
+            },
+            {
+              "id": "fr-char-l",
+              "character": "L",
+              "uppercase": "L",
+              "lowercase": "l",
+              "pronunciation": "el / l",
+              "phoneticGuide": "IPA: /l/ · Letter name: elle",
+              "audioText": "elle",
+              "englishExplanation": "French L sounds like a light, clear 'l' (livre = book).",
+              "tamilExplanation": "பிரெஞ்சு L தெளிவான 'ல' (l) ஒலியைக் கொடுக்கும்.",
+              "howToPronounceEnglish": "Touch your tongue tip behind your upper front teeth.",
+              "howToPronounceTamil": "நாக்கு நுனியை மேல் பற்களின் பின் வைத்து 'ல' என ஒலிக்கவும்.",
+              "strokeHint": "Draw vertical line down, then horizontal line to the right.",
+              "exampleWord": {
+                "word": "livre",
+                "pronunciation": "LEE-vruh",
+                "englishMeaning": "book",
+                "tamilMeaning": "புத்தகம்",
+                "audioText": "livre"
+              }
+            },
+            {
+              "id": "fr-char-m",
+              "character": "M",
+              "uppercase": "M",
+              "lowercase": "m",
+              "pronunciation": "em / m",
+              "phoneticGuide": "IPA: /m/ · Letter name: emme",
+              "audioText": "emme",
+              "englishExplanation": "M sounds like English 'm' at the start of words (maison = house). Note: after a vowel at the end of a syllable, it nasalizes the vowel.",
+              "tamilExplanation": "சொல்லின் தொடக்கத்தில் M என்பது 'ம' என ஒலிக்கும்.",
+              "howToPronounceEnglish": "Close your lips softly for 'm' in 'maison' or 'merci'.",
+              "howToPronounceTamil": "'maison', 'merci' போன்ற சொற்களில் 'ம' என ஒலிக்கவும்.",
+              "strokeHint": "Draw vertical line up, slant to middle, slant up, then vertical down.",
+              "exampleWord": {
+                "word": "maison",
+                "pronunciation": "meh-ZOHN",
+                "englishMeaning": "house",
+                "tamilMeaning": "வீடு",
+                "audioText": "maison"
+              }
+            },
+            {
+              "id": "fr-char-n",
+              "character": "N",
+              "uppercase": "N",
+              "lowercase": "n",
+              "pronunciation": "en / n",
+              "phoneticGuide": "IPA: /n/ · Letter name: enne",
+              "audioText": "enne",
+              "englishExplanation": "At the start of a syllable, N sounds like 'n' (nous = we). At the end of words like 'pain', it creates a nasal vowel instead of a hard 'n'!",
+              "tamilExplanation": "தொடக்கத்தில் N என்பது 'ந' என ஒலிக்கும்; 'pain' போன்ற சொற்களின் முடிவில் மூக்கொலியாக மாறும்.",
+              "howToPronounceEnglish": "Say clear 'n' in 'nous', and nasalize gently without touching your tongue tip in 'pain'.",
+              "howToPronounceTamil": "'nous' என்பதில் தெளிவான 'ந' என ஒலிக்கவும்.",
+              "strokeHint": "Draw vertical up, slant diagonally down right, then vertical up.",
+              "exampleWord": {
+                "word": "nous",
+                "pronunciation": "noo",
+                "englishMeaning": "we",
+                "tamilMeaning": "நாங்கள்",
+                "audioText": "nous"
+              }
+            }
+          ],
+          "quiz": [
+            {
+              "id": "fr-a2-q1",
+              "type": "multiple_choice",
+              "prompt": "How is H pronounced in French words like 'hier' (yesterday)?",
+              "tamilPrompt": "'hier' என்ற சொல்லில் H எவ்வாறு ஒலிக்கும்?",
+              "displayTarget": "H",
+              "audioText": "hier",
+              "options": [
+                "Always silent",
+                "Strong breathy 'h'",
+                "Like 'k'",
+                "Like 'l'"
+              ],
+              "correctAnswer": "Always silent",
+              "explanationEnglish": "French H is never aspirated; it is always silent.",
+              "explanationTamil": "பிரெஞ்சில் H எப்போதும் ஒலிக்காமல் மௌனமாக இருக்கும்."
+            },
+            {
+              "id": "fr-a2-q2",
+              "type": "char_to_sound",
+              "prompt": "What sound does J make in 'je' (I)?",
+              "tamilPrompt": "'je' (நான்) என்பதில் J எவ்வாறு ஒலிக்கிறது?",
+              "displayTarget": "J",
+              "audioText": "je",
+              "options": [
+                "Soft 'zh' (as in measure)",
+                "Hard 'j' as in jam",
+                "Like 'm'",
+                "Silent"
+              ],
+              "correctAnswer": "Soft 'zh' (as in measure)",
+              "explanationEnglish": "French J sounds like 'zh' ('je' = zhuh).",
+              "explanationTamil": "பிரெஞ்சு J மென்மையான 'ழ' (zh) போல ஒலிக்கும்."
+            },
+            {
+              "id": "fr-a2-q3",
+              "type": "sound_to_char",
+              "prompt": "Listen to 'ici' (here) and choose the repeating vowel.",
+              "tamilPrompt": "'ici' (இங்கே) சொல்லில் வரும் உயிரெழுத்து எது?",
+              "audioText": "ici",
+              "options": [
+                "I",
+                "H",
+                "L",
+                "N"
+              ],
+              "correctAnswer": "I",
+              "explanationEnglish": "French I makes a pure 'ee' sound ('ici' = ee-SEE).",
+              "explanationTamil": "I எப்போதும் 'ஈ' என ஒலிக்கும்."
+            },
+            {
+              "id": "fr-a2-q4",
+              "type": "multiple_choice",
+              "prompt": "Which word starts with M and means 'house'?",
+              "tamilPrompt": "M எழுத்தில் தொடங்கும் 'வீடு' என்ற சொல் எது?",
+              "audioText": "maison",
+              "options": [
+                "maison",
+                "livre",
+                "nous",
+                "kilo"
+              ],
+              "correctAnswer": "maison",
+              "explanationEnglish": "'Maison' begins with M and means house.",
+              "explanationTamil": "'Maison' என்றால் 'வீடு'."
+            },
+            {
+              "id": "fr-a2-q5",
+              "type": "recognition_writing",
+              "prompt": "Which letter begins 'livre' (book)?",
+              "tamilPrompt": "'livre' (புத்தகம்) தொடங்கும் எழுத்து எது?",
+              "audioText": "livre",
+              "options": [
+                "L",
+                "M",
+                "K",
+                "J"
+              ],
+              "correctAnswer": "L",
+              "explanationEnglish": "'Livre' starts with L.",
+              "explanationTamil": "'Livre' L எழுத்தில் தொடங்குகிறது."
+            }
+          ]
+        },
+        {
+          "id": "fr-alpha-3",
+          "unitId": "fr-unit-1",
+          "order": 3,
+          "type": "alphabet",
+          "title": "French Alphabet O – T",
+          "tamilTitle": "பிரெஞ்சு எழுத்துக்கள் O முதல் T வரை",
+          "subtitle": "Learn O, P, Q, throaty French R, S, and T",
+          "estimatedMinutes": 9,
+          "passScore": 90,
+          "teachingIntroEnglish": "Practice O through T—including the signature French throaty R and when single S sounds like Z between vowels.",
+          "teachingIntroTamil": "O முதல் T வரையிலான எழுத்துக்களைக் கற்போம். பிரெஞ்சு R ஒலியையும் S விதியையும் கவனியுங்கள்.",
+          "alphabetItems": [
+            {
+              "id": "fr-char-o",
+              "character": "O",
+              "uppercase": "O",
+              "lowercase": "o",
+              "pronunciation": "oh",
+              "phoneticGuide": "IPA: /o/ or /ɔ/ · Letter name: o",
+              "audioText": "o",
+              "englishExplanation": "French O makes a clean rounded 'oh' sound (pomme, moto).",
+              "tamilExplanation": "பிரெஞ்சு O வட்டமான 'ஒ/ஓ' ஒலியைத் தரும்.",
+              "howToPronounceEnglish": "Round your lips neatly into a small circle and say 'oh'.",
+              "howToPronounceTamil": "உதடுகளை வட்டமாக்கி 'ஓ' எனச் சொல்லவும்.",
+              "strokeHint": "Draw one smooth closed oval counter-clockwise from the top.",
+              "exampleWord": {
+                "word": "orange",
+                "pronunciation": "oh-RAHNZH",
+                "englishMeaning": "orange",
+                "tamilMeaning": "ஆரஞ்சு",
+                "audioText": "orange"
+              }
+            },
+            {
+              "id": "fr-char-p",
+              "character": "P",
+              "uppercase": "P",
+              "lowercase": "p",
+              "pronunciation": "peh / p",
+              "phoneticGuide": "IPA: /p/ · Letter name: pé",
+              "audioText": "pé",
+              "englishExplanation": "French P is light without a strong puff of air (pain = bread). Silent at the end of many words like 'beaucoup'.",
+              "tamilExplanation": "பிரெஞ்சு P மென்மையான 'ப' (p) ஒலி கொண்டது.",
+              "howToPronounceEnglish": "Press lips lightly and release gently without blowing air.",
+              "howToPronounceTamil": "உதடுகளை மென்மையாக மூடித் திறந்து 'ப' என ஒலிக்கவும்.",
+              "strokeHint": "Draw vertical line down, then add one upper loop on the right.",
+              "exampleWord": {
+                "word": "pain",
+                "pronunciation": "pahn",
+                "englishMeaning": "bread",
+                "tamilMeaning": "ரொட்டி",
+                "audioText": "pain"
+              }
+            },
+            {
+              "id": "fr-char-q",
+              "character": "Q",
+              "uppercase": "Q",
+              "lowercase": "q",
+              "pronunciation": "kew / k",
+              "phoneticGuide": "IPA: /k/ · Letter name: qu",
+              "audioText": "qu",
+              "englishExplanation": "Almost always written 'qu', where the 'u' is silent and the pair sounds like a crisp 'k' (quatre = 4).",
+              "tamilExplanation": "பிரெஞ்சில் 'qu' என வரும்போது 'u' ஒலிக்காமல் 'க' (k) என ஒலிக்கும்.",
+              "howToPronounceEnglish": "Pronounce 'qu' purely as 'k' without a 'w' glide.",
+              "howToPronounceTamil": "'u' ஒலியைத் தவிர்த்துத் தெளிவான 'க' என ஒலிக்கவும்.",
+              "strokeHint": "Draw a full oval O, then add a short tail at bottom right.",
+              "exampleWord": {
+                "word": "quatre",
+                "pronunciation": "KAH-truh",
+                "englishMeaning": "four",
+                "tamilMeaning": "நான்கு",
+                "audioText": "quatre"
+              }
+            },
+            {
+              "id": "fr-char-r",
+              "character": "R",
+              "uppercase": "R",
+              "lowercase": "r",
+              "pronunciation": "ehr / throaty r",
+              "phoneticGuide": "IPA: /ʁ/ · Letter name: erre",
+              "audioText": "erre",
+              "englishExplanation": "French R is articulated gently in the back of the throat (rouge = red, merci = thank you).",
+              "tamilExplanation": "பிரெஞ்சு R தொண்டையின் பின்பகுதியில் மென்மையாக ஒலிக்கும் தனித்துவமான 'ர' ஒலியாகும்.",
+              "howToPronounceEnglish": "Keep your tongue tip down and breathe softly past the back of your tongue.",
+              "howToPronounceTamil": "நாக்கு நுனியைக் கீழே வைத்துத் தொண்டையிலிருந்து மென்மையாக 'ர' ஒலியை எழுப்பவும்.",
+              "strokeHint": "Draw vertical line down, add top loop, then slant leg down right.",
+              "exampleWord": {
+                "word": "rouge",
+                "pronunciation": "roozh",
+                "englishMeaning": "red",
+                "tamilMeaning": "சிவப்பு",
+                "audioText": "rouge"
+              }
+            },
+            {
+              "id": "fr-char-s",
+              "character": "S",
+              "uppercase": "S",
+              "lowercase": "s",
+              "pronunciation": "es / s or z",
+              "phoneticGuide": "IPA: /s/ or /z/ · Letter name: esse",
+              "audioText": "esse",
+              "englishExplanation": "At the start of a word (salut), S sounds like 's'. A single S between two vowels sounds like 'z' (maison). Final S is usually silent!",
+              "tamilExplanation": "தொடக்கத்தில் S 'ஸ' (s) எனவும், இரு உயிரெழுத்துகளுக்கு இடையே 'z' எனவும் ஒலிக்கும். இறுதி S பொதுவாக ஒலிக்காது.",
+              "howToPronounceEnglish": "Say crisp 's' in 'salut' and buzzing 'z' in 'maison'.",
+              "howToPronounceTamil": "'salut'-இல் 'ஸ' எனவும் 'maison'-இல் 'z' எனவும் ஒலிக்கவும்.",
+              "strokeHint": "Curve left at top, sweep diagonally, and curve back left at bottom.",
+              "exampleWord": {
+                "word": "salut",
+                "pronunciation": "sah-LEW",
+                "englishMeaning": "hi",
+                "tamilMeaning": "வணக்கம்",
+                "audioText": "salut"
+              }
+            },
+            {
+              "id": "fr-char-t",
+              "character": "T",
+              "uppercase": "T",
+              "lowercase": "t",
+              "pronunciation": "teh / t",
+              "phoneticGuide": "IPA: /t/ · Letter name: té",
+              "audioText": "té",
+              "englishExplanation": "French T is clean and dental (tu = you). At the end of a word (salut, chat), T is silent!",
+              "tamilExplanation": "சொல்லின் தொடக்கத்தில் T மென்மையான 'த/ட' போல ஒலிக்கும்; சொல்லின் முடிவில் பொதுவாக மௌனமாகும்.",
+              "howToPronounceEnglish": "Touch tongue tip behind upper front teeth with zero puff of air.",
+              "howToPronounceTamil": "நாக்கு நுனியை மேல் பற்களின் பின் வைத்துக் காற்றின்றி ஒலிக்கவும்.",
+              "strokeHint": "Draw top horizontal line, then vertical line straight down from middle.",
+              "exampleWord": {
+                "word": "tu",
+                "pronunciation": "tew",
+                "englishMeaning": "you (informal)",
+                "tamilMeaning": "நீ",
+                "audioText": "tu"
+              }
+            }
+          ],
+          "quiz": [
+            {
+              "id": "fr-a3-q1",
+              "type": "multiple_choice",
+              "prompt": "Where is French R articulated (as in 'rouge')?",
+              "tamilPrompt": "பிரெஞ்சு R ('rouge') எங்கிருந்து ஒலிக்கப்படுகிறது?",
+              "displayTarget": "R",
+              "audioText": "rouge",
+              "options": [
+                "Gently in the back of the throat",
+                "At the tip of the lips",
+                "Completely silent",
+                "Like 'p'"
+              ],
+              "correctAnswer": "Gently in the back of the throat",
+              "explanationEnglish": "French R is pronounced gently in the back of the throat.",
+              "explanationTamil": "பிரெஞ்சு R தொண்டையின் பின்பகுதியில் மென்மையாக ஒலிக்கும்."
+            },
+            {
+              "id": "fr-a3-q2",
+              "type": "multiple_choice",
+              "prompt": "In 'quatre' (four), how does 'qu' sound?",
+              "tamilPrompt": "'quatre' என்பதில் 'qu' எவ்வாறு ஒலிக்கும்?",
+              "displayTarget": "Q",
+              "audioText": "quatre",
+              "options": [
+                "Clean 'k' (u is silent)",
+                "Like 'kw'",
+                "Like 't'",
+                "Silent"
+              ],
+              "correctAnswer": "Clean 'k' (u is silent)",
+              "explanationEnglish": "In French 'qu', the 'u' is silent so it sounds like 'k'.",
+              "explanationTamil": "பிரெஞ்சில் 'qu' என்பது 'u' ஒலிக்காமல் 'க' என ஒலிக்கும்."
+            },
+            {
+              "id": "fr-a3-q3",
+              "type": "sound_to_char",
+              "prompt": "Listen to 'pain' (bread) and pick its starting letter.",
+              "tamilPrompt": "'pain' (ரொட்டி) தொடங்கும் எழுத்தைத் தேர்ந்தெடுக்கவும்.",
+              "audioText": "pain",
+              "options": [
+                "P",
+                "O",
+                "S",
+                "T"
+              ],
+              "correctAnswer": "P",
+              "explanationEnglish": "'Pain' starts with soft P.",
+              "explanationTamil": "'Pain' P எழுத்தில் தொடங்குகிறது."
+            },
+            {
+              "id": "fr-a3-q4",
+              "type": "multiple_choice",
+              "prompt": "Which word starts with T and means 'you (informal)'?",
+              "tamilPrompt": "T எழுத்தில் தொடங்கும் 'நீ' என்ற சொல் எது?",
+              "audioText": "tu",
+              "options": [
+                "tu",
+                "salut",
+                "rouge",
+                "orange"
+              ],
+              "correctAnswer": "tu",
+              "explanationEnglish": "'Tu' begins with T and means informal 'you'.",
+              "explanationTamil": "'Tu' என்றால் 'நீ'."
+            },
+            {
+              "id": "fr-a3-q5",
+              "type": "recognition_writing",
+              "prompt": "What sound does a single S make between two vowels (as in 'maison')?",
+              "tamilPrompt": "இரு உயிரெழுத்துகளுக்கு நடுவில் ஒற்றை S ('maison') எவ்வாறு ஒலிக்கும்?",
+              "audioText": "maison",
+              "options": [
+                "Like 'z'",
+                "Like 'k'",
+                "Silent",
+                "Like 'p'"
+              ],
+              "correctAnswer": "Like 'z'",
+              "explanationEnglish": "A single S between two vowels always sounds like 'z' (meh-ZOHN).",
+              "explanationTamil": "இரு உயிரெழுத்துகளுக்கு இடையே ஒற்றை S 'z' போல ஒலிக்கும்."
+            }
+          ]
+        },
+        {
+          "id": "fr-alpha-4",
+          "unitId": "fr-unit-1",
+          "order": 4,
+          "type": "alphabet",
+          "title": "French Alphabet U – Z",
+          "tamilTitle": "பிரெஞ்சு எழுத்துக்கள் U முதல் Z வரை",
+          "subtitle": "Complete A–Z with rounded French U, V, W, X, Y, and Z",
+          "estimatedMinutes": 9,
+          "passScore": 90,
+          "teachingIntroEnglish": "Finish the full French A–Z alphabet from U to Z! Practice the rounded French U sound in 'lune' along with V, W, X, Y, Z.",
+          "teachingIntroTamil": "U முதல் Z வரையிலான எழுத்துக்களைக் கற்று பிரெஞ்சு A–Z அகரவரிசையை நிறைவு செய்வோம்!",
+          "alphabetItems": [
+            {
+              "id": "fr-char-u",
+              "character": "U",
+              "uppercase": "U",
+              "lowercase": "u",
+              "pronunciation": "ew",
+              "phoneticGuide": "/y/ rounded 'ee'",
+              "audioText": "u",
+              "englishExplanation": "French U is unique: shape your lips to say 'oo' while trying to say 'ee' with your tongue.",
+              "tamilExplanation": "உதடுகளை 'உ' போலக் குவித்து, உள்ளே 'இ' என்று ஒலித்தால் பிரெஞ்சு U கிடைக்கும்.",
+              "howToPronounceEnglish": "Say 'ee' and keep your tongue there—now pucker your lips into a small 'oo' circle.",
+              "howToPronounceTamil": "'இ' சொல்லும் நிலையில் நாக்கை வைத்து, உதடுகளை 'உ' போல வட்டமாக்கவும்.",
+              "strokeHint": "Vertical stroke down on left, smooth bottom U-turn, vertical stroke up on right.",
+              "exampleWord": {
+                "word": "lune",
+                "pronunciation": "lewn",
+                "englishMeaning": "moon",
+                "tamilMeaning": "நிலவு",
+                "audioText": "lune"
+              }
+            },
+            {
+              "id": "fr-char-v",
+              "character": "V",
+              "uppercase": "V",
+              "lowercase": "v",
+              "pronunciation": "veh / v",
+              "phoneticGuide": "IPA: /v/ · Letter name: vé",
+              "audioText": "vé",
+              "englishExplanation": "French V vibrates clearly between your upper teeth and lower lip, just like English 'v' (vous = you formal).",
+              "tamilExplanation": "பிரெஞ்சு V மேல் பற்களுக்கும் கீழ் உதட்டிற்கும் இடையே அதிர்வுடன் 'வ' (v) என ஒலிக்கும்.",
+              "howToPronounceEnglish": "Place upper teeth lightly on lower lip and voice the 'v' sound.",
+              "howToPronounceTamil": "மேல் பற்களைக் கீழ் உதட்டில் வைத்து அதிர்வுடன் 'வ' எனச் சொல்லவும்.",
+              "strokeHint": "Slant diagonally down to bottom center, then slant diagonally up right.",
+              "exampleWord": {
+                "word": "vous",
+                "pronunciation": "voo",
+                "englishMeaning": "you (formal / plural)",
+                "tamilMeaning": "நீங்கள்",
+                "audioText": "vous"
+              }
+            },
+            {
+              "id": "fr-char-w",
+              "character": "W",
+              "uppercase": "W",
+              "lowercase": "w",
+              "pronunciation": "doo-bluh-veh / w or v",
+              "phoneticGuide": "IPA: /w/ or /v/ · Letter name: double vé",
+              "audioText": "double vé",
+              "englishExplanation": "W appears in loanwords like 'week-end' (sounds like 'w') or 'wagon' (sounds like 'v').",
+              "tamilExplanation": "W என்பது 'week-end' போன்ற கடன் சொற்களில் 'வ' என ஒலிக்கும்.",
+              "howToPronounceEnglish": "Pronounce like 'w' in week-end.",
+              "howToPronounceTamil": "'week-end' என்பதில் ஆங்கில 'w' போல ஒலிக்கவும்.",
+              "strokeHint": "Draw four connected diagonal strokes: down, up, down, up.",
+              "exampleWord": {
+                "word": "week-end",
+                "pronunciation": "wee-KEND",
+                "englishMeaning": "weekend",
+                "tamilMeaning": "வார இறுதி",
+                "audioText": "week-end"
+              }
+            },
+            {
+              "id": "fr-char-x",
+              "character": "X",
+              "uppercase": "X",
+              "lowercase": "x",
+              "pronunciation": "eeks / ks",
+              "phoneticGuide": "IPA: /ks/ · Letter name: ix",
+              "audioText": "ixe",
+              "englishExplanation": "X sounds like 'ks' in 'taxi' or 'gz' in 'exemple'. At the end of plurals like 'deux', it is silent.",
+              "tamilExplanation": "X என்பது 'taxi'-இல் 'க்ஸ்' (ks) என ஒலிக்கும்; சொல்லின் முடிவில் பெரும்பாலும் ஒலிக்காது.",
+              "howToPronounceEnglish": "Say crisp 'k + s' in 'taxi'.",
+              "howToPronounceTamil": "'taxi' என்பதில் 'க் + ஸ்' என ஒலிக்கவும்.",
+              "strokeHint": "Cross two diagonal lines smoothly at the center.",
+              "exampleWord": {
+                "word": "taxi",
+                "pronunciation": "tahk-SEE",
+                "englishMeaning": "taxi",
+                "tamilMeaning": "வாடகை கார்",
+                "audioText": "taxi"
+              }
+            },
+            {
+              "id": "fr-char-y",
+              "character": "Y",
+              "uppercase": "Y",
+              "lowercase": "y",
+              "pronunciation": "ee-grek / y or ee",
+              "phoneticGuide": "IPA: /j/ or /i/ · Letter name: i grec",
+              "audioText": "i grec",
+              "englishExplanation": "Before a vowel (yeux = eyes), Y sounds like 'y' in yes. Between consonants (style), it sounds like 'ee'.",
+              "tamilExplanation": "உயிரெழுத்துக்கு முன் Y 'ய' எனவும், மெய்யெழுத்துகளுக்கு இடையே 'ஈ' எனவும் ஒலிக்கும்.",
+              "howToPronounceEnglish": "Glide gently from 'y' in 'yeux'.",
+              "howToPronounceTamil": "'yeux' என்பதில் 'ய' எனத் தொடங்கி ஒலிக்கவும்.",
+              "strokeHint": "Draw two short angled top strokes meeting at center, then vertical down.",
+              "exampleWord": {
+                "word": "yeux",
+                "pronunciation": "yuh",
+                "englishMeaning": "eyes",
+                "tamilMeaning": "கண்கள்",
+                "audioText": "yeux"
+              }
+            },
+            {
+              "id": "fr-char-z",
+              "character": "Z",
+              "uppercase": "Z",
+              "lowercase": "z",
+              "pronunciation": "zed / z",
+              "phoneticGuide": "IPA: /z/ · Letter name: zède",
+              "audioText": "zède",
+              "englishExplanation": "Z makes a buzzing 'z' sound at the start of words like 'zéro' (zero). At the end of words (parlez), Z is silent!",
+              "tamilExplanation": "தொடக்கத்தில் Z அதிர்வுடன் 'z' (zéro) என ஒலிக்கும்; இறுதியில் வந்தால் (parlez) ஒலிக்காது.",
+              "howToPronounceEnglish": "Buzz your vocal cords cleanly with tongue behind your upper teeth.",
+              "howToPronounceTamil": "அதிர்வுடன் 'zéro' என உச்சரிக்கவும்.",
+              "strokeHint": "Draw top horizontal line, diagonal down-left, then bottom horizontal right.",
+              "exampleWord": {
+                "word": "zéro",
+                "pronunciation": "zay-ROH",
+                "englishMeaning": "zero",
+                "tamilMeaning": "பூஜ்யம்",
+                "audioText": "zéro"
+              }
+            }
+          ],
+          "quiz": [
+            {
+              "id": "fr-a4-q1",
+              "type": "char_to_sound",
+              "prompt": "How do you shape your mouth for French U in 'lune'?",
+              "tamilPrompt": "'lune' சொல்லில் உள்ள U எழுத்தை எப்படி ஒலிக்க வேண்டும்?",
+              "displayTarget": "U",
+              "audioText": "lune",
+              "options": [
+                "Say 'ee' with lips rounded like 'oo'",
+                "Say 'uh'",
+                "Like English 'yoo'",
+                "Silent"
+              ],
+              "correctAnswer": "Say 'ee' with lips rounded like 'oo'",
+              "explanationEnglish": "French U combines an 'ee' tongue position with tightly rounded 'oo' lips.",
+              "explanationTamil": "'ஈ' சொல்லும் நாக்கு நிலையோடு உதடுகளை 'ஊ' போல வட்டமாக்க வேண்டும்."
+            },
+            {
+              "id": "fr-a4-q2",
+              "type": "sound_to_char",
+              "prompt": "Listen to 'vous' (you) and choose its starting letter.",
+              "tamilPrompt": "'vous' (நீங்கள்) தொடங்கும் எழுத்தைத் தேர்ந்தெடுக்கவும்.",
+              "audioText": "vous",
+              "options": [
+                "V",
+                "W",
+                "Z",
+                "Y"
+              ],
+              "correctAnswer": "V",
+              "explanationEnglish": "'Vous' starts with a clear vibrating V.",
+              "explanationTamil": "'Vous' V எழுத்தில் தொடங்குகிறது."
+            },
+            {
+              "id": "fr-a4-q3",
+              "type": "multiple_choice",
+              "prompt": "Which word starts with Z and means 'zero'?",
+              "tamilPrompt": "Z எழுத்தில் தொடங்கும் 'பூஜ்யம்' என்ற சொல் எது?",
+              "audioText": "zéro",
+              "options": [
+                "zéro",
+                "yeux",
+                "taxi",
+                "lune"
+              ],
+              "correctAnswer": "zéro",
+              "explanationEnglish": "'Zéro' starts with a buzzing Z.",
+              "explanationTamil": "'Zéro' என்றால் 'பூஜ்யம்'."
+            },
+            {
+              "id": "fr-a4-q4",
+              "type": "multiple_choice",
+              "prompt": "What does 'yeux' mean (starting with Y)?",
+              "tamilPrompt": "Y எழுத்தில் தொடங்கும் 'yeux' என்பதன் பொருள் என்ன?",
+              "displayTarget": "Y",
+              "audioText": "yeux",
+              "options": [
+                "eyes",
+                "weekend",
+                "moon",
+                "taxi"
+              ],
+              "correctAnswer": "eyes",
+              "explanationEnglish": "'Yeux' means eyes.",
+              "explanationTamil": "'Yeux' என்றால் 'கண்கள்'."
+            },
+            {
+              "id": "fr-a4-q5",
+              "type": "recognition_writing",
+              "prompt": "How is X pronounced in 'taxi'?",
+              "tamilPrompt": "'taxi' என்பதில் X எவ்வாறு ஒலிக்கும்?",
+              "audioText": "taxi",
+              "options": [
+                "'ks'",
+                "'oo'",
+                "'z'",
+                "Silent"
+              ],
+              "correctAnswer": "'ks'",
+              "explanationEnglish": "X sounds like 'ks' in 'taxi'.",
+              "explanationTamil": "'taxi'-இல் X என்பது 'க்ஸ்' என ஒலிக்கும்."
+            }
+          ]
+        },
+        {
+          "id": "fr-alpha-5",
+          "unitId": "fr-unit-1",
+          "order": 5,
+          "type": "alphabet",
+          "title": "French Accents: É, È & Ç",
+          "tamilTitle": "பிரெஞ்சு சிறப்புக் குறியீடுகள்: É, È & Ç",
+          "subtitle": "Master essential French accent marks that change vowel & C sounds",
+          "estimatedMinutes": 7,
+          "passScore": 90,
+          "teachingIntroEnglish": "Now that you know all A–Z letters, learn the three essential French accent marks: É (ay), È (eh), and Ç (soft s).",
+          "teachingIntroTamil": "A–Z எழுத்துக்களுக்குப் பிறகு பிரெஞ்சில் மிக முக்கியமான É, È, Ç சிறப்பு எழுத்துக்களைக் கற்போம்.",
+          "alphabetItems": [
+            {
+              "id": "fr-char-e-acute",
+              "character": "É",
+              "uppercase": "É",
+              "lowercase": "é",
+              "pronunciation": "ay",
+              "phoneticGuide": "/e/ as in 'say' (short, no glide)",
+              "audioText": "é",
+              "englishExplanation": "E with an acute accent (accent aigu) pointing up-right sounds like 'ay' in 'café'.",
+              "tamilExplanation": "வலது மேல் நோக்கிய சாய்வுக் குறி (é) 'ஏ' போலத் தெளிவாக ஒலிக்கும்.",
+              "howToPronounceEnglish": "Keep your tongue high and say a crisp 'ay' without trailing off into 'ee'.",
+              "howToPronounceTamil": "நாக்கை சற்று உயர்த்தித் தமிழ் 'ஏ' போல சுத்தமாக ஒலிக்கவும்.",
+              "strokeHint": "Write E, then draw a small upward-right slash above the top bar.",
+              "exampleWord": {
+                "word": "café",
+                "pronunciation": "ka-fay",
+                "englishMeaning": "coffee",
+                "tamilMeaning": "காபி",
+                "audioText": "café"
+              }
+            },
+            {
+              "id": "fr-char-e-grave",
+              "character": "È",
+              "uppercase": "È",
+              "lowercase": "è",
+              "pronunciation": "eh",
+              "phoneticGuide": "/ɛ/ as in 'bed'",
+              "audioText": "è",
+              "englishExplanation": "E with a grave accent (accent grave) pointing down-right opens the mouth for 'eh' as in 'bed'.",
+              "tamilExplanation": "இடது மேல் இருந்து கீழ் நோக்கிய சாய்வுக் குறி (è) 'எ' எனத் திறந்த ஒலியைக் கொடுக்கும்.",
+              "howToPronounceEnglish": "Drop your jaw slightly wider than for é and say 'eh'.",
+              "howToPronounceTamil": "தாடையை சற்றுத் தாழ்த்தி 'எ' எனத் தெளிவாக ஒலிக்கவும்.",
+              "strokeHint": "Write E, then draw a small downward-right slash above the top.",
+              "exampleWord": {
+                "word": "père",
+                "pronunciation": "pehr",
+                "englishMeaning": "father",
+                "tamilMeaning": "தந்தை",
+                "audioText": "père"
+              }
+            },
+            {
+              "id": "fr-char-cedilla",
+              "character": "Ç",
+              "uppercase": "Ç",
+              "lowercase": "ç",
+              "pronunciation": "s",
+              "phoneticGuide": "/s/ soft 's' sound",
+              "audioText": "c cédille",
+              "englishExplanation": "Normally C before a, o, or u sounds like 'k'. Adding the little hook underneath (cédille) softens it to 's'!",
+              "tamilExplanation": "C எழுத்தின் கீழ் உள்ள சிறிய கொக்கி (ç), 'க்' ஒலியை மென்மையான 'ஸ்' ஒலியாக மாற்றுகிறது.",
+              "howToPronounceEnglish": "Pronounce Ç exactly like a clean 's' in 'sun'.",
+              "howToPronounceTamil": "'ஸ்' என்று மென்மையாக ஒலிக்கவும் ('garçon' = கார்சோன்).",
+              "strokeHint": "Draw a standard C, then add a small '5'-shaped tail hanging beneath the bottom curve.",
+              "exampleWord": {
+                "word": "garçon",
+                "pronunciation": "gar-sohn",
+                "englishMeaning": "boy / waiter",
+                "tamilMeaning": "சிறுவன்",
+                "audioText": "garçon"
+              }
+            }
+          ],
+          "quiz": [
+            {
+              "id": "fr-a5-q1",
+              "type": "char_to_sound",
+              "prompt": "What sound does É (E-acute) make in 'café'?",
+              "tamilPrompt": "'café' சொல்லில் உள்ள É எவ்வாறு ஒலிக்கும்?",
+              "displayTarget": "É",
+              "audioText": "café",
+              "options": [
+                "'ay' (as in say)",
+                "'eh' (as in bed)",
+                "Silent",
+                "'oo'"
+              ],
+              "correctAnswer": "'ay' (as in say)",
+              "explanationEnglish": "É always makes the bright 'ay' sound ('café' = kah-FAY).",
+              "explanationTamil": "É எப்போதும் 'ஏ' (ay) போல ஒலிக்கும்."
+            },
+            {
+              "id": "fr-a5-q2",
+              "type": "char_to_sound",
+              "prompt": "What sound does Ç (C-cedilla) make in 'garçon'?",
+              "tamilPrompt": "'garçon' சொல்லில் உள்ள Ç எவ்வாறு ஒலிக்கும்?",
+              "displayTarget": "Ç",
+              "audioText": "garçon",
+              "options": [
+                "Soft 's' (as in sun)",
+                "Hard 'k'",
+                "Like 'zh'",
+                "Silent"
+              ],
+              "correctAnswer": "Soft 's' (as in sun)",
+              "explanationEnglish": "The cedilla hook under C keeps it soft like 's' even before A, O, or U.",
+              "explanationTamil": "Ç எப்போதும் மென்மையான 'ஸ' (s) ஒலியைத் தரும்."
+            },
+            {
+              "id": "fr-a5-q3",
+              "type": "sound_to_char",
+              "prompt": "Listen to 'père' (father) and identify the accented vowel.",
+              "tamilPrompt": "'père' (தந்தை) சொல்லில் வரும் குறியீட்டு உயிரெழுத்து எது?",
+              "audioText": "père",
+              "options": [
+                "È",
+                "É",
+                "Ç",
+                "U"
+              ],
+              "correctAnswer": "È",
+              "explanationEnglish": "'Père' uses È (grave accent), making an open 'eh' sound.",
+              "explanationTamil": "'Père' என்பதில் È (eh) எழுத்து உள்ளது."
+            },
+            {
+              "id": "fr-a5-q4",
+              "type": "recognition_writing",
+              "prompt": "Which word contains Ç and means 'boy'?",
+              "tamilPrompt": "Ç எழுத்தைக் கொண்ட 'சிறுவன்' என்ற பிரெஞ்சுச் சொல் எது?",
+              "audioText": "garçon",
+              "options": [
+                "garçon (boy)",
+                "café (coffee)",
+                "père (father)",
+                "lune (moon)"
+              ],
+              "correctAnswer": "garçon (boy)",
+              "explanationEnglish": "'Garçon' uses Ç for the 's' sound before O.",
+              "explanationTamil": "'Garçon' (சிறுவன்) என்பதில் Ç உள்ளது."
+            }
+          ]
+        },
+        {
+          "id": "fr-alpha-exam",
+          "unitId": "fr-unit-1",
+          "order": 6,
+          "type": "topic_exam",
+          "title": "French Alphabet A–Z & Accents Exam",
+          "tamilTitle": "பிரெஞ்சு எழுத்துத் திறன் தேர்வு",
+          "subtitle": "Level 1 Assessment · Full French A–Z + É, È, Ç (Pass with 90%+ to unlock Vocabulary)",
+          "estimatedMinutes": 5,
+          "passScore": 90,
+          "teachingIntroEnglish": "Verify your mastery of French accent marks and sounds before moving to Vocabulary.",
+          "teachingIntroTamil": "பிரெஞ்சு குறிகள் மற்றும் ஒலிகளில் உங்கள் புரிதலைச் சோதிக்கும் தேர்வு.",
+          "quiz": [
+            {
+              "id": "fr-ae-q1",
+              "type": "sound_to_char",
+              "prompt": "Listen to 'père' (father) and identify the accented vowel inside it.",
+              "tamilPrompt": "'père' ஒலியைக் கேட்டு அதில் உள்ள சிறப்பு உயிரெழுத்தைத் தேர்ந்தெடுக்கவும்.",
+              "audioText": "père",
+              "options": [
+                "È",
+                "É",
+                "Ç",
+                "U"
+              ],
+              "correctAnswer": "È",
+              "explanationEnglish": "'Père' uses è for the open 'eh' sound.",
+              "explanationTamil": "'père' சொல்லில் 'எ' ஒலிக்காக È பயன்படுகிறது."
+            },
+            {
+              "id": "fr-ae-q2",
+              "type": "multiple_choice",
+              "prompt": "Which word uses the soft 's' cedilla character?",
+              "tamilPrompt": "'ஸ்' ஒலி தரும் Ç எழுத்து உள்ள சொல் எது?",
+              "options": [
+                "garçon",
+                "café",
+                "père",
+                "lune"
+              ],
+              "correctAnswer": "garçon",
+              "explanationEnglish": "'Garçon' uses ç so the c sounds like 's' before 'o'.",
+              "explanationTamil": "'garçon' என்ற சொல்லில் Ç உள்ளது."
+            },
+            {
+              "id": "fr-ae-q3",
+              "type": "char_to_sound",
+              "prompt": "How is 'café' pronounced?",
+              "tamilPrompt": "'café' எவ்வாறு உச்சரிக்கப்படுகிறது?",
+              "displayTarget": "café",
+              "audioText": "café",
+              "options": [
+                "ka-fay",
+                "ka-feh",
+                "sa-fay",
+                "ka-foo"
+              ],
+              "correctAnswer": "ka-fay",
+              "explanationEnglish": "C before 'a' is 'k', and final 'é' is 'ay': ka-fay.",
+              "explanationTamil": "C ('க') + é ('ஏ') = காஃபே (ka-fay)."
+            },
+            {
+              "id": "fr-ae-q4",
+              "type": "sound_to_char",
+              "prompt": "Listen to 'lune' (moon) and select its rounded vowel.",
+              "tamilPrompt": "'lune' ஒலியைக் கேட்டு அதன் உயிரெழுத்தைத் தேர்ந்தெடுக்கவும்.",
+              "audioText": "lune",
+              "options": [
+                "U",
+                "É",
+                "È",
+                "Ç"
+              ],
+              "correctAnswer": "U",
+              "explanationEnglish": "'Lune' contains the rounded French U.",
+              "explanationTamil": "'lune' சொல்லில் U உள்ளது."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-unit-2",
+      "stageNumber": 2,
+      "stageName": "Core Vocabulary",
+      "tamilStageName": "அடிப்படைச் சொற்களஞ்சியம்",
+      "description": "Learn essential French words step by step with pronunciation, English & Tamil meanings, and audio sentences.",
+      "lessons": [
+        {
+          "id": "fr-vocab-1",
+          "unitId": "fr-unit-2",
+          "order": 7,
+          "type": "vocabulary",
+          "title": "Greetings & Everyday Essentials",
+          "tamilTitle": "வாழ்த்துக்களும் அன்றாடச் சொற்களும்",
+          "subtitle": "Polite expressions, daily nouns, and clear audio examples",
+          "estimatedMinutes": 9,
+          "passScore": 90,
+          "teachingIntroEnglish": "Listen closely to each French word, notice silent final consonants, and read the bilingual example sentences.",
+          "teachingIntroTamil": "ஒவ்வொரு பிரெஞ்சு சொல்லையும் கேட்டு, அதன் தமிழ் மற்றும் ஆங்கிலப் பொருளுடன் எடுத்துக்காட்டு வாக்கியத்தையும் பயிற்சி செய்யுங்கள்.",
+          "vocabularyItems": [
+            {
+              "id": "fr-v-bonjour",
+              "word": "bonjour",
+              "pronunciation": "bohn-ZHOOR",
+              "englishMeaning": "hello / good day",
+              "tamilMeaning": "வணக்கம்",
+              "partOfSpeech": "greeting",
+              "audioText": "bonjour",
+              "teacherNoteEnglish": "Literally 'good day' (bon + jour). Used politely everywhere in French.",
+              "teacherNoteTamil": "'நல்ல நாள்' என்பது இதன் நேரடிப் பொருள். அனைவரிடமும் வணக்கம் கூற இது பயன்படும்.",
+              "exampleSentence": {
+                "original": "Bonjour, mon ami.",
+                "pronunciation": "Bohn-ZHOOR, mohn ah-MEE.",
+                "english": "Hello, my friend.",
+                "tamil": "வணக்கம், என் நண்பரே.",
+                "audioText": "Bonjour, mon ami."
+              }
+            },
+            {
+              "id": "fr-v-merci",
+              "word": "merci",
+              "pronunciation": "mehr-SEE",
+              "englishMeaning": "thank you",
+              "tamilMeaning": "நன்றி",
+              "partOfSpeech": "expression",
+              "audioText": "merci",
+              "teacherNoteEnglish": "Keep the 'r' gentle in the back of your throat and stress the second syllable: mehr-SEE.",
+              "teacherNoteTamil": "இரண்டாவது அசையை அழுத்தி 'மெர்சி' என உச்சரிக்கவும்.",
+              "exampleSentence": {
+                "original": "Merci beaucoup.",
+                "pronunciation": "Mehr-SEE boh-KOO.",
+                "english": "Thank you very much.",
+                "tamil": "மிக்க நன்றி.",
+                "audioText": "Merci beaucoup."
+              }
+            },
+            {
+              "id": "fr-v-livre",
+              "word": "livre",
+              "pronunciation": "LEE-vruh",
+              "englishMeaning": "book",
+              "tamilMeaning": "புத்தகம்",
+              "partOfSpeech": "noun (masculine)",
+              "audioText": "livre",
+              "teacherNoteEnglish": "Masculine noun: 'le livre' (the book), 'un livre' (a book).",
+              "teacherNoteTamil": "ஆண்பால் பெயர்ச்சொல்: 'le livre' (புத்தகம்).",
+              "exampleSentence": {
+                "original": "Je lis un livre.",
+                "pronunciation": "Zhuh lee uhn LEE-vruh.",
+                "english": "I read a book.",
+                "tamil": "நான் ஒரு புத்தகம் படிக்கிறேன்.",
+                "audioText": "Je lis un livre."
+              }
+            },
+            {
+              "id": "fr-v-maison",
+              "word": "maison",
+              "pronunciation": "meh-ZOHN",
+              "englishMeaning": "house",
+              "tamilMeaning": "வீடு",
+              "partOfSpeech": "noun (feminine)",
+              "audioText": "maison",
+              "teacherNoteEnglish": "A single 's' between two vowels sounds like 'z'. Feminine: 'la maison'.",
+              "teacherNoteTamil": "இரு உயிரெழுத்துக்களுக்கு இடையில் உள்ள 's' என்பது 'z' என ஒலிக்கும். பெண்பால்: 'la maison'.",
+              "exampleSentence": {
+                "original": "La maison est grande.",
+                "pronunciation": "Lah meh-ZOHN eh grahnd.",
+                "english": "The house is big.",
+                "tamil": "அந்த வீடு பெரியது.",
+                "audioText": "La maison est grande."
+              }
+            },
+            {
+              "id": "fr-v-pain",
+              "word": "pain",
+              "pronunciation": "pahn (nasal)",
+              "englishMeaning": "bread",
+              "tamilMeaning": "ரொட்டி",
+              "partOfSpeech": "noun (masculine)",
+              "audioText": "pain",
+              "teacherNoteEnglish": "'ain' is a nasal vowel: do not pronounce a hard 'n' at the end.",
+              "teacherNoteTamil": "இறுதியில் உள்ள 'n' முழுமையாக ஒலிக்காமல் மூக்கொலியாக வரும்.",
+              "exampleSentence": {
+                "original": "Nous mangeons du pain.",
+                "pronunciation": "Noo mahn-ZHOHN dew pahn.",
+                "english": "We eat bread.",
+                "tamil": "நாங்கள் ரொட்டி சாப்பிடுகிறோம்.",
+                "audioText": "Nous mangeons du pain."
+              }
+            }
+          ],
+          "quiz": [
+            {
+              "id": "fr-v1-q1",
+              "type": "listening_meaning",
+              "prompt": "Listen to the French word and select its meaning.",
+              "tamilPrompt": "பிரெஞ்சு சொல்லைக் கேட்டு அதன் பொருளைத் தேர்ந்தெடுக்கவும்.",
+              "audioText": "merci",
+              "options": [
+                "thank you · நன்றி",
+                "hello · வணக்கம்",
+                "house · வீடு",
+                "bread · ரொட்டி"
+              ],
+              "correctAnswer": "thank you · நன்றி",
+              "explanationEnglish": "'Merci' means thank you.",
+              "explanationTamil": "'Merci' என்றால் 'நன்றி'."
+            },
+            {
+              "id": "fr-v1-q2",
+              "type": "multiple_choice",
+              "prompt": "What does 'la maison' mean?",
+              "tamilPrompt": "'la maison' என்பதன் பொருள் என்ன?",
+              "displayTarget": "la maison",
+              "audioText": "la maison",
+              "options": [
+                "the house",
+                "the book",
+                "the bread",
+                "the coffee"
+              ],
+              "correctAnswer": "the house",
+              "explanationEnglish": "'Maison' is the feminine noun meaning house (வீடு).",
+              "explanationTamil": "'Maison' என்றால் 'வீடு'."
+            },
+            {
+              "id": "fr-v1-q3",
+              "type": "multiple_choice",
+              "prompt": "Choose the French word for 'book · புத்தகம்'.",
+              "tamilPrompt": "'புத்தகம்' என்பதற்கான பிரெஞ்சுச் சொல் எது?",
+              "options": [
+                "livre",
+                "pain",
+                "bonjour",
+                "café"
+              ],
+              "correctAnswer": "livre",
+              "explanationEnglish": "'Le livre' means the book.",
+              "explanationTamil": "'Livre' என்றால் 'புத்தகம்'."
+            },
+            {
+              "id": "fr-v1-q4",
+              "type": "listening_meaning",
+              "prompt": "Listen to the phrase and choose the correct translation.",
+              "tamilPrompt": "வாக்கியத்தைக் கேட்டுப் பொருளைத் தேர்ந்தெடுக்கவும்.",
+              "audioText": "Je lis un livre.",
+              "options": [
+                "I read a book.",
+                "The house is big.",
+                "Thank you very much.",
+                "We eat bread."
+              ],
+              "correctAnswer": "I read a book.",
+              "explanationEnglish": "'Je lis un livre' means 'I read a book'.",
+              "explanationTamil": "'Je lis un livre' என்றால் 'நான் ஒரு புத்தகம் படிக்கிறேன்'."
+            }
+          ]
+        },
+        {
+          "id": "fr-vocab-exam",
+          "unitId": "fr-unit-2",
+          "order": 8,
+          "type": "topic_exam",
+          "title": "French Vocabulary Mastery Exam",
+          "tamilTitle": "பிரெஞ்சுச் சொற்களஞ்சியத் தேர்ச்சித் தேர்வு",
+          "subtitle": "Level 2 Assessment · Test all core French words at 90%+ to unlock Grammar",
+          "estimatedMinutes": 7,
+          "passScore": 90,
+          "teachingIntroEnglish": "Check your mastery of the Level 2 French words (bonjour, merci, livre, maison, pain). Pass with 90% or higher to unlock Grammar!",
+          "teachingIntroTamil": "நிலை 2-இல் கற்ற பிரெஞ்சுச் சொற்களைச் சோதிக்கும் தேர்வு. 90% மேல் மதிப்பெண் பெற்று இலக்கண நிலைக்குச் செல்லுங்கள்.",
+          "quiz": [
+            {
+              "id": "fr-ve-q1",
+              "type": "listening_meaning",
+              "prompt": "Listen to the French greeting and choose its meaning.",
+              "tamilPrompt": "பிரெஞ்சு வாழ்த்துச் சொல்லைக் கேட்டுப் பொருளைத் தேர்ந்தெடுக்கவும்.",
+              "audioText": "bonjour",
+              "options": [
+                "hello / good day · வணக்கம்",
+                "thank you · நன்றி",
+                "bread · ரொட்டி",
+                "book · புத்தகம்"
+              ],
+              "correctAnswer": "hello / good day · வணக்கம்",
+              "explanationEnglish": "'Bonjour' literally means good day and is used for hello.",
+              "explanationTamil": "'Bonjour' என்றால் 'வணக்கம்'."
+            },
+            {
+              "id": "fr-ve-q2",
+              "type": "multiple_choice",
+              "prompt": "Which French word means 'bread · ரொட்டி'?",
+              "tamilPrompt": "'ரொட்டி' என்பதைக் குறிக்கும் பிரெஞ்சுச் சொல் எது?",
+              "options": [
+                "pain",
+                "maison",
+                "livre",
+                "merci"
+              ],
+              "correctAnswer": "pain",
+              "explanationEnglish": "'Le pain' means bread, pronounced with a nasal vowel (pahn).",
+              "explanationTamil": "'Pain' என்றால் 'ரொட்டி'."
+            },
+            {
+              "id": "fr-ve-q3",
+              "type": "multiple_choice",
+              "prompt": "What is the gender of 'maison' (house)?",
+              "tamilPrompt": "'maison' (வீடு) என்பது எந்தப் பால்?",
+              "options": [
+                "Feminine (la maison)",
+                "Masculine (le maison)",
+                "Always plural only",
+                "Has no gender"
+              ],
+              "correctAnswer": "Feminine (la maison)",
+              "explanationEnglish": "'Maison' is feminine: 'la maison' / 'une maison'.",
+              "explanationTamil": "'maison' பெண்பால் பெயர்ச்சொல்: la maison."
+            },
+            {
+              "id": "fr-ve-q4",
+              "type": "listening_meaning",
+              "prompt": "Listen to the phrase and pick its English translation.",
+              "tamilPrompt": "சொற்றொடரைக் கேட்டு அதன் பொருளைத் தேர்ந்தெடுக்கவும்.",
+              "audioText": "Merci beaucoup.",
+              "options": [
+                "Thank you very much.",
+                "Hello, my friend.",
+                "The house is big.",
+                "I read a book."
+              ],
+              "correctAnswer": "Thank you very much.",
+              "explanationEnglish": "'Merci beaucoup' means thank you very much.",
+              "explanationTamil": "'Merci beaucoup' என்றால் 'மிக்க நன்றி'."
+            },
+            {
+              "id": "fr-ve-q5",
+              "type": "multiple_choice",
+              "prompt": "What does 'Je lis un livre' mean?",
+              "tamilPrompt": "'Je lis un livre' என்பதன் பொருள் என்ன?",
+              "displayTarget": "Je lis un livre.",
+              "audioText": "Je lis un livre.",
+              "options": [
+                "I read a book.",
+                "We eat bread.",
+                "The house is big.",
+                "Thank you."
+              ],
+              "correctAnswer": "I read a book.",
+              "explanationEnglish": "'Je lis' (I read) + 'un livre' (a book).",
+              "explanationTamil": "'Je lis un livre' என்றால் 'நான் ஒரு புத்தகம் படிக்கிறேன்'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-unit-3",
+      "stageNumber": 3,
+      "stageName": "Grammar Foundations",
+      "tamilStageName": "இலக்கண அடிப்படைகள்",
+      "description": "Cover all 9 French grammar topics with clear English and optional Tamil explanations.",
+      "lessons": [
+        {
+          "id": "fr-gram-1",
+          "unitId": "fr-unit-3",
+          "order": 9,
+          "type": "grammar",
+          "title": "Nouns, Articles, Plurals, Pronouns & Adjectives",
+          "tamilTitle": "பெயர், சுட்டு, பன்மை, பிரதிபெயர் & பெயரடை",
+          "subtitle": "Grammar Topics 1–5: Gendered articles (le/la/les) and adjective agreement",
+          "estimatedMinutes": 11,
+          "passScore": 90,
+          "teachingIntroEnglish": "Study how French nouns pair with articles, form plurals (silent -s!), and match adjectives.",
+          "teachingIntroTamil": "பிரெஞ்சு பெயர்ச்சொற்களின் பால் வகை, சுட்டிடைச்சொற்கள், பன்மை விதி மற்றும் பெயரடைப் பொருத்தம் ஆகியவற்றைக் கற்போம்.",
+          "grammarSections": [
+            {
+              "id": "fr-g-nouns",
+              "topicTag": "Nouns",
+              "title": "Nouns (Masculine & Feminine)",
+              "tamilTitle": "பெயர்ச்சொற்கள் (ஆண்பால் & பெண்பால்)",
+              "explanationEnglish": "All French nouns are either masculine (like 'livre' = book, 'pain' = bread) or feminine (like 'maison' = house, 'table' = table). Always learn each noun together with its article.",
+              "explanationTamil": "பிரெஞ்சில் அனைத்துப் பெயர்ச்சொற்களும் ஆண்பால் (le livre) அல்லது பெண்பால் (la maison) எனப் பிரிக்கப்பட்டுள்ளன.",
+              "keyRuleEnglish": "Masculine: le livre · Feminine: la maison",
+              "keyRuleTamil": "ஆண்பால்: le livre · பெண்பால்: la maison",
+              "examples": [
+                {
+                  "original": "le livre / la maison",
+                  "pronunciation": "luh LEE-vruh / lah meh-ZOHN",
+                  "english": "the book (m.) / the house (f.)",
+                  "tamil": "புத்தகம் (ஆ) / வீடு (பெ)",
+                  "highlightNote": "le = masc., la = fem.",
+                  "audioText": "le livre, la maison"
+                }
+              ]
+            },
+            {
+              "id": "fr-g-articles",
+              "topicTag": "Articles",
+              "title": "Articles (le, la, les · un, une, des)",
+              "tamilTitle": "சுட்டிடைச்சொற்கள் (the / a / some)",
+              "explanationEnglish": "Definite ('the'): le (m.), la (f.), les (plural). Indefinite ('a/an/some'): un (m.), une (f.), des (plural).",
+              "explanationTamil": "'the' = le (ஆ), la (பெ), les (பன்மை). 'a/an' = un (ஆ), une (பெ), des (சில).",
+              "keyRuleEnglish": "the → le / la / les · a/an → un / une",
+              "keyRuleTamil": "the → le / la / les · ஒரு → un / une",
+              "examples": [
+                {
+                  "original": "un café / une maison",
+                  "pronunciation": "uhn ka-fay / ewn meh-ZOHN",
+                  "english": "a coffee / a house",
+                  "tamil": "ஒரு காபி / ஒரு வீடு",
+                  "highlightNote": "un (masc.) vs une (fem.)",
+                  "audioText": "un café, une maison"
+                }
+              ]
+            },
+            {
+              "id": "fr-g-plural",
+              "topicTag": "Singular & Plural",
+              "title": "Singular & Plural (-s is silent!)",
+              "tamilTitle": "ஒருமை மற்றும் பன்மை",
+              "explanationEnglish": "Add -s to most nouns for plural ('livres', 'maisons'), and change the article to 'les' or 'des'. Notice that the final -s is written but NOT pronounced—you hear the plural from 'les'!",
+              "explanationTamil": "பன்மைக்கு இறுதியில் -s சேர்க்கவும் (livres). ஆனால் அந்த -s எழுத்தை உச்சரிக்கக் கூடாது! முன்னால் உள்ள 'les' சொல்லால் பன்மை அறியப்படும்.",
+              "keyRuleEnglish": "le livre → les livres · la maison → les maisons",
+              "keyRuleTamil": "le livre → les livres · la maison → les maisons",
+              "examples": [
+                {
+                  "original": "les livres",
+                  "pronunciation": "lay LEE-vruh",
+                  "english": "the books",
+                  "tamil": "புத்தகங்கள்",
+                  "highlightNote": "les (lay) signals plural aloud",
+                  "audioText": "les livres"
+                }
+              ]
+            },
+            {
+              "id": "fr-g-pronouns",
+              "topicTag": "Pronouns",
+              "title": "Subject Pronouns",
+              "tamilTitle": "பிரதிபெயர்ச்சொற்கள்",
+              "explanationEnglish": "je (I), tu (you, informal), il (he), elle (she), nous (we), vous (you, formal/plural), ils/elles (they).",
+              "explanationTamil": "je (நான்), tu (நீ), il (அவன்), elle (அவள்), nous (நாங்கள்), vous (நீங்கள்), ils/elles (அவர்கள்).",
+              "keyRuleEnglish": "je = I · tu = you · il/elle = he/she · nous = we · ils/elles = they",
+              "keyRuleTamil": "je (நான்) · tu (நீ) · il/elle (அவன்/அவள்) · nous (நாங்கள்)",
+              "examples": [
+                {
+                  "original": "Elle parle français.",
+                  "pronunciation": "Ehl parl frahn-SEH.",
+                  "english": "She speaks French.",
+                  "tamil": "அவள் பிரெஞ்சு பேசுகிறாள்.",
+                  "highlightNote": "elle = she",
+                  "audioText": "Elle parle français."
+                }
+              ]
+            },
+            {
+              "id": "fr-g-adjectives",
+              "topicTag": "Adjectives",
+              "title": "Adjectives (Position & Gender)",
+              "tamilTitle": "பெயரடைகள் (இடமும் பால் பொருத்தமும்)",
+              "explanationEnglish": "Most adjectives (like colors: rouge, bleu) go AFTER the noun, while short common adjectives like 'grand' (big) and 'petit' (small) go BEFORE the noun. Feminine nouns usually add -e ('grande').",
+              "explanationTamil": "நிறங்கள் போன்ற பெயரடைகள் பெயர்ச்சொல்லுக்குப் பின் வரும் (livre bleu). 'grand/petit' போன்றவை முன்னால் வரும். பெண்பாலுக்கு -e சேரும் (grande).",
+              "keyRuleEnglish": "un livre rouge (color after) · une grande maison (size before)",
+              "keyRuleTamil": "நிறம் பின்னால்: un livre rouge · அளவு முன்னால்: une grande maison",
+              "examples": [
+                {
+                  "original": "une grande maison",
+                  "pronunciation": "ewn grahnd meh-ZOHN",
+                  "english": "a big house",
+                  "tamil": "ஒரு பெரிய வீடு",
+                  "highlightNote": "grand + e = grande (feminine)",
+                  "audioText": "une grande maison"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "id": "fr-g1-q1",
+              "type": "multiple_choice",
+              "prompt": "Which article means 'the' for a plural noun like 'livres'?",
+              "tamilPrompt": "'livres' (புத்தகங்கள் - பன்மை) என்பதற்கு முன் 'the' குறிக்க எந்தச் சொல் வரும்?",
+              "options": [
+                "les",
+                "le",
+                "la",
+                "un"
+              ],
+              "correctAnswer": "les",
+              "explanationEnglish": "'Les' is the plural definite article ('the') for all masculine and feminine nouns.",
+              "explanationTamil": "ஆண்பால், பெண்பால் இரண்டிற்கும் பன்மையில் 'les' வரும்."
+            },
+            {
+              "id": "fr-g1-q2",
+              "type": "multiple_choice",
+              "prompt": "How do you say 'a house' (maison is feminine)?",
+              "tamilPrompt": "'ஒரு வீடு' என்பதைப் பிரெஞ்சில் எப்படிச் சொல்வது?",
+              "options": [
+                "une maison",
+                "un maison",
+                "le maison",
+                "des maison"
+              ],
+              "correctAnswer": "une maison",
+              "explanationEnglish": "Feminine singular 'a' is 'une' → 'une maison'.",
+              "explanationTamil": "பெண்பால் ஒருமை என்பதால் 'une maison' என வரும்."
+            },
+            {
+              "id": "fr-g1-q3",
+              "type": "multiple_choice",
+              "prompt": "Which pronoun means 'we'?",
+              "tamilPrompt": "'நாங்கள்' என்பதைக் குறிக்கும் பிரெஞ்சுச் சொல் எது?",
+              "options": [
+                "nous",
+                "je",
+                "elle",
+                "vous"
+              ],
+              "correctAnswer": "nous",
+              "explanationEnglish": "'Nous' means 'we'.",
+              "explanationTamil": "'Nous' என்றால் 'நாங்கள் / நாம்'."
+            },
+            {
+              "id": "fr-g1-q4",
+              "type": "multiple_choice",
+              "prompt": "Why does 'grand' become 'grande' in 'une grande maison'?",
+              "tamilPrompt": "'une grande maison' என்பதில் 'grand' ஏன் 'grande' என மாறுகிறது?",
+              "options": [
+                "It agrees with the feminine noun 'maison'",
+                "It means plural houses",
+                "It signals past tense",
+                "It makes the sentence negative"
+              ],
+              "correctAnswer": "It agrees with the feminine noun 'maison'",
+              "explanationEnglish": "Adjectives add -e to agree with feminine nouns like 'maison'.",
+              "explanationTamil": "'maison' பெண்பால் என்பதால் பெயரடையிலும் '-e' சேர்ந்து 'grande' ஆகிறது."
+            }
+          ]
+        },
+        {
+          "id": "fr-gram-2",
+          "unitId": "fr-unit-3",
+          "order": 10,
+          "type": "grammar",
+          "title": "Verbs, Tenses, Structure, Questions & Negatives",
+          "tamilTitle": "வினை, மூன்று காலங்கள், வாக்கிய அமைப்பு, வினா & எதிர்மறை",
+          "subtitle": "Grammar Topics 6–9: Regular verbs, Present/Past/Future, SVO, and ne...pas",
+          "estimatedMinutes": 11,
+          "passScore": 90,
+          "teachingIntroEnglish": "Learn how French expresses Present, Past, and Future actions, plus the signature 'ne ... pas' sandwich for negatives.",
+          "teachingIntroTamil": "நிகழ், இறந்த, எதிர்கால வினை வடிவங்களையும், 'ne ... pas' எதிர்மறை அமைப்பையும் கற்போம்.",
+          "grammarSections": [
+            {
+              "id": "fr-g-verbs-tenses",
+              "topicTag": "Present, Past & Future Tense",
+              "title": "Verbs & Present, Past, Future Tenses",
+              "tamilTitle": "வினைச்சொற்கள் & மூன்று காலங்கள்",
+              "explanationEnglish": "1. Present: Je parle (I speak). 2. Past (Passé Composé): J'ai parlé (I spoke — using 'avoir' + past participle). 3. Near Future: Je vais parler (I am going to speak / I will speak — using 'aller' + infinitive).",
+              "explanationTamil": "1. நிகழ்காலம்: Je parle (பேசுகிறேன்). 2. இறந்தகாலம்: J'ai parlé (பேசினேன்). 3. எதிர்காலம்: Je vais parler (பேசப் போகிறேன் / பேசுவேன்).",
+              "keyRuleEnglish": "Present: Je parle · Past: J'ai parlé · Future: Je vais parler",
+              "keyRuleTamil": "நிகழ்: Je parle · இறந்த: J'ai parlé · எதிர்: Je vais parler",
+              "examples": [
+                {
+                  "original": "Aujourd'hui je mange du pain. (Present)",
+                  "pronunciation": "Oh-zhoor-DWEE zhuh mahnzh dew pahn.",
+                  "english": "Today I eat bread.",
+                  "tamil": "இன்று நான் ரொட்டி சாப்பிடுகிறேன்.",
+                  "highlightNote": "Present: mange",
+                  "audioText": "Aujourd'hui je mange du pain."
+                },
+                {
+                  "original": "Hier j'ai mangé du pain. (Past)",
+                  "pronunciation": "Yehr zhay mahn-ZHAY dew pahn.",
+                  "english": "Yesterday I ate bread.",
+                  "tamil": "நேற்று நான் ரொட்டி சாப்பிட்டேன்.",
+                  "highlightNote": "Past: ai mangé",
+                  "audioText": "Hier j'ai mangé du pain."
+                },
+                {
+                  "original": "Demain je vais manger du pain. (Future)",
+                  "pronunciation": "Duh-MAHN zhuh veh mahn-ZHAY dew pahn.",
+                  "english": "Tomorrow I will eat bread.",
+                  "tamil": "நாளை நான் ரொட்டி சாப்பிடுவேன்.",
+                  "highlightNote": "Future: vais manger",
+                  "audioText": "Demain je vais manger du pain."
+                }
+              ]
+            },
+            {
+              "id": "fr-g-verbs-tag",
+              "topicTag": "Verbs",
+              "title": "Present Tense -er Verb Endings",
+              "tamilTitle": "-er வினைச்சொல் விகுதிகள்",
+              "explanationEnglish": "Most French verbs end in -er (parler = to speak, manger = to eat): je parle (-e), tu parles (-es), il/elle parle (-e), nous parlons (-ons).",
+              "explanationTamil": "பெரும்பாலான வினைகள் -er இல் முடியும்: je parle, tu parles, il parle, nous parlons.",
+              "keyRuleEnglish": "je -e · tu -es · il/elle -e · nous -ons",
+              "keyRuleTamil": "je (-e) · tu (-es) · il/elle (-e) · nous (-ons)",
+              "examples": [
+                {
+                  "original": "Nous parlons français.",
+                  "pronunciation": "Noo par-LOHN frahn-SEH.",
+                  "english": "We speak French.",
+                  "tamil": "நாங்கள் பிரெஞ்சு பேசுகிறோம்.",
+                  "highlightNote": "nous → -ons",
+                  "audioText": "Nous parlons français."
+                }
+              ]
+            },
+            {
+              "id": "fr-g-structure",
+              "topicTag": "Sentence Structure",
+              "title": "SVO Sentence Structure",
+              "tamilTitle": "SVO வாக்கிய அமைப்பு",
+              "explanationEnglish": "French follows Subject + Verb + Object order: 'Elle (S) lit (V) un livre (O)'.",
+              "explanationTamil": "எழுவாய் + வினைச்சொல் + செயப்படுபொருள் (SVO) என்ற வரிசையில் வாக்கியம் அமையும்.",
+              "keyRuleEnglish": "Subject + Verb + Object",
+              "keyRuleTamil": "எழுவாய் + வினை + செயப்படுபொருள்",
+              "examples": [
+                {
+                  "original": "Elle lit un livre.",
+                  "pronunciation": "Ehl lee uhn LEE-vruh.",
+                  "english": "She reads a book.",
+                  "tamil": "அவள் ஒரு புத்தகம் படிக்கிறாள்.",
+                  "highlightNote": "S + V + O",
+                  "audioText": "Elle lit un livre."
+                }
+              ]
+            },
+            {
+              "id": "fr-g-qn",
+              "topicTag": "Questions & Negative Sentences",
+              "title": "Questions ('Est-ce que...') & Negatives ('ne ... pas')",
+              "tamilTitle": "வினா ('Est-ce que...') & எதிர்மறை ('ne ... pas')",
+              "explanationEnglish": "To negate any verb, wrap it between 'ne' and 'pas': 'Je ne parle pas' (I do not speak). To ask a yes/no question, place 'Est-ce que' at the start: 'Est-ce que tu parles français?'",
+              "explanationTamil": "வினைச்சொல்லைச் சுற்றி 'ne' மற்றும் 'pas' போட்டால் எதிர்மறையாகும் ('Je ne parle pas'). வாக்கியத்தின் முன் 'Est-ce que' சேர்த்தால் வினாவாகும்!",
+              "keyRuleEnglish": "Negative: ne + Verb + pas · Question: Est-ce que + statement?",
+              "keyRuleTamil": "எதிர்மறை: ne + வினை + pas · வினா: Est-ce que + வாக்கியம்?",
+              "examples": [
+                {
+                  "original": "Je ne mange pas de pain.",
+                  "pronunciation": "Zhuh nuh mahnzh pah duh pahn.",
+                  "english": "I do not eat bread.",
+                  "tamil": "நான் ரொட்டி சாப்பிடுவதில்லை.",
+                  "highlightNote": "ne ... pas wraps the verb 'mange'",
+                  "audioText": "Je ne mange pas de pain."
+                },
+                {
+                  "original": "Est-ce que tu parles français ?",
+                  "pronunciation": "Ehs-kuh tew parl frahn-SEH?",
+                  "english": "Do you speak French?",
+                  "tamil": "நீங்கள் பிரெஞ்சு பேசுகிறீர்களா?",
+                  "highlightNote": "Est-ce que signals a question",
+                  "audioText": "Est-ce que tu parles français ?"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "id": "fr-g2-q1",
+              "type": "multiple_choice",
+              "prompt": "How do you wrap a French verb to make it negative?",
+              "tamilPrompt": "பிரெஞ்சு வினைச்சொல்லை எதிர்மறையாக்க எதைச் சுற்றிப் போட வேண்டும்?",
+              "options": [
+                "ne + verb + pas",
+                "no + verb",
+                "verb + not",
+                "est-ce que + verb"
+              ],
+              "correctAnswer": "ne + verb + pas",
+              "explanationEnglish": "French negation wraps the conjugated verb in 'ne ... pas'.",
+              "explanationTamil": "வினைச்சொல்லுக்கு முன்பு 'ne' மற்றும் பின்பு 'pas' வரும்."
+            },
+            {
+              "id": "fr-g2-q2",
+              "type": "multiple_choice",
+              "prompt": "Which sentence is in the Past tense?",
+              "tamilPrompt": "இறந்தகால வாக்கியம் எது?",
+              "options": [
+                "Hier j'ai mangé du pain.",
+                "Aujourd'hui je mange du pain.",
+                "Demain je vais manger du pain.",
+                "Je ne mange pas."
+              ],
+              "correctAnswer": "Hier j'ai mangé du pain.",
+              "explanationEnglish": "'Hier' (yesterday) + 'j'ai mangé' (have eaten / ate) is past tense.",
+              "explanationTamil": "'Hier' (நேற்று) மற்றும் 'j'ai mangé' இறந்தகாலம் ஆகும்."
+            },
+            {
+              "id": "fr-g2-q3",
+              "type": "multiple_choice",
+              "prompt": "What does 'Est-ce que' at the start of a sentence do?",
+              "tamilPrompt": "வாக்கியத்தின் தொடக்கத்தில் வரும் 'Est-ce que' என்ன செய்கிறது?",
+              "options": [
+                "Turns the statement into a yes/no question",
+                "Makes the sentence plural",
+                "Changes the tense to past",
+                "Makes the noun feminine"
+              ],
+              "correctAnswer": "Turns the statement into a yes/no question",
+              "explanationEnglish": "'Est-ce que' + statement is the clearest way to ask a yes/no question in French.",
+              "explanationTamil": "'Est-ce que' வாக்கியத்தைக் கேள்வியாக மாற்றுகிறது."
+            },
+            {
+              "id": "fr-g2-q4",
+              "type": "multiple_choice",
+              "prompt": "Which ending matches 'nous' (we) for 'parler'?",
+              "tamilPrompt": "'nous' (நாங்கள்) உடன் வரும் 'parler' வடிவம் எது?",
+              "options": [
+                "nous parlons",
+                "nous parle",
+                "nous parles",
+                "nous parlé"
+              ],
+              "correctAnswer": "nous parlons",
+              "explanationEnglish": "The present tense ending for 'nous' is -ons: 'nous parlons'.",
+              "explanationTamil": "'nous' என்பதற்கு -ons முடிவு வரும்: 'nous parlons'."
+            }
+          ]
+        },
+        {
+          "id": "fr-gram-exam",
+          "unitId": "fr-unit-3",
+          "order": 11,
+          "type": "topic_exam",
+          "title": "French Grammar Mastery Exam",
+          "tamilTitle": "பிரெஞ்சு இலக்கணத் தேர்ச்சித் தேர்வு",
+          "subtitle": "Level 3 Assessment · Articles, gender, tenses, SVO & ne...pas (90% to pass)",
+          "estimatedMinutes": 8,
+          "passScore": 90,
+          "teachingIntroEnglish": "Prove your command of all 9 French grammar topics from Level 3! Score 90% or higher to unlock Sentence Formation.",
+          "teachingIntroTamil": "நிலை 3-இல் கற்ற அனைத்து பிரெஞ்சு இலக்கண விதிகளையும் சோதிக்கும் தேர்வு. 90% மேல் மதிப்பெண் பெற்று அடுத்த நிலைக்குச் செல்லுங்கள்.",
+          "quiz": [
+            {
+              "id": "fr-ge-q1",
+              "type": "multiple_choice",
+              "prompt": "Which article means 'a' for a masculine noun like 'livre'?",
+              "tamilPrompt": "ஆண்பால் பெயர்ச்சொல்லான 'livre'-க்கு முன் 'ஒரு' எனக் கூற எது வரும்?",
+              "options": [
+                "un livre",
+                "une livre",
+                "la livre",
+                "les livre"
+              ],
+              "correctAnswer": "un livre",
+              "explanationEnglish": "Masculine singular indefinite article is 'un' → 'un livre'.",
+              "explanationTamil": "ஆண்பால் ஒருமை என்பதால் 'un livre' என வரும்."
+            },
+            {
+              "id": "fr-ge-q2",
+              "type": "multiple_choice",
+              "prompt": "How do you form the plural of 'le livre' (the book)?",
+              "tamilPrompt": "'le livre' என்பதன் பன்மை வடிவம் எது?",
+              "options": [
+                "les livres",
+                "la livres",
+                "un livres",
+                "le livrent"
+              ],
+              "correctAnswer": "les livres",
+              "explanationEnglish": "Plural definite article 'les' + silent '-s' → 'les livres'.",
+              "explanationTamil": "பன்மைச் சுட்டு 'les' மற்றும் பெயர்ச்சொல்லில் '-s' சேரும்: 'les livres'."
+            },
+            {
+              "id": "fr-ge-q3",
+              "type": "multiple_choice",
+              "prompt": "Which verb form matches 'je' (I) in present tense for 'parler'?",
+              "tamilPrompt": "'je' (நான்) உடன் வரும் நிகழ்கால 'parler' வடிவம் எது?",
+              "options": [
+                "je parle",
+                "je parles",
+                "je parlons",
+                "je parlé"
+              ],
+              "correctAnswer": "je parle",
+              "explanationEnglish": "Present tense -er ending for 'je' is -e: 'je parle'.",
+              "explanationTamil": "'je'-க்கு -e முடிவு வரும்: 'je parle'."
+            },
+            {
+              "id": "fr-ge-q4",
+              "type": "multiple_choice",
+              "prompt": "Which sentence correctly uses French negation?",
+              "tamilPrompt": "சரியான பிரெஞ்சு எதிர்மறை வாக்கியம் எது?",
+              "options": [
+                "Je ne mange pas de pain.",
+                "Je pas mange de pain.",
+                "Ne je mange pas.",
+                "Je mange ne pas."
+              ],
+              "correctAnswer": "Je ne mange pas de pain.",
+              "explanationEnglish": "Wrap the conjugated verb 'mange' between 'ne' and 'pas'.",
+              "explanationTamil": "வினைச்சொல் 'mange'-க்கு முன்னால் 'ne' மற்றும் பின்னால் 'pas' வரும்."
+            },
+            {
+              "id": "fr-ge-q5",
+              "type": "multiple_choice",
+              "prompt": "Which sentence shows the Near Future tense ('will / going to')?",
+              "tamilPrompt": "எதிர்காலத்தைக் குறிக்கும் பிரெஞ்சு வாக்கியம் எது?",
+              "options": [
+                "Demain je vais manger du pain.",
+                "Hier j'ai mangé du pain.",
+                "Aujourd'hui je mange du pain.",
+                "Est-ce que tu parles français ?"
+              ],
+              "correctAnswer": "Demain je vais manger du pain.",
+              "explanationEnglish": "'Vais + infinitive' (vais manger) expresses near future.",
+              "explanationTamil": "'vais manger' என்பது எதிர்கால வடிவம்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-unit-4",
+      "stageNumber": 4,
+      "stageName": "Sentence Formation & Mastery",
+      "tamilStageName": "வாக்கிய உருவாக்கமும் தேர்ச்சியும்",
+      "description": "Assemble French statements, negatives, and questions from learned words and pass the final exam.",
+      "lessons": [
+        {
+          "id": "fr-sent-1",
+          "unitId": "fr-unit-4",
+          "order": 12,
+          "type": "sentence_formation",
+          "title": "French Sentence Formation & Final Check",
+          "tamilTitle": "பிரெஞ்சு வாக்கிய உருவாக்கம் & இறுதித் தேர்வு",
+          "subtitle": "Construct full sentences using your vocabulary and grammar",
+          "estimatedMinutes": 9,
+          "passScore": 90,
+          "teachingIntroEnglish": "Practice assembling statements, negatives ('ne...pas'), and questions ('Est-ce que...') before taking the final exam.",
+          "teachingIntroTamil": "வாக்கிய அமைப்பு, எதிர்மறை மற்றும் வினாக்களை உருவாக்கி இறுதித் தேர்வை எழுதுங்கள்.",
+          "sentenceExercises": [
+            {
+              "id": "fr-sb-1",
+              "promptEnglish": "Build: 'I read a book.'",
+              "promptTamil": "உருவாக்குக: 'நான் ஒரு புத்தகம் படிக்கிறேன்.'",
+              "grammarFocus": "SVO Order + Masculine Article",
+              "targetSentence": "Je lis un livre",
+              "pronunciation": "Zhuh lee uhn LEE-vruh",
+              "audioText": "Je lis un livre.",
+              "correctTokens": [
+                "Je",
+                "lis",
+                "un",
+                "livre"
+              ],
+              "distractorTokens": [
+                "une",
+                "pas"
+              ],
+              "explanationEnglish": "Subject (Je) + Verb (lis) + Masculine Article (un) + Noun (livre).",
+              "explanationTamil": "Je + lis + un (ஆண்பால்) + livre."
+            },
+            {
+              "id": "fr-sb-2",
+              "promptEnglish": "Build: 'She does not speak French.'",
+              "promptTamil": "உருவாக்குக: 'அவள் பிரெஞ்சு பேசுவதில்லை.'",
+              "grammarFocus": "Negation ('ne ... pas')",
+              "targetSentence": "Elle ne parle pas français",
+              "pronunciation": "Ehl nuh parl pah frahn-SEH",
+              "audioText": "Elle ne parle pas français.",
+              "correctTokens": [
+                "Elle",
+                "ne",
+                "parle",
+                "pas",
+                "français"
+              ],
+              "distractorTokens": [
+                "nous",
+                "parlons"
+              ],
+              "explanationEnglish": "Wrap the verb 'parle' between 'ne' and 'pas'.",
+              "explanationTamil": "வினைச்சொல் 'parle'-க்கு இருபுறமும் 'ne' மற்றும் 'pas' வரும்."
+            }
+          ],
+          "quiz": [
+            {
+              "id": "fr-s1-q1",
+              "type": "sentence_order",
+              "prompt": "Arrange the words to say: 'We speak French.'",
+              "tamilPrompt": "'நாங்கள் பிரெஞ்சு பேசுகிறோம்' என்ற வாக்கியத்தை உருவாக்குங்கள்.",
+              "audioText": "Nous parlons français.",
+              "correctAnswer": "Nous parlons français",
+              "correctTokens": [
+                "Nous",
+                "parlons",
+                "français"
+              ],
+              "distractorTokens": [
+                "Je",
+                "parle"
+              ],
+              "explanationEnglish": "'Nous' pairs with 'parlons' (-ons ending).",
+              "explanationTamil": "'Nous' என்பதோடு 'parlons' சேரும்."
+            },
+            {
+              "id": "fr-s1-q2",
+              "type": "sentence_order",
+              "prompt": "Arrange the words to say: 'Do you speak French?'",
+              "tamilPrompt": "'நீங்கள் பிரெஞ்சு பேசுகிறீர்களா?' என்ற வினாவை உருவாக்குங்கள்.",
+              "audioText": "Est-ce que tu parles français ?",
+              "correctAnswer": "Est-ce que tu parles français",
+              "correctTokens": [
+                "Est-ce que",
+                "tu",
+                "parles",
+                "français"
+              ],
+              "distractorTokens": [
+                "ne",
+                "pas"
+              ],
+              "explanationEnglish": "Start with 'Est-ce que' + subject 'tu' + verb 'parles'.",
+              "explanationTamil": "வினா தொடக்கச் சொல் 'Est-ce que' + tu + parles + français."
+            },
+            {
+              "id": "fr-s1-q3",
+              "type": "multiple_choice",
+              "prompt": "What does 'une grande maison' mean?",
+              "tamilPrompt": "'une grande maison' என்பதன் பொருள் என்ன?",
+              "displayTarget": "une grande maison",
+              "audioText": "une grande maison",
+              "options": [
+                "a big house",
+                "a red book",
+                "thank you",
+                "fresh bread"
+              ],
+              "correctAnswer": "a big house",
+              "explanationEnglish": "'Une' (a) + 'grande' (big) + 'maison' (house).",
+              "explanationTamil": "'une grande maison' என்றால் 'ஒரு பெரிய வீடு'."
+            },
+            {
+              "id": "fr-s1-q4",
+              "type": "multiple_choice",
+              "prompt": "Which sentence means 'Tomorrow I will eat bread'?",
+              "tamilPrompt": "'நாளை நான் ரொட்டி சாப்பிடுவேன்' என்பதற்கான வாக்கியம் எது?",
+              "options": [
+                "Demain je vais manger du pain.",
+                "Hier j'ai mangé du pain.",
+                "Je ne mange pas de pain.",
+                "Merci beaucoup."
+              ],
+              "correctAnswer": "Demain je vais manger du pain.",
+              "explanationEnglish": "'Demain' (tomorrow) + 'vais manger' (will eat / going to eat).",
+              "explanationTamil": "'Demain' (நாளை) + 'vais manger' என்பது எதிர்காலம்."
+            }
+          ]
+        },
+        {
+          "id": "fr-final-exam",
+          "unitId": "fr-unit-4",
+          "order": 13,
+          "type": "topic_exam",
+          "title": "French Course Proficiency Exam",
+          "tamilTitle": "பிரெஞ்சு முழுத் தேர்ச்சி இறுதித் தேர்வு",
+          "subtitle": "Level 4 Capstone Assessment · Accents, Vocabulary, Grammar & Sentences (90% to pass)",
+          "estimatedMinutes": 9,
+          "passScore": 90,
+          "teachingIntroEnglish": "Final Level 4 mastery test! Score 90% or higher across accents, vocabulary, grammar, and French sentence construction.",
+          "teachingIntroTamil": "நிலை 4 இறுதித் தேர்வு! 90% மேல் மதிப்பெண் பெற்று பிரெஞ்சுப் பாடத்திட்டத்தை வெற்றிகரமாக நிறைவு செய்யுங்கள்.",
+          "quiz": [
+            {
+              "id": "fr-fe-q1",
+              "type": "char_to_sound",
+              "prompt": "What sound does Ç (C-cedilla) always make in French?",
+              "tamilPrompt": "பிரெஞ்சில் Ç எழுத்து எப்போதும் எப்படி ஒலிக்கும்?",
+              "displayTarget": "Ç",
+              "audioText": "français",
+              "options": [
+                "Soft 's' sound (as in sun)",
+                "Hard 'k' sound",
+                "Silent letter",
+                "Nasal 'oh'"
+              ],
+              "correctAnswer": "Soft 's' sound (as in sun)",
+              "explanationEnglish": "The cedilla keeps C soft like 's' in words such as 'français'.",
+              "explanationTamil": "Ç எப்போதும் மென்மையான 'ஸ்' (s) ஒலியைத் தரும்."
+            },
+            {
+              "id": "fr-fe-q2",
+              "type": "listening_meaning",
+              "prompt": "Listen and pick the meaning of 'la maison'.",
+              "tamilPrompt": "ஒலியைக் கேட்டு 'la maison' என்பதன் பொருளைத் தேர்ந்தெடுக்கவும்.",
+              "audioText": "la maison",
+              "options": [
+                "the house · வீடு",
+                "the book · புத்தகம்",
+                "the bread · ரொட்டி",
+                "thank you · நன்றி"
+              ],
+              "correctAnswer": "the house · வீடு",
+              "explanationEnglish": "'La maison' means the house.",
+              "explanationTamil": "'La maison' என்றால் 'வீடு'."
+            },
+            {
+              "id": "fr-fe-q3",
+              "type": "sentence_order",
+              "prompt": "Arrange the words to say: 'I read a book.'",
+              "tamilPrompt": "'நான் ஒரு புத்தகம் படிக்கிறேன்' என்ற வாக்கியத்தை உருவாக்குங்கள்.",
+              "audioText": "Je lis un livre.",
+              "correctAnswer": "Je lis un livre",
+              "correctTokens": [
+                "Je",
+                "lis",
+                "un",
+                "livre"
+              ],
+              "distractorTokens": [
+                "une",
+                "pas"
+              ],
+              "explanationEnglish": "Subject (Je) + Verb (lis) + Masculine Article (un) + Noun (livre).",
+              "explanationTamil": "Je + lis + un + livre."
+            },
+            {
+              "id": "fr-fe-q4",
+              "type": "sentence_order",
+              "prompt": "Arrange the words to say: 'She does not speak French.'",
+              "tamilPrompt": "'அவள் பிரெஞ்சு பேசுவதில்லை' என்ற எதிர்மறை வாக்கியத்தை உருவாக்குங்கள்.",
+              "audioText": "Elle ne parle pas français.",
+              "correctAnswer": "Elle ne parle pas français",
+              "correctTokens": [
+                "Elle",
+                "ne",
+                "parle",
+                "pas",
+                "français"
+              ],
+              "distractorTokens": [
+                "nous",
+                "est-ce que"
+              ],
+              "explanationEnglish": "Wrap 'parle' inside 'ne ... pas'.",
+              "explanationTamil": "வினைச்சொல் 'parle'-க்கு இருபுறமும் 'ne ... pas' வரும்."
+            },
+            {
+              "id": "fr-fe-q5",
+              "type": "multiple_choice",
+              "prompt": "Which phrase correctly asks 'Do you speak French?'",
+              "tamilPrompt": "'நீங்கள் பிரெஞ்சு பேசுகிறீர்களா?' என்பதற்கான சரியான வினா எது?",
+              "options": [
+                "Est-ce que tu parles français ?",
+                "Tu ne parles pas français.",
+                "Hier j'ai parlé français.",
+                "Une grande maison."
+              ],
+              "correctAnswer": "Est-ce que tu parles français ?",
+              "explanationEnglish": "'Est-ce que' begins a polite yes/no question in French.",
+              "explanationTamil": "'Est-ce que' வாக்கியத்தைக் கேள்வியாக மாற்றுகிறது."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

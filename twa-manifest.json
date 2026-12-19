@@ -1,0 +1,41 @@
+{
+  "packageId": "app.fluentix.teacher",
+  "host": "ais-pre-7zc2kfw6um4ex3j5qzb2wa-949932509911.asia-northeast1.run.app",
+  "name": "FLUENTIX",
+  "launcherName": "FLUENTIX",
+  "display": "standalone",
+  "themeColor": "#1E1B4B",
+  "navigationColor": "#FFFBF2",
+  "navigationColorDark": "#020617",
+  "navigationDividerColor": "#1E1B4B",
+  "navigationDividerColorDark": "#1E1B4B",
+  "backgroundColor": "#020617",
+  "enableNotifications": true,
+  "startUrl": "/",
+  "iconUrl": "https://ais-pre-7zc2kfw6um4ex3j5qzb2wa-949932509911.asia-northeast1.run.app/pwa-512x512.png",
+  "maskableIconUrl": "https://ais-pre-7zc2kfw6um4ex3j5qzb2wa-949932509911.asia-northeast1.run.app/pwa-maskable-512x512.png",
+  "splashScreenFadeOutDuration": 300,
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "shortcuts": [
+    {
+      "name": "Continue German Lesson",
+      "shortName": "Learn",
+      "url": "/",
+      "chosenIconUrl": "https://ais-pre-7zc2kfw6um4ex3j5qzb2wa-949932509911.asia-northeast1.run.app/pwa-192x192.png"
+    }
+  ],
+  "generatorApp": "bubblewrap-cli",
+  "fallbackType": "customtabs",
+  "features": {
+    "playBilling": {
+      "enabled": false
+    }
+  },
+  "orientation": "portrait-primary",
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "fullScopeUrl": "https://ais-pre-7zc2kfw6um4ex3j5qzb2wa-949932509911.asia-northeast1.run.app/",
+  "minSdkVersion": 21
+}

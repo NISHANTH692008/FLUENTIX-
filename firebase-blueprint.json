@@ -1,0 +1,372 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated learner profile storing Google identity, 10-MCQ onboarding answers (college course, known languages, preferred target language), cartoon teacher preference, explanation language, daily XP/streak state, and study preferences.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Firebase Auth UID matching the document ID.",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "description": "Verified Google account email address (owner-only PII).",
+          "maxLength": 254
+        },
+        "displayName": {
+          "type": "string",
+          "description": "Learner display name from Google profile.",
+          "maxLength": 120
+        },
+        "fullName": {
+          "type": "string",
+          "description": "Learner full name entered during first-time profile setup or Settings.",
+          "maxLength": 120
+        },
+        "learnerAge": {
+          "type": "integer",
+          "description": "Learner age (5-100)."
+        },
+        "germanLevel": {
+          "type": "string",
+          "enum": ["Complete Beginner", "Beginner", "Intermediate"],
+          "description": "Learner German proficiency level."
+        },
+        "collegeCourse": {
+          "type": "string",
+          "description": "Course or degree entered/selected in onboarding Q7 (e.g. Engineering, BE ECE, CSE, MBA).",
+          "maxLength": 100
+        },
+        "knownLanguages": {
+          "type": "array",
+          "description": "Foreign or known languages specified by the learner in onboarding Q4 (0 to 10 items)."
+        },
+        "preferredLanguages": {
+          "type": "array",
+          "description": "Target interactive course IDs chosen to study on the dashboard (0 to 4 items from spanish, japanese, french, german)."
+        },
+        "onboardingAnswers": {
+          "type": "object",
+          "description": "Map of all 10 onboarding questionnaire answers (q1..q10) plus optional custom fields (q1Other, q2Other, q4Languages, q4Other, q6Other, q7CourseName)."
+        },
+        "onboardingCompleted": {
+          "type": "boolean",
+          "description": "True once all 10 onboarding questions have been submitted."
+        },
+        "activeLanguageId": {
+          "type": "string",
+          "enum": ["spanish", "japanese", "french", "german"],
+          "description": "Currently active target language course ID."
+        },
+        "showTamilExplanations": {
+          "type": "boolean",
+          "description": "Whether bilingual Tamil explanations are displayed."
+        },
+        "explanationLanguage": {
+          "type": "string",
+          "enum": ["tamil", "english", "hindi", "telugu", "malayalam", "bilingual"],
+          "description": "Preferred teaching explanation language."
+        },
+        "teacherCharacter": {
+          "type": "string",
+          "enum": ["male", "female"],
+          "description": "Selected cartoon teacher character (Herr Lukas male or Frau Clara female)."
+        },
+        "teacherAge": {
+          "type": "integer",
+          "enum": [25, 35],
+          "description": "Selected cartoon teacher age persona (25 or 35 years)."
+        },
+        "avatarId": {
+          "type": "string",
+          "description": "Selected cartoon learning avatar ID from onboarding Q10.",
+          "maxLength": 50
+        },
+        "playbackSpeed": {
+          "type": "number",
+          "description": "Preferred TTS speaking speed multiplier (0.7 to 1.15)."
+        },
+        "speechRate": {
+          "type": "string",
+          "enum": ["normal", "slow"],
+          "description": "Preferred audio playback speed."
+        },
+        "totalXp": {
+          "type": "integer",
+          "description": "Cumulative XP earned across all lessons and flashcards."
+        },
+        "dailyGoalXp": {
+          "type": "integer",
+          "description": "Daily XP goal configured during onboarding or dashboard."
+        },
+        "todayXp": {
+          "type": "integer",
+          "description": "XP earned on todayDate."
+        },
+        "todayDate": {
+          "type": "string",
+          "description": "Local YYYY-MM-DD date string corresponding to todayXp.",
+          "minLength": 10,
+          "maxLength": 10,
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "streakDays": {
+          "type": "integer",
+          "description": "Consecutive study days streak."
+        },
+        "lastStudyDate": {
+          "type": "string",
+          "description": "Last YYYY-MM-DD date the learner earned XP.",
+          "minLength": 10,
+          "maxLength": 10,
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "studiedDates": {
+          "type": "array",
+          "description": "Recent YYYY-MM-DD study dates (max 30)."
+        },
+        "reminderEnabled": {
+          "type": "boolean",
+          "description": "Whether daily practice reminders are enabled."
+        },
+        "reminderTime": {
+          "type": "string",
+          "description": "Preferred HH:MM 24-hour daily reminder time.",
+          "minLength": 5,
+          "maxLength": 5,
+          "pattern": "^\\d{2}:\\d{2}$"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when profile was created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when profile was last updated."
+        }
+      },
+      "required": [
+        "uid",
+        "email",
+        "displayName",
+        "collegeCourse",
+        "knownLanguages",
+        "preferredLanguages",
+        "onboardingAnswers",
+        "onboardingCompleted",
+        "activeLanguageId",
+        "showTamilExplanations",
+        "speechRate",
+        "totalXp",
+        "dailyGoalXp",
+        "todayXp",
+        "todayDate",
+        "streakDays",
+        "studiedDates",
+        "reminderEnabled",
+        "reminderTime",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "LeaderboardEntry": {
+      "title": "LeaderboardEntry",
+      "description": "Public registered learner leaderboard record showing learner photo URL, name, XP, streak, college course, and completed lessons count.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Owner Firebase Auth UID.",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "displayName": {
+          "type": "string",
+          "description": "Public learner display name.",
+          "maxLength": 120
+        },
+        "photoUrl": {
+          "type": "string",
+          "description": "Google profile picture URL.",
+          "maxLength": 500
+        },
+        "collegeCourse": {
+          "type": "string",
+          "description": "College course or degree program.",
+          "maxLength": 100
+        },
+        "activeLanguageId": {
+          "type": "string",
+          "enum": ["spanish", "japanese", "french", "german"],
+          "description": "Current target language course."
+        },
+        "totalXp": {
+          "type": "integer",
+          "description": "Total cumulative XP earned in app."
+        },
+        "streakDays": {
+          "type": "integer",
+          "description": "Current active study day streak."
+        },
+        "completedLessonsCount": {
+          "type": "integer",
+          "description": "Number of passed lessons."
+        },
+        "mascotAvatar": {
+          "type": "string",
+          "description": "Cartoon mascot or teacher avatar identifier.",
+          "maxLength": 50
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of last sync."
+        }
+      },
+      "required": [
+        "uid",
+        "displayName",
+        "collegeCourse",
+        "activeLanguageId",
+        "totalXp",
+        "streakDays",
+        "completedLessonsCount",
+        "updatedAt"
+      ]
+    },
+    "CourseProgress": {
+      "title": "CourseProgress",
+      "description": "Per-language lesson completion, quiz scores, practiced characters, and flashcard mastery for a single user.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Owner Firebase Auth UID.",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "languageId": {
+          "type": "string",
+          "enum": ["spanish", "japanese", "french", "german"],
+          "description": "Language course ID matching the document ID."
+        },
+        "lessons": {
+          "type": "object",
+          "description": "Map of lessonId to lesson completion, bestScore, attempts, and practicedItems."
+        },
+        "flashcards": {
+          "type": "object",
+          "description": "Map of flashcard ID to mastery status."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when course progress was last saved."
+        }
+      },
+      "required": ["uid", "languageId", "lessons", "flashcards", "updatedAt"]
+    },
+    "TestHistoryEntry": {
+      "title": "TestHistoryEntry",
+      "description": "Immutable record of a learner's MCQ test submission including marks out of 20, percentage, and pass/fail status.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Owner Firebase Auth UID.",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "languageId": {
+          "type": "string",
+          "enum": ["spanish", "japanese", "french", "german"],
+          "description": "Course ID for the test."
+        },
+        "lessonId": {
+          "type": "string",
+          "description": "Lesson identifier.",
+          "maxLength": 80
+        },
+        "lessonTitle": {
+          "type": "string",
+          "description": "Human-readable lesson title.",
+          "maxLength": 150
+        },
+        "scoreMarks": {
+          "type": "integer",
+          "description": "Number of marks obtained."
+        },
+        "totalMarks": {
+          "type": "integer",
+          "description": "Maximum marks in the exam."
+        },
+        "scorePercent": {
+          "type": "integer",
+          "description": "Percentage score (0-100)."
+        },
+        "passed": {
+          "type": "boolean",
+          "description": "True if scorePercent >= 90."
+        },
+        "submittedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "ISO timestamp when submitted."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when stored."
+        }
+      },
+      "required": [
+        "uid",
+        "languageId",
+        "lessonId",
+        "lessonTitle",
+        "scoreMarks",
+        "totalMarks",
+        "scorePercent",
+        "passed",
+        "submittedAt",
+        "createdAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": {
+        "$ref": "#/entities/UserProfile"
+      },
+      "description": "Private learner profile containing Google account PII, 10-MCQ onboarding responses, teacher character, and study settings. Strictly restricted to the verified owner."
+    },
+    "/users/{userId}/courseProgress/{languageId}": {
+      "schema": {
+        "$ref": "#/entities/CourseProgress"
+      },
+      "description": "Per-course lesson scores and flashcard mastery subcollection belonging to the user."
+    },
+    "/users/{userId}/testHistory/{attemptId}": {
+      "schema": {
+        "$ref": "#/entities/TestHistoryEntry"
+      },
+      "description": "Immutable per-attempt MCQ exam history stored independently per user."
+    },
+    "/leaderboard/{userId}": {
+      "schema": {
+        "$ref": "#/entities/LeaderboardEntry"
+      },
+      "description": "Registered-users-only public directory for learner rankings, profile pictures, XP, and completed lessons. Readable to all signed-in learners, writable only by document owner."
+    }
+  }
+}

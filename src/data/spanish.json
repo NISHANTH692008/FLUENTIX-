@@ -1,0 +1,2463 @@
+{
+  "id": "spanish",
+  "name": "Spanish",
+  "nativeName": "Español",
+  "tamilName": "ஸ்பானிஷ்",
+  "speechLang": "es-ES",
+  "scriptLabel": "Phonetic Latin + Ñ",
+  "levelRange": "Zero to Intermediate",
+  "overviewEnglish": "Spanish is one of the most phonetic languages in the world: once you master its five pure vowels and key consonants, you can read almost any word aloud accurately.",
+  "overviewTamil": "ஸ்பானிஷ் எழுத்துக்கள் ஒலிக்கும் விதத்தில் மிகவும் எளிமையானவை. ஐந்து உயிரெழுத்துக்களையும் முக்கிய மெய்யெழுத்துக்களையும் கற்றவுடன் எளிதாகப் படிக்கலாம்.",
+  "units": [
+    {
+      "id": "es-unit-1",
+      "stageNumber": 1,
+      "stageName": "Alphabet A–Z & Special Letters",
+      "tamilStageName": "எழுத்துக்களும் ஒலிகளும்",
+      "description": "Learn every Spanish letter from A to Z plus Ñ and RR one character at a time with pronunciation, Tamil guides, audio, and writing practice.",
+      "lessons": [
+        {
+          "id": "es-alpha-1",
+          "unitId": "es-unit-1",
+          "order": 1,
+          "type": "alphabet",
+          "title": "Spanish Alphabet A – G",
+          "tamilTitle": "ஸ்பானிஷ் எழுத்துக்கள் A முதல் G வரை",
+          "subtitle": "Learn A, B, C, D, E, F, G one letter at a time with writing practice",
+          "estimatedMinutes": 10,
+          "passScore": 90,
+          "teachingIntroEnglish": "Welcome to the Spanish Alphabet! Let us begin from A to G. Study each character, listen to its sound, and practice writing it before taking the 90% quiz.",
+          "teachingIntroTamil": "ஸ்பானிஷ் அகரவரிசைக்கு நல்வரவு! முதலில் A முதல் G வரையிலான எழுத்துக்களை ஒலி, விளக்கம் மற்றும் எழுதும் பயிற்சியுடன் கற்போம்.",
+          "alphabetItems": [
+            {
+              "id": "es-char-a",
+              "character": "A",
+              "uppercase": "A",
+              "lowercase": "a",
+              "pronunciation": "ah",
+              "phoneticGuide": "/a/ as in 'father'",
+              "audioText": "a",
+              "englishExplanation": "The letter A always makes an open 'ah' sound—never 'ay' as in 'cake'.",
+              "tamilExplanation": "தமிழ் எழுத்து 'அ' அல்லது 'ஆ' போல வாயைத் திறந்து சுத்தமாக ஒலிக்கவும்.",
+              "howToPronounceEnglish": "Drop your jaw slightly, keep your tongue flat at the bottom of your mouth, and say a crisp 'ah'.",
+              "howToPronounceTamil": "தாடையை லேசாகத் தாழ்த்தி, நாக்கைத் தட்டையாக வைத்து 'அ' எனக் குறுகலாக ஒலிக்கவும்.",
+              "strokeHint": "Draw two angled lines meeting at the top peak, then connect them with a horizontal crossbar.",
+              "exampleWord": {
+                "word": "agua",
+                "pronunciation": "AH-gwah",
+                "englishMeaning": "water",
+                "tamilMeaning": "தண்ணீர்",
+                "audioText": "agua"
+              }
+            },
+            {
+              "id": "es-char-b",
+              "character": "B",
+              "uppercase": "B",
+              "lowercase": "b",
+              "pronunciation": "beh / b",
+              "phoneticGuide": "IPA: /b/ · Letter name: beh",
+              "audioText": "be",
+              "englishExplanation": "Spanish B sounds just like English 'b' at the start of words. Between vowels, let your lips touch very lightly.",
+              "tamilExplanation": "ஸ்பானிஷ் B எழுத்து சொல்லின் தொடக்கத்தில் ஆங்கில 'b' போலவும், உயிரெழுத்துகளுக்கு இடையே மென்மையாகவும் ஒலிக்கும்.",
+              "howToPronounceEnglish": "Close both lips gently and release a soft 'b' sound without a heavy puff of air.",
+              "howToPronounceTamil": "இரு உதடுகளையும் மெதுவாக மூடித் திறந்து 'ப' ஒலியைச் சொல்லவும்.",
+              "strokeHint": "Draw one straight line down, then add two rounded loops on the right.",
+              "exampleWord": {
+                "word": "bueno",
+                "pronunciation": "BWEH-noh",
+                "englishMeaning": "good",
+                "tamilMeaning": "நல்ல",
+                "audioText": "bueno"
+              }
+            },
+            {
+              "id": "es-char-c",
+              "character": "C",
+              "uppercase": "C",
+              "lowercase": "c",
+              "pronunciation": "k / th (seh)",
+              "phoneticGuide": "IPA: /k/ or /θ/ · Letter name: seh",
+              "audioText": "ce",
+              "englishExplanation": "C has two easy rules: before A, O, U it sounds like 'k' (casa). Before E or I it sounds like 's' (Latin America) or 'th' (Spain).",
+              "tamilExplanation": "C எழுத்திற்கு 2 விதிகள்: A, O, U முன் 'க' (k) எனவும், E, I முன் 'ச' (s) எனவும் ஒலிக்கும்.",
+              "howToPronounceEnglish": "Say a crisp 'k' in 'casa' and a clean 's' in 'cinco'.",
+              "howToPronounceTamil": "'casa' என்பதில் 'க' போலவும் 'cinco' என்பதில் 'ச' போலவும் ஒலிக்கவும்.",
+              "strokeHint": "Curve smoothly from top right down and around to bottom right in one open arc.",
+              "exampleWord": {
+                "word": "casa",
+                "pronunciation": "KAH-sah",
+                "englishMeaning": "house",
+                "tamilMeaning": "வீடு",
+                "audioText": "casa"
+              }
+            },
+            {
+              "id": "es-char-d",
+              "character": "D",
+              "uppercase": "D",
+              "lowercase": "d",
+              "pronunciation": "deh / d",
+              "phoneticGuide": "IPA: /d/ · Letter name: deh",
+              "audioText": "de",
+              "englishExplanation": "Spanish D is softer than English 'd': your tongue touches the back of your upper front teeth (like Tamil 'த'/soft dental d).",
+              "tamilExplanation": "ஸ்பானிஷ் D மிகவும் மென்மையானது; நாக்கு மேல் பற்களின் பின்புறத்தைத் தொடும் (தமிழ் 'த/ட' ஒலிக்கு நெருக்கமானது).",
+              "howToPronounceEnglish": "Touch the tip of your tongue gently behind your upper teeth rather than the roof of your mouth.",
+              "howToPronounceTamil": "நாக்கின் நுனியை மேல் பற்களின் பின்புறம் வைத்து மென்மையாக ஒலிக்கவும்.",
+              "strokeHint": "Draw a straight vertical line down, then curve one large loop from top to bottom.",
+              "exampleWord": {
+                "word": "día",
+                "pronunciation": "DEE-ah",
+                "englishMeaning": "day",
+                "tamilMeaning": "நாள்",
+                "audioText": "día"
+              }
+            },
+            {
+              "id": "es-char-e",
+              "character": "E",
+              "uppercase": "E",
+              "lowercase": "e",
+              "pronunciation": "eh",
+              "phoneticGuide": "/e/ as in 'met'",
+              "audioText": "e",
+              "englishExplanation": "Spanish E always sounds like a short, steady 'eh'—without sliding into 'ee'.",
+              "tamilExplanation": "தமிழ் எழுத்து 'எ' போல எப்போதும் குறுகிய 'எ' ஒலியாகவே இருக்கும்.",
+              "howToPronounceEnglish": "Pull the corners of your mouth slightly outward like a gentle smile and say 'eh'.",
+              "howToPronounceTamil": "உதடுகளை லேசாகப் புன்னகைப்பது போல விரித்து 'எ' என்று ஒலிக்கவும்.",
+              "strokeHint": "Draw one vertical spine down, then three horizontal arms extending right from top, middle, and bottom.",
+              "exampleWord": {
+                "word": "elefante",
+                "pronunciation": "eh-leh-FAHN-teh",
+                "englishMeaning": "elephant",
+                "tamilMeaning": "யானை",
+                "audioText": "elefante"
+              }
+            },
+            {
+              "id": "es-char-f",
+              "character": "F",
+              "uppercase": "F",
+              "lowercase": "f",
+              "pronunciation": "eh-feh / f",
+              "phoneticGuide": "IPA: /f/ · Letter name: efe",
+              "audioText": "efe",
+              "englishExplanation": "F is always pronounced exactly like English 'f' in 'family'. No surprises!",
+              "tamilExplanation": "ஸ்பானிஷ் F எப்போதும் ஆங்கில 'f' போலவே 'ஃப' எனத் தெளிவாக ஒலிக்கும்.",
+              "howToPronounceEnglish": "Rest your upper front teeth lightly on your bottom lip and blow air gently.",
+              "howToPronounceTamil": "மேல் பற்களை கீழ் உதட்டில் லேசாக வைத்துக் காற்றை வெளிவிடவும்.",
+              "strokeHint": "Draw one vertical line down, then add a top bar and a shorter middle bar to the right.",
+              "exampleWord": {
+                "word": "familia",
+                "pronunciation": "fah-MEE-lyah",
+                "englishMeaning": "family",
+                "tamilMeaning": "குடும்பம்",
+                "audioText": "familia"
+              }
+            },
+            {
+              "id": "es-char-g",
+              "character": "G",
+              "uppercase": "G",
+              "lowercase": "g",
+              "pronunciation": "heh / g",
+              "phoneticGuide": "IPA: /g/ or /x/ · Letter name: heh",
+              "audioText": "ge",
+              "englishExplanation": "Before A, O, U, Spanish G sounds like hard 'g' in 'go' (gato). Before E or I, it makes a breathy 'h' sound (gente).",
+              "tamilExplanation": "A, O, U முன் G என்பது 'க' (g as in go) எனவும், E, I முன் 'ஹ' (h) எனவும் ஒலிக்கும்.",
+              "howToPronounceEnglish": "Use a hard 'g' for gato, and a gentle breathy 'h' from the throat for gente.",
+              "howToPronounceTamil": "'gato' என்பதில் 'க' எனவும் 'gente' என்பதில் 'ஹ' எனவும் ஒலிக்கவும்.",
+              "strokeHint": "Draw a large C curve, then add a short horizontal bar inward at the middle.",
+              "exampleWord": {
+                "word": "gato",
+                "pronunciation": "GAH-toh",
+                "englishMeaning": "cat",
+                "tamilMeaning": "பூனை",
+                "audioText": "gato"
+              }
+            }
+          ],
+          "quiz": [
+            {
+              "id": "es-a1-q1",
+              "type": "sound_to_char",
+              "prompt": "Listen to the word and pick the letter that starts 'casa' (house).",
+              "tamilPrompt": "ஒலியைக் கேட்டு 'casa' (வீடு) தொடங்கும் எழுத்தைத் தேர்ந்தெடுக்கவும்.",
+              "audioText": "casa",
+              "options": [
+                "C",
+                "A",
+                "E",
+                "F"
+              ],
+              "correctAnswer": "C",
+              "explanationEnglish": "'Casa' begins with C, which makes a hard 'k' sound before A.",
+              "explanationTamil": "'Casa' என்பது C எழுத்தில் தொடங்குகிறது (A முன் 'க' ஒலி)."
+            },
+            {
+              "id": "es-a1-q2",
+              "type": "char_to_sound",
+              "prompt": "How is the Spanish vowel E always pronounced?",
+              "tamilPrompt": "ஸ்பானிஷ் உயிரெழுத்து E எப்போதும் எவ்வாறு ஒலிக்கும்?",
+              "displayTarget": "E",
+              "audioText": "elefante",
+              "options": [
+                "eh (like 'met')",
+                "ee (like 'see')",
+                "ay-ee",
+                "uh"
+              ],
+              "correctAnswer": "eh (like 'met')",
+              "explanationEnglish": "Spanish E always makes a crisp 'eh' sound as in 'elefante'.",
+              "explanationTamil": "ஸ்பானிஷ் E எப்போதும் 'எ' (eh) எனத் தெளிவாக ஒலிக்கும்."
+            },
+            {
+              "id": "es-a1-q3",
+              "type": "multiple_choice",
+              "prompt": "Which letter is pronounced with a soft dental tongue position behind your upper teeth in 'día'?",
+              "tamilPrompt": "'día' (நாள்) என்ற சொல்லில் மென்மையாக மேல் பற்களின் பின் ஒலிக்கும் எழுத்து எது?",
+              "displayTarget": "D",
+              "audioText": "día",
+              "options": [
+                "D",
+                "B",
+                "F",
+                "G"
+              ],
+              "correctAnswer": "D",
+              "explanationEnglish": "Spanish D in 'día' is gently pronounced behind your upper teeth.",
+              "explanationTamil": "D எழுத்து மேல் பற்களின் பின்புறம் மென்மையாக ஒலிக்கிறது."
+            },
+            {
+              "id": "es-a1-q4",
+              "type": "multiple_choice",
+              "prompt": "Which Spanish vowel sounds like Tamil 'அ' / 'father'?",
+              "tamilPrompt": "தமிழ் 'அ' ஒலிக்கு இணையான ஸ்பானிஷ் உயிரெழுத்து எது?",
+              "displayTarget": "அ / ah",
+              "audioText": "agua",
+              "options": [
+                "A",
+                "E",
+                "B",
+                "G"
+              ],
+              "correctAnswer": "A",
+              "explanationEnglish": "The letter A always makes the open 'ah' sound, just like in 'agua'.",
+              "explanationTamil": "A என்ற எழுத்து எப்போதும் 'அ/ஆ' போல 'ah' ஒலியைக் கொடுக்கும்."
+            },
+            {
+              "id": "es-a1-q5",
+              "type": "recognition_writing",
+              "prompt": "Which example word begins with G and means 'cat'?",
+              "tamilPrompt": "G எழுத்தில் தொடங்கும் 'பூனை' என்ற பொருள் கொண்ட சொல் எது?",
+              "displayTarget": "G",
+              "audioText": "gato",
+              "options": [
+                "gato (cat)",
+                "bueno (good)",
+                "familia (family)",
+                "agua (water)"
+              ],
+              "correctAnswer": "gato (cat)",
+              "explanationEnglish": "'Gato' starts with G (hard 'g' sound before A).",
+              "explanationTamil": "'Gato' (பூனை) G எழுத்தில் தொடங்குகிறது."
+            }
+          ]
+        },
+        {
+          "id": "es-alpha-2",
+          "unitId": "es-unit-1",
+          "order": 2,
+          "type": "alphabet",
+          "title": "Spanish Alphabet H – N & Ñ",
+          "tamilTitle": "ஸ்பானிஷ் எழுத்துக்கள் H முதல் N & Ñ வரை",
+          "subtitle": "Learn H, I, J, K, L, M, N and unique Spanish Ñ",
+          "estimatedMinutes": 10,
+          "passScore": 90,
+          "teachingIntroEnglish": "Continue from H through N—including silent H, throaty J, and Spain's signature letter Ñ!",
+          "teachingIntroTamil": "H முதல் N வரையும், சிறப்பு எழுத்து Ñ-வையும் ஒலி மற்றும் எழுத்துப் பயிற்சியுடன் கற்போம்.",
+          "alphabetItems": [
+            {
+              "id": "es-char-h",
+              "character": "H",
+              "uppercase": "H",
+              "lowercase": "h",
+              "pronunciation": "silent",
+              "phoneticGuide": "Silent (0 sound)",
+              "audioText": "hache",
+              "englishExplanation": "In Spanish, the letter H is ALWAYS silent! Ignore it when speaking and jump straight to the next vowel.",
+              "tamilExplanation": "ஸ்பானிஷில் H எழுத்து எப்போதும் ஒலிக்காது (Silent). அடுத்த உயிரெழுத்திலிருந்தே படிக்கவும்.",
+              "howToPronounceEnglish": "Do not blow air for H. For 'hola', simply pronounce 'OH-lah'.",
+              "howToPronounceTamil": "H-க்காக மூச்சுக் காற்று விட வேண்டாம். 'hola' என்பதை 'ஒலா' எனப் படிக்கவும்.",
+              "strokeHint": "Draw two parallel vertical bars, then connect their midpoints with one horizontal bar.",
+              "exampleWord": {
+                "word": "hola",
+                "pronunciation": "OH-lah",
+                "englishMeaning": "hello",
+                "tamilMeaning": "வணக்கம்",
+                "audioText": "hola"
+              }
+            },
+            {
+              "id": "es-char-i",
+              "character": "I",
+              "uppercase": "I",
+              "lowercase": "i",
+              "pronunciation": "ee",
+              "phoneticGuide": "/i/ as in 'machine'",
+              "audioText": "i",
+              "englishExplanation": "Spanish I always sounds like 'ee' in 'see', never like the English word 'eye'.",
+              "tamilExplanation": "தமிழ் எழுத்து 'இ' அல்லது 'ஈ' போல எப்போதும் ஒலிக்கும்.",
+              "howToPronounceEnglish": "Raise the front of your tongue close to the roof of your mouth and say a bright 'ee'.",
+              "howToPronounceTamil": "நாக்கின் முன்பகுதியை மேல் அண்ணத்திற்கு அருகில் உயர்த்தி 'இ' எனத் தெளிவாக ஒலிக்கவும்.",
+              "strokeHint": "Draw a straight vertical line downward; add top and bottom serif bars for uppercase.",
+              "exampleWord": {
+                "word": "isla",
+                "pronunciation": "EES-lah",
+                "englishMeaning": "island",
+                "tamilMeaning": "தீவு",
+                "audioText": "isla"
+              }
+            },
+            {
+              "id": "es-char-j",
+              "character": "J",
+              "uppercase": "J",
+              "lowercase": "j",
+              "pronunciation": "kh / h",
+              "phoneticGuide": "/x/ strong breathy 'h'",
+              "audioText": "jota",
+              "englishExplanation": "Spanish J never sounds like 'j' in 'jam'. It makes a strong breathy 'h' sound from the back of the mouth.",
+              "tamilExplanation": "ஸ்பானிஷ் J 'ஜ' என ஒலிக்காது! தொண்டையின் பின்பகுதியிலிருந்து அழுத்தமான 'ஹ' ஒலியாக வரும்.",
+              "howToPronounceEnglish": "Raise the back of your tongue slightly and exhale firmly as if fogging up a mirror: 'hhh'.",
+              "howToPronounceTamil": "தொண்டையின் பின்பகுதியில் இருந்து அழுத்தமாகக் காற்றை வெளிவிட்டு 'ஹ்' என ஒலிக்கவும்.",
+              "strokeHint": "Draw a vertical line down, curve smoothly left into a hook at the base, and add a top bar.",
+              "exampleWord": {
+                "word": "jugo",
+                "pronunciation": "HOO-goh",
+                "englishMeaning": "juice",
+                "tamilMeaning": "பழச்சாறு",
+                "audioText": "jugo"
+              }
+            },
+            {
+              "id": "es-char-k",
+              "character": "K",
+              "uppercase": "K",
+              "lowercase": "k",
+              "pronunciation": "kah / k",
+              "phoneticGuide": "IPA: /k/ · Letter name: ka",
+              "audioText": "ka",
+              "englishExplanation": "K appears mostly in borrowed international words like 'kilo' or 'kilómetro', and sounds like a crisp 'k'.",
+              "tamilExplanation": "K என்பது 'kilo' போன்ற சர்வதேசச் சொற்களில் வரும்; இது 'க' (k) என ஒலிக்கும்.",
+              "howToPronounceEnglish": "Release a clean, soft 'k' without a heavy burst of air.",
+              "howToPronounceTamil": "அதிக காற்று இல்லாமல் தெளிவாக 'க' என ஒலிக்கவும்.",
+              "strokeHint": "Draw a vertical line down, then add two angled strokes meeting at the middle.",
+              "exampleWord": {
+                "word": "kilo",
+                "pronunciation": "KEE-loh",
+                "englishMeaning": "kilogram",
+                "tamilMeaning": "கிலோ",
+                "audioText": "kilo"
+              }
+            },
+            {
+              "id": "es-char-l",
+              "character": "L",
+              "uppercase": "L",
+              "lowercase": "l",
+              "pronunciation": "eh-leh / l",
+              "phoneticGuide": "IPA: /l/ · Letter name: ele",
+              "audioText": "ele",
+              "englishExplanation": "Single L sounds like a bright, clear 'l' (libro). Note: double LL sounds like 'y' in 'yes' (llama).",
+              "tamilExplanation": "ஒற்றை L என்பது 'ல' (l) என ஒலிக்கும். இரட்டை LL வந்தால் 'ய' (y) என ஒலிக்கும்.",
+              "howToPronounceEnglish": "Press the tip of your tongue lightly behind your upper front teeth for a bright 'l'.",
+              "howToPronounceTamil": "நாக்கின் நுனியை மேல் பற்களின் பின் வைத்துத் தெளிவான 'ல' ஒலியைச் சொல்லவும்.",
+              "strokeHint": "Draw a straight line down, then go horizontally right at the bottom.",
+              "exampleWord": {
+                "word": "libro",
+                "pronunciation": "LEE-broh",
+                "englishMeaning": "book",
+                "tamilMeaning": "புத்தகம்",
+                "audioText": "libro"
+              }
+            },
+            {
+              "id": "es-char-m",
+              "character": "M",
+              "uppercase": "M",
+              "lowercase": "m",
+              "pronunciation": "eh-meh / m",
+              "phoneticGuide": "IPA: /m/ · Letter name: eme",
+              "audioText": "eme",
+              "englishExplanation": "M sounds identical to English 'm' and Tamil 'ம' (mano = hand).",
+              "tamilExplanation": "M என்பது ஆங்கில 'm' மற்றும் தமிழ் 'ம' போலவே எளிதாக ஒலிக்கும்.",
+              "howToPronounceEnglish": "Close both lips comfortably and hum through your nose.",
+              "howToPronounceTamil": "இரு உதடுகளையும் மூடி மூக்கொலியுடன் 'ம' என ஒலிக்கவும்.",
+              "strokeHint": "Draw vertical line up, slant down to center, slant up, then straight down.",
+              "exampleWord": {
+                "word": "mano",
+                "pronunciation": "MAH-noh",
+                "englishMeaning": "hand",
+                "tamilMeaning": "கை",
+                "audioText": "mano"
+              }
+            },
+            {
+              "id": "es-char-n",
+              "character": "N",
+              "uppercase": "N",
+              "lowercase": "n",
+              "pronunciation": "eh-neh / n",
+              "phoneticGuide": "IPA: /n/ · Letter name: ene",
+              "audioText": "ene",
+              "englishExplanation": "N sounds just like English 'n' (noche = night). Do not confuse N with Ñ (which has a wave mark on top!).",
+              "tamilExplanation": "N என்பது தமிழ் 'ந/ன' போல ஒலிக்கும். மேலே அலையுடன் வரும் Ñ எழுத்திலிருந்து இது வேறுபட்டது.",
+              "howToPronounceEnglish": "Touch your tongue tip behind your top teeth and let the sound hum.",
+              "howToPronounceTamil": "நாக்கு நுனியை மேல் பற்களின் பின் வைத்து 'ந' ஒலியை எழுப்பவும்.",
+              "strokeHint": "Draw straight up, slant down diagonally to bottom right, then straight up.",
+              "exampleWord": {
+                "word": "noche",
+                "pronunciation": "NOH-cheh",
+                "englishMeaning": "night",
+                "tamilMeaning": "இரவு",
+                "audioText": "noche"
+              }
+            },
+            {
+              "id": "es-char-enie",
+              "character": "Ñ",
+              "uppercase": "Ñ",
+              "lowercase": "ñ",
+              "pronunciation": "ny",
+              "phoneticGuide": "/ɲ/ as in 'canyon'",
+              "audioText": "eñe",
+              "englishExplanation": "Ñ (eñe) is a unique Spanish letter with a tilde wave on top. It sounds like 'ny' in 'canyon'.",
+              "tamilExplanation": "Ñ என்பது ஸ்பானிஷின் தனித்துவ எழுத்து. தமிழ் 'ஞ' (நிய) போல ஒலிக்கும்.",
+              "howToPronounceEnglish": "Press the middle of your tongue gently against the roof of your mouth while saying 'n' and 'y' together.",
+              "howToPronounceTamil": "நாக்கின் நடுப்பகுதியை மேல் அண்ணத்தில் தொட்டு 'ஞ' போல 'ந்ய' என ஒலிக்கவும்.",
+              "strokeHint": "Write a standard capital N, then draw a small wavy tilde (~) smoothly above the top.",
+              "exampleWord": {
+                "word": "niño",
+                "pronunciation": "NEE-nyoh",
+                "englishMeaning": "boy / child",
+                "tamilMeaning": "சிறுவன் / குழந்தை",
+                "audioText": "niño"
+              }
+            }
+          ],
+          "quiz": [
+            {
+              "id": "es-a2-q1",
+              "type": "multiple_choice",
+              "prompt": "How is the letter H pronounced in Spanish words like 'hola'?",
+              "tamilPrompt": "'hola' என்ற சொல்லில் H எழுத்து எவ்வாறு ஒலிக்கிறது?",
+              "displayTarget": "H",
+              "audioText": "hola",
+              "options": [
+                "Completely silent",
+                "Strong 'h'",
+                "Like 'ch'",
+                "Like 'k'"
+              ],
+              "correctAnswer": "Completely silent",
+              "explanationEnglish": "H is always silent in Spanish ('hola' sounds like OH-lah).",
+              "explanationTamil": "ஸ்பானிஷில் H எப்போதும் ஒலிக்காமல் மௌனமாக இருக்கும்."
+            },
+            {
+              "id": "es-a2-q2",
+              "type": "sound_to_char",
+              "prompt": "Listen and identify the letter making the 'ny' sound in 'niño'.",
+              "tamilPrompt": "'niño' சொல்லில் 'ஞ' (ny) ஒலியைத் தரும் எழுத்து எது?",
+              "audioText": "niño",
+              "options": [
+                "Ñ",
+                "N",
+                "M",
+                "L"
+              ],
+              "correctAnswer": "Ñ",
+              "explanationEnglish": "Ñ (with the tilde ~ on top) makes the 'ny' sound in 'niño'.",
+              "explanationTamil": "Ñ எழுத்து 'ஞ' (ny) ஒலியைத் தரும்."
+            },
+            {
+              "id": "es-a2-q3",
+              "type": "char_to_sound",
+              "prompt": "What sound does J make in 'jugo' (juice)?",
+              "tamilPrompt": "'jugo' என்பதில் J எவ்வாறு ஒலிக்கிறது?",
+              "displayTarget": "J",
+              "audioText": "jugo",
+              "options": [
+                "Breathy 'h/kh' sound",
+                "English 'j' as in jump",
+                "Silent",
+                "Like 'm'"
+              ],
+              "correctAnswer": "Breathy 'h/kh' sound",
+              "explanationEnglish": "Spanish J always produces a throaty 'h/kh' sound.",
+              "explanationTamil": "ஸ்பானிஷ் J எப்போதும் 'ஹ/க' மூச்சு ஒலியாக வரும்."
+            },
+            {
+              "id": "es-a2-q4",
+              "type": "multiple_choice",
+              "prompt": "Which Spanish vowel always sounds like 'ee' in 'isla' (island)?",
+              "tamilPrompt": "'isla' என்ற சொல்லில் 'ஈ' (ee) என ஒலிக்கும் உயிரெழுத்து எது?",
+              "audioText": "isla",
+              "options": [
+                "I",
+                "H",
+                "K",
+                "N"
+              ],
+              "correctAnswer": "I",
+              "explanationEnglish": "Spanish I always sounds like 'ee'.",
+              "explanationTamil": "ஸ்பானிஷ் I எப்போதும் 'இ/ஈ' என ஒலிக்கும்."
+            },
+            {
+              "id": "es-a2-q5",
+              "type": "recognition_writing",
+              "prompt": "Which example word begins with L and means 'book'?",
+              "tamilPrompt": "L எழுத்தில் தொடங்கும் 'புத்தகம்' என்ற பொருள் கொண்ட சொல் எது?",
+              "audioText": "libro",
+              "options": [
+                "libro (book)",
+                "mano (hand)",
+                "noche (night)",
+                "kilo (kilogram)"
+              ],
+              "correctAnswer": "libro (book)",
+              "explanationEnglish": "'Libro' starts with a clear L and means book.",
+              "explanationTamil": "'Libro' (புத்தகம்) L எழுத்தில் தொடங்குகிறது."
+            }
+          ]
+        },
+        {
+          "id": "es-alpha-3",
+          "unitId": "es-unit-1",
+          "order": 3,
+          "type": "alphabet",
+          "title": "Spanish Alphabet O – T & RR",
+          "tamilTitle": "ஸ்பானிஷ் எழுத்துக்கள் O முதல் T & RR வரை",
+          "subtitle": "Learn O, P, Q, R, RR, S, and T with clear pronunciation guides",
+          "estimatedMinutes": 10,
+          "passScore": 90,
+          "teachingIntroEnglish": "Master letters O through T, including the silent 'u' after Q (queso) and rolling double RR (perro).",
+          "teachingIntroTamil": "O முதல் T வரையிலான எழுத்துக்களையும், Q விதியையும், இரட்டை RR ஒலியையும் கற்போம்.",
+          "alphabetItems": [
+            {
+              "id": "es-char-o",
+              "character": "O",
+              "uppercase": "O",
+              "lowercase": "o",
+              "pronunciation": "oh",
+              "phoneticGuide": "/o/ as in 'or'",
+              "audioText": "o",
+              "englishExplanation": "Spanish O is a pure rounded 'oh'—keep your lips still so it does not turn into 'oh-w'.",
+              "tamilExplanation": "தமிழ் எழுத்து 'ஒ' போல உதடுகளை வட்டமாக வைத்து அசையாமல் ஒலிக்கவும்.",
+              "howToPronounceEnglish": "Shape your lips into a small firm circle and voice a clean 'oh'.",
+              "howToPronounceTamil": "உதடுகளைச் சிறிய வட்ட வடிவில் வைத்து 'ஒ' என்ற ஒலியைச் சுத்தமாக எழுப்பவும்.",
+              "strokeHint": "Start at the top and trace one continuous counter-clockwise oval back to the top.",
+              "exampleWord": {
+                "word": "oso",
+                "pronunciation": "OH-soh",
+                "englishMeaning": "bear",
+                "tamilMeaning": "கரடி",
+                "audioText": "oso"
+              }
+            },
+            {
+              "id": "es-char-p",
+              "character": "P",
+              "uppercase": "P",
+              "lowercase": "p",
+              "pronunciation": "peh / p",
+              "phoneticGuide": "IPA: /p/ · Letter name: pe",
+              "audioText": "pe",
+              "englishExplanation": "Spanish P is softer than English 'p' with much less air—closer to Tamil 'ப'!",
+              "tamilExplanation": "ஸ்பானிஷ் P ஆங்கிலத்தைப் போல் அதிக காற்றுடன் இல்லாமல், தமிழ் 'ப' போல மென்மையாக ஒலிக்கும்.",
+              "howToPronounceEnglish": "Press lips lightly together and open cleanly without blowing paper away.",
+              "howToPronounceTamil": "உதடுகளை மென்மையாக மூடித் திறந்து 'ப' (pan) என ஒலிக்கவும்.",
+              "strokeHint": "Draw a straight line down, then curve one upper loop on the right.",
+              "exampleWord": {
+                "word": "pan",
+                "pronunciation": "pahn",
+                "englishMeaning": "bread",
+                "tamilMeaning": "ரொட்டி",
+                "audioText": "pan"
+              }
+            },
+            {
+              "id": "es-char-q",
+              "character": "Q",
+              "uppercase": "Q",
+              "lowercase": "q",
+              "pronunciation": "koo / k",
+              "phoneticGuide": "IPA: /k/ · Letter name: cu",
+              "audioText": "cu",
+              "englishExplanation": "In Spanish, Q is ALWAYS followed by a silent 'u' (que, qui) and sounds like 'k' (queso = KEH-soh).",
+              "tamilExplanation": "ஸ்பானிஷில் Q எப்போதும் மௌன 'u' உடன் சேர்ந்து (que, qui) 'க' (k) என ஒலிக்கும்.",
+              "howToPronounceEnglish": "Ignore the 'u' in 'que/qui' and pronounce only 'k' + e/i.",
+              "howToPronounceTamil": "'que/qui' என்பதில் உள்ள 'u'-வை ஒலிக்காமல் 'கெ / கி' என ஒலிக்கவும்.",
+              "strokeHint": "Draw a full oval O, then add a short diagonal tail at the bottom right.",
+              "exampleWord": {
+                "word": "queso",
+                "pronunciation": "KEH-soh",
+                "englishMeaning": "cheese",
+                "tamilMeaning": "பாலாடைக்கட்டி",
+                "audioText": "queso"
+              }
+            },
+            {
+              "id": "es-char-r",
+              "character": "R",
+              "uppercase": "R",
+              "lowercase": "r",
+              "pronunciation": "eh-reh / tap r",
+              "phoneticGuide": "IPA: /ɾ/ · Letter name: ere",
+              "audioText": "ere",
+              "englishExplanation": "Single R between vowels is a single quick tongue tap against the roof of your mouth (like Tamil 'ர' in 'pero'). At the start of a word (rosa), roll it!",
+              "tamilExplanation": "சொல்லின் நடுவில் ஒற்றை R தமிழ் 'ர' போல ஒரு தட்டுத் தட்டி ஒலிக்கும்; சொல்லின் தொடக்கத்தில் (rosa) உருண்டு ஒலிக்கும்.",
+              "howToPronounceEnglish": "Tap the tip of your tongue once quickly just behind your upper teeth.",
+              "howToPronounceTamil": "நாக்கு நுனியால் மேல் அண்ணத்தை ஒரு முறை வேகமாகத் தட்டி 'ர' எனச் சொல்லவும்.",
+              "strokeHint": "Draw vertical line down, add top loop, then slant a leg down to bottom right.",
+              "exampleWord": {
+                "word": "rosa",
+                "pronunciation": "RROH-sah",
+                "englishMeaning": "rose",
+                "tamilMeaning": "ரோஜா",
+                "audioText": "rosa"
+              }
+            },
+            {
+              "id": "es-char-rr",
+              "character": "RR",
+              "uppercase": "RR",
+              "lowercase": "rr",
+              "pronunciation": "trilled r",
+              "phoneticGuide": "/r/ rolled tongue trill",
+              "audioText": "erre",
+              "englishExplanation": "Double RR is rolled with your tongue vibrating rapidly against the ridge behind your upper teeth.",
+              "tamilExplanation": "இரட்டை RR வரும்போது நாக்கின் நுனியை மேல் பல்லுக்குப் பின்னால் அதிர வைத்து 'ற்ற்' என அழுத்தமாக ஒலிக்கவும்.",
+              "howToPronounceEnglish": "Relax the tip of your tongue behind your top front teeth and let a steady stream of air flutter it.",
+              "howToPronounceTamil": "நாக்கின் நுனியைத் தளர்வாக மேல் ஈறுக்கு அருகில் வைத்து காற்றால் அதிர விடவும்.",
+              "strokeHint": "Write two R characters side by side: vertical spine, top loop, and angled leg.",
+              "exampleWord": {
+                "word": "perro",
+                "pronunciation": "PEH-rroh",
+                "englishMeaning": "dog",
+                "tamilMeaning": "நாய்",
+                "audioText": "perro"
+              }
+            },
+            {
+              "id": "es-char-s",
+              "character": "S",
+              "uppercase": "S",
+              "lowercase": "s",
+              "pronunciation": "eh-seh / s",
+              "phoneticGuide": "IPA: /s/ · Letter name: ese",
+              "audioText": "ese",
+              "englishExplanation": "Spanish S is always a crisp, sharp 's' like in 'sun' — never 'z' (sol = sun).",
+              "tamilExplanation": "ஸ்பானிஷ் S எப்போதும் தெளிவான 'ஸ' (s as in sun) ஒலியைத் தரும்.",
+              "howToPronounceEnglish": "Keep your teeth close together and push a gentle steady stream of air.",
+              "howToPronounceTamil": "பற்களை நெருக்கமாக வைத்துத் தெளிவான 'ஸ்' ஒலியை எழுப்பவும்.",
+              "strokeHint": "Curve left at top, sweep diagonally through the center, and curve back left at bottom.",
+              "exampleWord": {
+                "word": "sol",
+                "pronunciation": "sohl",
+                "englishMeaning": "sun",
+                "tamilMeaning": "சூரியன்",
+                "audioText": "sol"
+              }
+            },
+            {
+              "id": "es-char-t",
+              "character": "T",
+              "uppercase": "T",
+              "lowercase": "t",
+              "pronunciation": "teh / t",
+              "phoneticGuide": "IPA: /t/ · Letter name: te",
+              "audioText": "te",
+              "englishExplanation": "Like Spanish D, T is soft and dental: touch the tongue tip right behind your upper teeth (similar to Tamil 'த/ட').",
+              "tamilExplanation": "ஸ்பானிஷ் T அதிக காற்றில்லாமல் மென்மையாக (தமிழ் 'த/ட' போல) ஒலிக்கும்.",
+              "howToPronounceEnglish": "Place tongue tip against the back of your upper front teeth and release softly.",
+              "howToPronounceTamil": "நாக்கு நுனியை மேல் பற்களின் பின் வைத்து மென்மையாக 'த/ட' என ஒலிக்கவும்.",
+              "strokeHint": "Draw a horizontal bar across the top, then a vertical line down from the middle.",
+              "exampleWord": {
+                "word": "taza",
+                "pronunciation": "TAH-sah",
+                "englishMeaning": "cup",
+                "tamilMeaning": "கோப்பை",
+                "audioText": "taza"
+              }
+            }
+          ],
+          "quiz": [
+            {
+              "id": "es-a3-q1",
+              "type": "multiple_choice",
+              "prompt": "In 'queso' (cheese), how is 'qu' pronounced?",
+              "tamilPrompt": "'queso' என்பதில் 'qu' எவ்வாறு ஒலிக்கிறது?",
+              "displayTarget": "Q",
+              "audioText": "queso",
+              "options": [
+                "Like a clean 'k' (u is silent)",
+                "Like 'kw'",
+                "Like 'ch'",
+                "Silent"
+              ],
+              "correctAnswer": "Like a clean 'k' (u is silent)",
+              "explanationEnglish": "After Q, the 'u' is always silent in 'que' and 'qui': queso = KEH-soh.",
+              "explanationTamil": "Q-க்குப் பிறகு வரும் 'u' ஒலிக்காது; 'கெ' (k) என ஒலிக்கும்."
+            },
+            {
+              "id": "es-a3-q2",
+              "type": "char_to_sound",
+              "prompt": "What makes RR in 'perro' (dog) distinct from single R in 'pero'?",
+              "tamilPrompt": "'perro' என்பதில் உள்ள RR ஒற்றை R-லிருந்து எப்படி வேறுபடுகிறது?",
+              "displayTarget": "RR",
+              "audioText": "perro",
+              "options": [
+                "A strong rolled trill",
+                "Completely silent",
+                "Pronounced like 'w'",
+                "Pronounced like 'l'"
+              ],
+              "correctAnswer": "A strong rolled trill",
+              "explanationEnglish": "Double RR is rolled firmly to distinguish words like 'perro' (dog) and 'pero' (but).",
+              "explanationTamil": "RR அழுத்தமாக உருட்டி ஒலிக்கப்படும் (perro = நாய்)."
+            },
+            {
+              "id": "es-a3-q3",
+              "type": "sound_to_char",
+              "prompt": "Listen and select the rounded vowel that starts 'oso' (bear).",
+              "tamilPrompt": "'oso' (கரடி) தொடங்கும் உயிரெழுத்து எது?",
+              "audioText": "oso",
+              "options": [
+                "O",
+                "P",
+                "S",
+                "T"
+              ],
+              "correctAnswer": "O",
+              "explanationEnglish": "Spanish O makes a pure rounded 'oh' sound as in 'oso'.",
+              "explanationTamil": "'oso' என்பது O ('ஒ') எழுத்தில் தொடங்குகிறது."
+            },
+            {
+              "id": "es-a3-q4",
+              "type": "multiple_choice",
+              "prompt": "Which word starts with S and means 'sun'?",
+              "tamilPrompt": "S எழுத்தில் தொடங்கும் 'சூரியன்' என்ற சொல் எது?",
+              "audioText": "sol",
+              "options": [
+                "sol",
+                "pan",
+                "taza",
+                "rosa"
+              ],
+              "correctAnswer": "sol",
+              "explanationEnglish": "'Sol' starts with crisp S and means sun.",
+              "explanationTamil": "'Sol' என்றால் 'சூரியன்'."
+            },
+            {
+              "id": "es-a3-q5",
+              "type": "recognition_writing",
+              "prompt": "Which letter begins 'pan' (bread) and 'taza' (cup)?",
+              "tamilPrompt": "'pan' (ரொட்டி) தொடங்கும் எழுத்து எது?",
+              "audioText": "pan",
+              "options": [
+                "P",
+                "Q",
+                "R",
+                "O"
+              ],
+              "correctAnswer": "P",
+              "explanationEnglish": "'Pan' starts with soft unaspirated P.",
+              "explanationTamil": "'Pan' P எழுத்தில் தொடங்குகிறது."
+            }
+          ]
+        },
+        {
+          "id": "es-alpha-4",
+          "unitId": "es-unit-1",
+          "order": 4,
+          "type": "alphabet",
+          "title": "Spanish Alphabet U – Z",
+          "tamilTitle": "ஸ்பானிஷ் எழுத்துக்கள் U முதல் Z வரை",
+          "subtitle": "Complete the full A–Z alphabet with U, V, W, X, Y, and Z",
+          "estimatedMinutes": 9,
+          "passScore": 90,
+          "teachingIntroEnglish": "Finish the entire Spanish A–Z alphabet! Learn pure vowel U, why V sounds like B, plus W, X, Y, and Z.",
+          "teachingIntroTamil": "A முதல் Z வரையிலான ஸ்பானிஷ் அகரவரிசையை நிறைவு செய்வோம்! U, V, W, X, Y, Z எழுத்துக்களைக் கற்போம்.",
+          "alphabetItems": [
+            {
+              "id": "es-char-u",
+              "character": "U",
+              "uppercase": "U",
+              "lowercase": "u",
+              "pronunciation": "oo",
+              "phoneticGuide": "/u/ as in 'rule'",
+              "audioText": "u",
+              "englishExplanation": "Spanish U makes a pure 'oo' sound like in 'moon'—never 'yoo' like in 'use'.",
+              "tamilExplanation": "தமிழ் எழுத்து 'உ' அல்லது 'ஊ' போல ஒலிக்கும் ('யூ' என ஒலிக்கக் கூடாது).",
+              "howToPronounceEnglish": "Push your lips forward into a tight small ring and pronounce 'oo'.",
+              "howToPronounceTamil": "உதடுகளை முன்நோக்கிக் குவித்து 'உ' என்று தெளிவாக ஒலிக்கவும்.",
+              "strokeHint": "Trace down on the left, curve smoothly at the bottom, and rise vertically on the right.",
+              "exampleWord": {
+                "word": "uva",
+                "pronunciation": "OO-vah",
+                "englishMeaning": "grape",
+                "tamilMeaning": "திராட்சை",
+                "audioText": "uva"
+              }
+            },
+            {
+              "id": "es-char-v",
+              "character": "V",
+              "uppercase": "V",
+              "lowercase": "v",
+              "pronunciation": "oo-beh / b",
+              "phoneticGuide": "IPA: /b/ · Letter name: uve",
+              "audioText": "uve",
+              "englishExplanation": "Amazing fact: in Spanish, V and B sound almost identical! Both are pronounced like a soft 'b' (vino ≈ BEE-noh).",
+              "tamilExplanation": "ஸ்பானிஷில் V மற்றும் B இரண்டும் ஏறக்குறைய ஒரே மாதிரி மென்மையான 'ப' (b) ஒலியாக ஒலிக்கும்!",
+              "howToPronounceEnglish": "Bring both lips together lightly rather than biting your bottom lip.",
+              "howToPronounceTamil": "கீழ் உதட்டைக் கடிக்காமல் இரு உதடுகளையும் மெதுவாக இணைத்து ஒலிக்கவும்.",
+              "strokeHint": "Slant diagonally down to the bottom center, then slant diagonally up to the top right.",
+              "exampleWord": {
+                "word": "vino",
+                "pronunciation": "BEE-noh",
+                "englishMeaning": "wine",
+                "tamilMeaning": "திராட்சை ரசம்",
+                "audioText": "vino"
+              }
+            },
+            {
+              "id": "es-char-w",
+              "character": "W",
+              "uppercase": "W",
+              "lowercase": "w",
+              "pronunciation": "doh-bleh oo-beh / w",
+              "phoneticGuide": "IPA: /w/ or /b/ · Letter name: uve doble",
+              "audioText": "uve doble",
+              "englishExplanation": "W is rare and used mainly in borrowed words like 'wifi' or 'kiwi', sounding like English 'w'.",
+              "tamilExplanation": "W என்பது 'wifi' போன்ற கடன் சொற்களில் மட்டும் வரும்; ஆங்கில 'w' போல ஒலிக்கும்.",
+              "howToPronounceEnglish": "Round your lips like 'oo' and glide smoothly into the next vowel.",
+              "howToPronounceTamil": "உதடுகளை 'உ' போலக் குவித்து அடுத்த உயிரெழுத்திற்குத் தொடரவும்.",
+              "strokeHint": "Draw four connected diagonal strokes down, up, down, up.",
+              "exampleWord": {
+                "word": "wifi",
+                "pronunciation": "WEE-fee",
+                "englishMeaning": "Wi-Fi",
+                "tamilMeaning": "வைஃபை",
+                "audioText": "wifi"
+              }
+            },
+            {
+              "id": "es-char-x",
+              "character": "X",
+              "uppercase": "X",
+              "lowercase": "x",
+              "pronunciation": "eh-kees / ks",
+              "phoneticGuide": "IPA: /ks/ · Letter name: equis",
+              "audioText": "equis",
+              "englishExplanation": "Usually X sounds like 'ks' (taxi, examen). In a few place names like 'México', it sounds like 'h' (MEH-hee-koh).",
+              "tamilExplanation": "பெரும்பாலும் X என்பது 'க்ஸ்' (ks) என ஒலிக்கும்; 'México' போன்ற சில இடங்களில் 'ஹ' என ஒலிக்கும்.",
+              "howToPronounceEnglish": "Pronounce 'k' immediately followed by 's' in words like taxi.",
+              "howToPronounceTamil": "'taxi' போன்ற சொற்களில் 'க் + ஸ்' என இணைத்து ஒலிக்கவும்.",
+              "strokeHint": "Draw one diagonal line from top-left to bottom-right, then cross from top-right to bottom-left.",
+              "exampleWord": {
+                "word": "taxi",
+                "pronunciation": "TAHK-see",
+                "englishMeaning": "taxi",
+                "tamilMeaning": "வாடகை கார்",
+                "audioText": "taxi"
+              }
+            },
+            {
+              "id": "es-char-y",
+              "character": "Y",
+              "uppercase": "Y",
+              "lowercase": "y",
+              "pronunciation": "yeh / y or ee",
+              "phoneticGuide": "IPA: /ʝ/ or /i/ · Letter name: ye",
+              "audioText": "ye",
+              "englishExplanation": "As a consonant (yo = I), Y sounds like 'y' in 'yes'. Alone as the word 'y' (and), it sounds like 'ee'!",
+              "tamilExplanation": "மெய்யெழுத்தாக வரும்போது (yo) 'ய' எனவும், தனியே 'y' (மற்றும்) என வந்தால் 'இ' (ee) எனவும் ஒலிக்கும்.",
+              "howToPronounceEnglish": "Say 'y' as in 'yes' before vowels, and pure 'ee' when standing alone.",
+              "howToPronounceTamil": "உயிரெழுத்துக்கு முன் 'ய' எனவும், தனியே வரும்போது 'இ' எனவும் ஒலிக்கவும்.",
+              "strokeHint": "Draw two short diagonal lines meeting at center, then one straight line down.",
+              "exampleWord": {
+                "word": "yo",
+                "pronunciation": "yoh",
+                "englishMeaning": "I",
+                "tamilMeaning": "நான்",
+                "audioText": "yo"
+              }
+            },
+            {
+              "id": "es-char-z",
+              "character": "Z",
+              "uppercase": "Z",
+              "lowercase": "z",
+              "pronunciation": "seh-tah / s or th",
+              "phoneticGuide": "IPA: /s/ or /θ/ · Letter name: zeta",
+              "audioText": "zeta",
+              "englishExplanation": "In Latin America, Z sounds like crisp 's' (zapato = sah-PAH-toh). In central Spain, it sounds like 'th' in 'think'.",
+              "tamilExplanation": "லத்தீன் அமெரிக்காவில் Z என்பது 'ஸ' (s) போலவும், ஸ்பெயினில் 'த' (th) போலவும் ஒலிக்கும்.",
+              "howToPronounceEnglish": "In standard Latin American Spanish, pronounce a clean, unvoiced 's'.",
+              "howToPronounceTamil": "தெளிவான 'ஸ' (s) ஒலியுடன் 'zapato' என ஒலிக்கவும்.",
+              "strokeHint": "Draw top horizontal line, slant diagonally down to bottom-left, then draw bottom line right.",
+              "exampleWord": {
+                "word": "zapato",
+                "pronunciation": "sah-PAH-toh",
+                "englishMeaning": "shoe",
+                "tamilMeaning": "காலணி",
+                "audioText": "zapato"
+              }
+            }
+          ],
+          "quiz": [
+            {
+              "id": "es-a4-q1",
+              "type": "multiple_choice",
+              "prompt": "Which Spanish letter sounds almost identical to B?",
+              "tamilPrompt": "ஸ்பானிஷில் B போலவே ஒலிக்கும் எழுத்து எது?",
+              "displayTarget": "V",
+              "audioText": "vino",
+              "options": [
+                "V",
+                "Z",
+                "X",
+                "W"
+              ],
+              "correctAnswer": "V",
+              "explanationEnglish": "Spanish V and B share the same soft 'b' sound ('vino' ≈ BEE-noh).",
+              "explanationTamil": "ஸ்பானிஷில் V மற்றும் B இரண்டும் மென்மையான 'ப' போல ஒலிக்கும்."
+            },
+            {
+              "id": "es-a4-q2",
+              "type": "sound_to_char",
+              "prompt": "Listen to 'uva' (grape) and select its starting vowel.",
+              "tamilPrompt": "'uva' (திராட்சை) தொடங்கும் உயிரெழுத்தைத் தேர்ந்தெடுக்கவும்.",
+              "audioText": "uva",
+              "options": [
+                "U",
+                "Y",
+                "V",
+                "Z"
+              ],
+              "correctAnswer": "U",
+              "explanationEnglish": "'Uva' starts with U, which makes the pure 'oo' sound.",
+              "explanationTamil": "'Uva' என்பது U ('உ') எழுத்தில் தொடங்குகிறது."
+            },
+            {
+              "id": "es-a4-q3",
+              "type": "multiple_choice",
+              "prompt": "How does Y sound in the word 'yo' (I)?",
+              "tamilPrompt": "'yo' (நான்) என்ற சொல்லில் Y எவ்வாறு ஒலிக்கும்?",
+              "displayTarget": "Y",
+              "audioText": "yo",
+              "options": [
+                "Like 'y' in yes",
+                "Like 'ks'",
+                "Silent",
+                "Like 'b'"
+              ],
+              "correctAnswer": "Like 'y' in yes",
+              "explanationEnglish": "Before a vowel ('yo'), Y sounds like 'y' in yes.",
+              "explanationTamil": "உயிரெழுத்துக்கு முன் Y என்பது 'ய' என ஒலிக்கும்."
+            },
+            {
+              "id": "es-a4-q4",
+              "type": "multiple_choice",
+              "prompt": "What sound does X usually make in words like 'taxi'?",
+              "tamilPrompt": "'taxi' போன்ற சொற்களில் X எவ்வாறு ஒலிக்கும்?",
+              "audioText": "taxi",
+              "options": [
+                "'ks'",
+                "'oo'",
+                "'b'",
+                "Silent"
+              ],
+              "correctAnswer": "'ks'",
+              "explanationEnglish": "X makes the 'ks' sound in everyday words like 'taxi'.",
+              "explanationTamil": "'taxi' போன்ற சொற்களில் X என்பது 'க்ஸ்' என ஒலிக்கும்."
+            },
+            {
+              "id": "es-a4-q5",
+              "type": "recognition_writing",
+              "prompt": "Which word starts with Z and means 'shoe'?",
+              "tamilPrompt": "Z எழுத்தில் தொடங்கும் 'காலணி' என்ற சொல் எது?",
+              "audioText": "zapato",
+              "options": [
+                "zapato (shoe)",
+                "vino (wine)",
+                "uva (grape)",
+                "yo (I)"
+              ],
+              "correctAnswer": "zapato (shoe)",
+              "explanationEnglish": "'Zapato' starts with Z and means shoe.",
+              "explanationTamil": "'Zapato' (காலணி) Z எழுத்தில் தொடங்குகிறது."
+            }
+          ]
+        },
+        {
+          "id": "es-alpha-exam",
+          "unitId": "es-unit-1",
+          "order": 5,
+          "type": "topic_exam",
+          "title": "Alphabet A–Z Mastery Exam",
+          "tamilTitle": "எழுத்துத் திறன் முழுத் தேர்வு",
+          "subtitle": "Level 1 Assessment · Full Spanish A–Z + Ñ & RR (Score 90%+ to unlock Vocabulary)",
+          "estimatedMinutes": 5,
+          "passScore": 90,
+          "teachingIntroEnglish": "Complete this Alphabet Mastery Exam covering vowels, silent letters, Ñ, J, and RR. You need at least 90% to advance to Vocabulary.",
+          "teachingIntroTamil": "உயிரெழுத்துக்கள் மற்றும் சிறப்பு மெய்யெழுத்துக்கள் அனைத்தையும் சோதிக்கும் தேர்வு. அடுத்த நிலையான சொற்களஞ்சியத்திற்குச் செல்ல 90% மதிப்பெண் அவசியம்.",
+          "quiz": [
+            {
+              "id": "es-ae-q1",
+              "type": "sound_to_char",
+              "prompt": "Listen to the word and identify which vowel starts it.",
+              "tamilPrompt": "ஒலியைக் கேட்டு இச்சொல் எந்த உயிரெழுத்தில் தொடங்குகிறது எனத் தேர்ந்தெடுக்கவும்.",
+              "audioText": "agua",
+              "options": [
+                "A",
+                "E",
+                "I",
+                "O"
+              ],
+              "correctAnswer": "A",
+              "explanationEnglish": "'Agua' starts with the pure open vowel A ('ah').",
+              "explanationTamil": "'Agua' (தண்ணீர்) என்ற சொல் 'A' ('அ') எழுத்தில் தொடங்குகிறது."
+            },
+            {
+              "id": "es-ae-q2",
+              "type": "char_to_sound",
+              "prompt": "Which pronunciation matches 'niño'?",
+              "tamilPrompt": "'niño' என்ற சொல்லின் சரியான உச்சரிப்பு எது?",
+              "displayTarget": "niño",
+              "audioText": "niño",
+              "options": [
+                "NEE-nyoh",
+                "NEE-noh",
+                "NYE-noh",
+                "NAY-nyoh"
+              ],
+              "correctAnswer": "NEE-nyoh",
+              "explanationEnglish": "I sounds like 'ee', Ñ sounds like 'ny', and O sounds like 'oh': NEE-nyoh.",
+              "explanationTamil": "I ('இ'), Ñ ('ந்ய'), O ('ஒ') சேர்ந்து NEE-nyoh என ஒலிக்கும்."
+            },
+            {
+              "id": "es-ae-q3",
+              "type": "multiple_choice",
+              "prompt": "Why is 'hola' pronounced 'OH-lah' instead of 'HOH-lah'?",
+              "tamilPrompt": "'hola' ஏன் 'HOH-lah' என்று இல்லாமல் 'OH-lah' என உச்சரிக்கப்படுகிறது?",
+              "displayTarget": "hola",
+              "options": [
+                "The letter H is always silent in Spanish",
+                "The letter O replaces H",
+                "Spanish words never start with consonant sounds",
+                "H sounds like J"
+              ],
+              "correctAnswer": "The letter H is always silent in Spanish",
+              "explanationEnglish": "Spanish H has zero sound anywhere in a word.",
+              "explanationTamil": "ஸ்பானிஷில் H எழுத்து எப்போதும் ஒலிக்காது (Silent)."
+            },
+            {
+              "id": "es-ae-q4",
+              "type": "sound_to_char",
+              "prompt": "Listen to the audio and select the matching vowel sound.",
+              "tamilPrompt": "ஒலியைக் கேட்டு சரியான உயிரெழுத்தைத் தேர்ந்தெடுக்கவும்.",
+              "audioText": "oso",
+              "options": [
+                "O",
+                "U",
+                "E",
+                "A"
+              ],
+              "correctAnswer": "O",
+              "explanationEnglish": "'Oso' (bear) uses the pure rounded O vowel.",
+              "explanationTamil": "'Oso' (கரடி) என்ற சொல் 'O' ('ஒ') உயிரெழுத்தைக் கொண்டுள்ளது."
+            },
+            {
+              "id": "es-ae-q5",
+              "type": "char_to_sound",
+              "prompt": "How is 'jugo' (juice) pronounced?",
+              "tamilPrompt": "'jugo' (பழச்சாறு) எப்படி உச்சரிக்கப்படுகிறது?",
+              "displayTarget": "jugo",
+              "audioText": "jugo",
+              "options": [
+                "HOO-goh",
+                "JOO-goh",
+                "YOO-goh",
+                "CHOO-goh"
+              ],
+              "correctAnswer": "HOO-goh",
+              "explanationEnglish": "J makes a strong breathy 'h' sound and U makes 'oo': HOO-goh.",
+              "explanationTamil": "J என்பது 'ஹ' ஒலியாகவும் U என்பது 'உ' ஒலியாகவும் சேர்ந்து HOO-goh என ஒலிக்கும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-unit-2",
+      "stageNumber": 2,
+      "stageName": "Core Vocabulary",
+      "tamilStageName": "அடிப்படைச் சொற்களஞ்சியம்",
+      "description": "Build your everyday Spanish vocabulary step by step with pronunciation, Tamil meanings, full example sentences, and interactive flashcards.",
+      "lessons": [
+        {
+          "id": "es-vocab-1",
+          "unitId": "es-unit-2",
+          "order": 6,
+          "type": "vocabulary",
+          "title": "Greetings & Everyday People",
+          "tamilTitle": "வாழ்த்துக்களும் அன்றாடச் சொற்களும்",
+          "subtitle": "Essential polite expressions, pronouns, and everyday nouns",
+          "estimatedMinutes": 10,
+          "passScore": 90,
+          "teachingIntroEnglish": "Study each word carefully: listen to the pronunciation, compare English and Tamil meanings, and practice with the example sentence.",
+          "teachingIntroTamil": "ஒவ்வொரு சொல்லையும் கவனமாகப் படித்து, உச்சரிப்பைக் கேட்டு, தமிழ் மற்றும் ஆங்கிலப் பொருளுடன் எடுத்துக்காட்டு வாக்கியத்தையும் பயிற்சி செய்யுங்கள்.",
+          "vocabularyItems": [
+            {
+              "id": "es-v-hola",
+              "word": "hola",
+              "pronunciation": "OH-lah",
+              "englishMeaning": "hello",
+              "tamilMeaning": "வணக்கம்",
+              "partOfSpeech": "greeting",
+              "audioText": "hola",
+              "teacherNoteEnglish": "Remember the silent H! Use 'hola' at any time of day with friends or strangers.",
+              "teacherNoteTamil": "H ஒலிக்காது என்பதை நினைவில் கொள்ளுங்கள். நாளின் எந்த நேரத்திலும் 'வணக்கம்' கூற இதைப் பயன்படுத்தலாம்.",
+              "exampleSentence": {
+                "original": "Hola, amigo.",
+                "pronunciation": "OH-lah, ah-MEE-goh.",
+                "english": "Hello, friend.",
+                "tamil": "வணக்கம், நண்பரே.",
+                "audioText": "Hola, amigo."
+              }
+            },
+            {
+              "id": "es-v-gracias",
+              "word": "gracias",
+              "pronunciation": "GRAH-syahs",
+              "englishMeaning": "thank you",
+              "tamilMeaning": "நன்றி",
+              "partOfSpeech": "expression",
+              "audioText": "gracias",
+              "teacherNoteEnglish": "In Latin America the 'c' before 'i' sounds like 's'. Stress falls on the first syllable: GRAH.",
+              "teacherNoteTamil": "முதல் அசையான GRAH என்பதை அழுத்தி 'க்ராசியாஸ்' என உச்சரிக்கவும்.",
+              "exampleSentence": {
+                "original": "Muchas gracias por el agua.",
+                "pronunciation": "MOO-chahs GRAH-syahs pohr ehl AH-gwah.",
+                "english": "Thank you very much for the water.",
+                "tamil": "தண்ணீருக்கு மிக்க நன்றி.",
+                "audioText": "Muchas gracias por el agua."
+              }
+            },
+            {
+              "id": "es-v-casa",
+              "word": "casa",
+              "pronunciation": "KAH-sah",
+              "englishMeaning": "house / home",
+              "tamilMeaning": "வீடு",
+              "partOfSpeech": "noun (feminine)",
+              "audioText": "casa",
+              "teacherNoteEnglish": "Words ending in -a are usually feminine in Spanish, so 'the house' is 'la casa'.",
+              "teacherNoteTamil": "-a எழுத்தில் முடியும் பெயர்ச்சொற்கள் பெரும்பாலும் பெண்பால் ஆகும் ('la casa').",
+              "exampleSentence": {
+                "original": "La casa es grande.",
+                "pronunciation": "Lah KAH-sah ehs GRAHN-deh.",
+                "english": "The house is big.",
+                "tamil": "அந்த வீடு பெரியது.",
+                "audioText": "La casa es grande."
+              }
+            },
+            {
+              "id": "es-v-libro",
+              "word": "libro",
+              "pronunciation": "LEE-broh",
+              "englishMeaning": "book",
+              "tamilMeaning": "புத்தகம்",
+              "partOfSpeech": "noun (masculine)",
+              "audioText": "libro",
+              "teacherNoteEnglish": "Words ending in -o are usually masculine, so 'the book' is 'el libro'.",
+              "teacherNoteTamil": "-o எழுத்தில் முடியும் பெயர்ச்சொற்கள் பெரும்பாலும் ஆண்பால் ஆகும் ('el libro').",
+              "exampleSentence": {
+                "original": "Yo leo un libro.",
+                "pronunciation": "Yoh LEH-oh oon LEE-broh.",
+                "english": "I read a book.",
+                "tamil": "நான் ஒரு புத்தகம் படிக்கிறேன்.",
+                "audioText": "Yo leo un libro."
+              }
+            },
+            {
+              "id": "es-v-agua",
+              "word": "agua",
+              "pronunciation": "AH-gwah",
+              "englishMeaning": "water",
+              "tamilMeaning": "தண்ணீர்",
+              "partOfSpeech": "noun",
+              "audioText": "agua",
+              "teacherNoteEnglish": "Even though 'agua' is feminine, it uses 'el' in singular ('el agua') for smooth sound flow.",
+              "teacherNoteTamil": "'agua' பெண்பால் சொல்லாக இருந்தாலும், எளிமையான உச்சரிப்பிற்காக ஒருமையில் 'el agua' என வரும்.",
+              "exampleSentence": {
+                "original": "Quiero agua fría.",
+                "pronunciation": "KYEH-roh AH-gwah FREE-ah.",
+                "english": "I want cold water.",
+                "tamil": "எனக்குக் குளிர்ந்த தண்ணீர் வேண்டும்.",
+                "audioText": "Quiero agua fría."
+              }
+            }
+          ],
+          "quiz": [
+            {
+              "id": "es-v1-q1",
+              "type": "listening_meaning",
+              "prompt": "Listen to the Spanish word and select its English & Tamil meaning.",
+              "tamilPrompt": "ஸ்பானிஷ் சொல்லைக் கேட்டு அதன் சரியான பொருளைத் தேர்ந்தெடுக்கவும்.",
+              "audioText": "gracias",
+              "options": [
+                "thank you · நன்றி",
+                "hello · வணக்கம்",
+                "house · வீடு",
+                "book · புத்தகம்"
+              ],
+              "correctAnswer": "thank you · நன்றி",
+              "explanationEnglish": "'Gracias' means 'thank you' (நன்றி).",
+              "explanationTamil": "'Gracias' என்றால் 'நன்றி' என்று பொருள்."
+            },
+            {
+              "id": "es-v1-q2",
+              "type": "multiple_choice",
+              "prompt": "What does 'el libro' mean?",
+              "tamilPrompt": "'el libro' என்பதன் பொருள் என்ன?",
+              "displayTarget": "el libro",
+              "audioText": "el libro",
+              "options": [
+                "the book",
+                "the house",
+                "the water",
+                "the friend"
+              ],
+              "correctAnswer": "the book",
+              "explanationEnglish": "'Libro' means 'book' (புத்தகம்) and takes the masculine article 'el'.",
+              "explanationTamil": "'Libro' என்றால் 'புத்தகம்'. இது ஆண்பால் என்பதால் 'el' வரும்."
+            },
+            {
+              "id": "es-v1-q3",
+              "type": "multiple_choice",
+              "prompt": "Choose the Spanish word for 'house / வீடு'.",
+              "tamilPrompt": "'வீடு' என்பதற்கான ஸ்பானிஷ் சொல் எது?",
+              "options": [
+                "casa",
+                "agua",
+                "hola",
+                "amigo"
+              ],
+              "correctAnswer": "casa",
+              "explanationEnglish": "'Casa' (KAH-sah) means house or home.",
+              "explanationTamil": "'Casa' (காசா) என்றால் 'வீடு' என்று பொருள்."
+            },
+            {
+              "id": "es-v1-q4",
+              "type": "listening_meaning",
+              "prompt": "Listen to the sentence and select the correct translation.",
+              "tamilPrompt": "வாக்கியத்தைக் கேட்டு சரியான மொழிபெயர்ப்பைத் தேர்ந்தெடுக்கவும்.",
+              "audioText": "Yo leo un libro.",
+              "options": [
+                "I read a book.",
+                "The house is big.",
+                "Hello, friend.",
+                "I want cold water."
+              ],
+              "correctAnswer": "I read a book.",
+              "explanationEnglish": "'Yo leo un libro' translates word-for-word to 'I read a book'.",
+              "explanationTamil": "'Yo leo un libro' என்றால் 'நான் ஒரு புத்தகம் படிக்கிறேன்'."
+            }
+          ]
+        },
+        {
+          "id": "es-vocab-2",
+          "unitId": "es-unit-2",
+          "order": 7,
+          "type": "vocabulary",
+          "title": "Actions, Food & Descriptions",
+          "tamilTitle": "செயல்கள், உணவு மற்றும் விவரிப்புச் சொற்கள்",
+          "subtitle": "Core verbs, food nouns, and adjectives you will combine in grammar",
+          "estimatedMinutes": 10,
+          "passScore": 90,
+          "teachingIntroEnglish": "These high-frequency verbs and adjectives unlock hundreds of real sentences in the upcoming grammar unit.",
+          "teachingIntroTamil": "அடுத்த இலக்கணப் பாடத்தில் நூற்றுக்கணக்கான வாக்கியங்களை உருவாக்க இந்த வினைச்சொற்களும் பெயரடைகளும் உதவும்.",
+          "vocabularyItems": [
+            {
+              "id": "es-v-pan",
+              "word": "pan",
+              "pronunciation": "pahn",
+              "englishMeaning": "bread",
+              "tamilMeaning": "ரொட்டி",
+              "partOfSpeech": "noun (masculine)",
+              "audioText": "pan",
+              "teacherNoteEnglish": "A short, single-syllable masculine noun ('el pan').",
+              "teacherNoteTamil": "ஒரே அசையுடைய ஆண்பால் பெயர்ச்சொல் ('el pan').",
+              "exampleSentence": {
+                "original": "El pan es fresco.",
+                "pronunciation": "Ehl pahn ehs FREHS-koh.",
+                "english": "The bread is fresh.",
+                "tamil": "ரொட்டி புதிதாக உள்ளது.",
+                "audioText": "El pan es fresco."
+              }
+            },
+            {
+              "id": "es-v-comer",
+              "word": "comer",
+              "pronunciation": "koh-MEHR",
+              "englishMeaning": "to eat",
+              "tamilMeaning": "சாப்பிட",
+              "partOfSpeech": "verb",
+              "audioText": "comer",
+              "teacherNoteEnglish": "Verbs ending in -er are regular verbs. 'Yo como' means 'I eat'.",
+              "teacherNoteTamil": "-er இல் முடியும் வினைச்சொல். 'Yo como' என்றால் 'நான் சாப்பிடுகிறேன்'.",
+              "exampleSentence": {
+                "original": "Nosotros comemos pan.",
+                "pronunciation": "Noh-SOH-trohs koh-MEH-mohs pahn.",
+                "english": "We eat bread.",
+                "tamil": "நாங்கள் ரொட்டி சாப்பிடுகிறோம்.",
+                "audioText": "Nosotros comemos pan."
+              }
+            },
+            {
+              "id": "es-v-grande",
+              "word": "grande",
+              "pronunciation": "GRAHN-deh",
+              "englishMeaning": "big / large",
+              "tamilMeaning": "பெரிய",
+              "partOfSpeech": "adjective",
+              "audioText": "grande",
+              "teacherNoteEnglish": "Adjectives ending in -e stay the same for masculine and feminine nouns!",
+              "teacherNoteTamil": "-e எழுத்தில் முடியும் பெயரடைகள் ஆண்பால், பெண்பால் இரண்டிற்கும் மாறாமல் வரும்.",
+              "exampleSentence": {
+                "original": "Tengo una casa grande.",
+                "pronunciation": "TEHN-goh OO-nah KAH-sah GRAHN-deh.",
+                "english": "I have a big house.",
+                "tamil": "என்னிடம் ஒரு பெரிய வீடு உள்ளது.",
+                "audioText": "Tengo una casa grande."
+              }
+            },
+            {
+              "id": "es-v-rojo",
+              "word": "rojo",
+              "pronunciation": "ROH-hoh",
+              "englishMeaning": "red",
+              "tamilMeaning": "சிவப்பு",
+              "partOfSpeech": "adjective",
+              "audioText": "rojo",
+              "teacherNoteEnglish": "With a feminine noun like 'casa', 'rojo' changes to 'roja' (la casa roja).",
+              "teacherNoteTamil": "பெண்பால் சொல்லுடன் வரும்போது 'rojo' என்பது 'roja' என மாறும் (la casa roja).",
+              "exampleSentence": {
+                "original": "El libro rojo está aquí.",
+                "pronunciation": "Ehl LEE-broh ROH-hoh ehs-TAH ah-KEE.",
+                "english": "The red book is here.",
+                "tamil": "சிவப்புப் புத்தகம் இங்கே உள்ளது.",
+                "audioText": "El libro rojo está aquí."
+              }
+            }
+          ],
+          "quiz": [
+            {
+              "id": "es-v2-q1",
+              "type": "listening_meaning",
+              "prompt": "Listen to the word and choose its meaning.",
+              "tamilPrompt": "சொல்லைக் கேட்டு அதன் பொருளைத் தேர்ந்தெடுக்கவும்.",
+              "audioText": "comer",
+              "options": [
+                "to eat · சாப்பிட",
+                "bread · ரொட்டி",
+                "red · சிவப்பு",
+                "big · பெரிய"
+              ],
+              "correctAnswer": "to eat · சாப்பிட",
+              "explanationEnglish": "'Comer' is the infinitive verb meaning 'to eat'.",
+              "explanationTamil": "'Comer' என்றால் 'சாப்பிட' என்ற வினைச்சொல்."
+            },
+            {
+              "id": "es-v2-q2",
+              "type": "multiple_choice",
+              "prompt": "Why does 'rojo' become 'roja' in 'la casa roja'?",
+              "tamilPrompt": "'la casa roja' என்பதில் ஏன் 'rojo' என்பது 'roja' என மாறுகிறது?",
+              "displayTarget": "la casa roja",
+              "options": [
+                "Adjectives agree with the feminine noun 'casa'",
+                "It means 'two houses'",
+                "It indicates past tense",
+                "It makes the sentence negative"
+              ],
+              "correctAnswer": "Adjectives agree with the feminine noun 'casa'",
+              "explanationEnglish": "Spanish adjectives ending in -o change to -a when describing a feminine noun like 'casa'.",
+              "explanationTamil": "'casa' பெண்பால் என்பதால் பெயரடையும் பெண்பால் வடிவமான 'roja' என மாறும்."
+            },
+            {
+              "id": "es-v2-q3",
+              "type": "multiple_choice",
+              "prompt": "Which word means 'bread · ரொட்டி'?",
+              "tamilPrompt": "'ரொட்டி' என்பதற்கான ஸ்பானிஷ் சொல் எது?",
+              "options": [
+                "pan",
+                "grande",
+                "agua",
+                "libro"
+              ],
+              "correctAnswer": "pan",
+              "explanationEnglish": "'El pan' means 'the bread'.",
+              "explanationTamil": "'Pan' என்றால் 'ரொட்டி'."
+            },
+            {
+              "id": "es-v2-q4",
+              "type": "multiple_choice",
+              "prompt": "What does 'grande' mean in English and Tamil?",
+              "tamilPrompt": "'grande' என்பதன் பொருள் என்ன?",
+              "displayTarget": "grande",
+              "audioText": "grande",
+              "options": [
+                "big · பெரிய",
+                "cold · குளிர்ந்த",
+                "red · சிவப்பு",
+                "book · புத்தகம்"
+              ],
+              "correctAnswer": "big · பெரிய",
+              "explanationEnglish": "'Grande' means 'big' or 'large' (பெரிய).",
+              "explanationTamil": "'Grande' என்றால் 'பெரிய' என்று பொருள்."
+            }
+          ]
+        },
+        {
+          "id": "es-vocab-exam",
+          "unitId": "es-unit-2",
+          "order": 8,
+          "type": "topic_exam",
+          "title": "Vocabulary Mastery Exam",
+          "tamilTitle": "சொற்களஞ்சிய முழுத் தேர்வு",
+          "subtitle": "Major Topic Assessment · Pass with 90% to unlock Grammar",
+          "estimatedMinutes": 5,
+          "passScore": 90,
+          "teachingIntroEnglish": "Test your recall across all core Spanish vocabulary learned so far. Score 90% or higher to begin Grammar.",
+          "teachingIntroTamil": "இதுவரை கற்ற அனைத்து அடிப்படை ஸ்பானிஷ் சொற்களையும் சோதிக்கும் தேர்வு. இலக்கணப் பகுதிக்குச் செல்ல 90% பெறுங்கள்.",
+          "quiz": [
+            {
+              "id": "es-ve-q1",
+              "type": "listening_meaning",
+              "prompt": "Listen and select the correct English & Tamil meaning.",
+              "tamilPrompt": "ஒலியைக் கேட்டு சரியான பொருளைத் தேர்ந்தெடுக்கவும்.",
+              "audioText": "casa",
+              "options": [
+                "house · வீடு",
+                "bread · ரொட்டி",
+                "water · தண்ணீர்",
+                "thank you · நன்றி"
+              ],
+              "correctAnswer": "house · வீடு",
+              "explanationEnglish": "'Casa' means house/home (வீடு).",
+              "explanationTamil": "'Casa' என்றால் 'வீடு'."
+            },
+            {
+              "id": "es-ve-q2",
+              "type": "multiple_choice",
+              "prompt": "Which sentence means 'I read a book'?",
+              "tamilPrompt": "'நான் ஒரு புத்தகம் படிக்கிறேன்' என்பதற்கான வாக்கியம் எது?",
+              "options": [
+                "Yo leo un libro.",
+                "El pan es fresco.",
+                "Muchas gracias.",
+                "Hola, amigo."
+              ],
+              "correctAnswer": "Yo leo un libro.",
+              "explanationEnglish": "'Yo' (I) + 'leo' (read) + 'un libro' (a book).",
+              "explanationTamil": "'Yo leo un libro' என்றால் 'நான் ஒரு புத்தகம் படிக்கிறேன்'."
+            },
+            {
+              "id": "es-ve-q3",
+              "type": "multiple_choice",
+              "prompt": "Choose the Spanish translation for 'red book'.",
+              "tamilPrompt": "'சிவப்புப் புத்தகம்' என்பதன் சரியான ஸ்பானிஷ் வடிவம் எது?",
+              "options": [
+                "libro rojo",
+                "libro roja",
+                "pan grande",
+                "casa rojo"
+              ],
+              "correctAnswer": "libro rojo",
+              "explanationEnglish": "'Libro' is masculine, so the adjective stays 'rojo' and comes after the noun.",
+              "explanationTamil": "'Libro' ஆண்பால் என்பதால் 'rojo' என மாறாமல் பெயர்ச்சொல்லுக்குப் பின் வரும்."
+            },
+            {
+              "id": "es-ve-q4",
+              "type": "listening_meaning",
+              "prompt": "Listen to the expression and pick its meaning.",
+              "tamilPrompt": "ஒலியைக் கேட்டு அதன் பொருளைத் தேர்ந்தெடுக்கவும்.",
+              "audioText": "agua",
+              "options": [
+                "water · தண்ணீர்",
+                "hello · வணக்கம்",
+                "to eat · சாப்பிட",
+                "big · பெரிய"
+              ],
+              "correctAnswer": "water · தண்ணீர்",
+              "explanationEnglish": "'Agua' means water (தண்ணீர்).",
+              "explanationTamil": "'Agua' என்றால் 'தண்ணீர்'."
+            },
+            {
+              "id": "es-ve-q5",
+              "type": "multiple_choice",
+              "prompt": "Which verb means 'to eat'?",
+              "tamilPrompt": "'சாப்பிட' என்பதைக் குறிக்கும் வினைச்சொல் எது?",
+              "options": [
+                "comer",
+                "hola",
+                "grande",
+                "gracias"
+              ],
+              "correctAnswer": "comer",
+              "explanationEnglish": "'Comer' means 'to eat' (சாப்பிட).",
+              "explanationTamil": "'Comer' என்றால் 'சாப்பிட' என்று பொருள்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-unit-3",
+      "stageNumber": 3,
+      "stageName": "Grammar Foundations",
+      "tamilStageName": "இலக்கண அடிப்படைகள்",
+      "description": "Learn all core grammar rules in simple English with optional Tamil explanations: Nouns, Articles, Singular/Plural, Pronouns, Adjectives, Verbs, Tenses, Sentence Structure, Questions, and Negatives.",
+      "lessons": [
+        {
+          "id": "es-gram-1",
+          "unitId": "es-unit-3",
+          "order": 9,
+          "type": "grammar",
+          "title": "Nouns, Articles & Singular/Plural",
+          "tamilTitle": "பெயர்ச்சொற்கள், சுட்டிடைச்சொற்கள் & ஒருமை/பன்மை",
+          "subtitle": "Grammar Topics 1–3: Gendered nouns, el/la/un/una, and plural endings",
+          "estimatedMinutes": 10,
+          "passScore": 90,
+          "teachingIntroEnglish": "First understand how Spanish names things (Nouns), points to them (Articles), and counts more than one (Singular & Plural). Then take the check.",
+          "teachingIntroTamil": "ஸ்பானிஷ் பெயர்ச்சொற்களின் பால் வகை, சுட்டிடைச்சொற்கள் (el/la) மற்றும் ஒருமை-பன்மை விதிகளை முதலில் எளிமையாகப் புரிந்துகொள்வோம்.",
+          "grammarSections": [
+            {
+              "id": "es-g-nouns",
+              "topicTag": "Nouns",
+              "title": "Nouns (Masculine & Feminine)",
+              "tamilTitle": "பெயர்ச்சொற்கள் (ஆண்பால் மற்றும் பெண்பால்)",
+              "explanationEnglish": "Every Spanish noun—even objects like books and houses—has a grammatical gender: masculine or feminine. Most nouns ending in -o are masculine, and most nouns ending in -a are feminine.",
+              "explanationTamil": "ஸ்பானிஷில் பொருட்களைக் குறிக்கும் பெயர்ச்சொற்களுக்கும் பால் உண்டு. -o இல் முடிந்தால் ஆண்பால், -a இல் முடிந்தால் பெண்பால் என எளிதில் அறியலாம்.",
+              "keyRuleEnglish": "-o ending → Masculine (libro, perro) · -a ending → Feminine (casa, mesa)",
+              "keyRuleTamil": "-o முடிவு → ஆண்பால் · -a முடிவு → பெண்பால்",
+              "examples": [
+                {
+                  "original": "el libro",
+                  "pronunciation": "ehl LEE-broh",
+                  "english": "the book (masculine)",
+                  "tamil": "அந்தப் புத்தகம் (ஆண்பால்)",
+                  "highlightNote": "Ends in -o → masculine",
+                  "audioText": "el libro"
+                },
+                {
+                  "original": "la casa",
+                  "pronunciation": "lah KAH-sah",
+                  "english": "the house (feminine)",
+                  "tamil": "அந்த வீடு (பெண்பால்)",
+                  "highlightNote": "Ends in -a → feminine",
+                  "audioText": "la casa"
+                }
+              ]
+            },
+            {
+              "id": "es-g-articles",
+              "topicTag": "Articles",
+              "title": "Definite & Indefinite Articles",
+              "tamilTitle": "சுட்டிடைச்சொற்கள் (the / a)",
+              "explanationEnglish": "Spanish articles match the gender and number of the noun. Use 'el' (masc.) or 'la' (fem.) for 'the'. Use 'un' (masc.) or 'una' (fem.) for 'a / an'.",
+              "explanationTamil": "ஆங்கிலத்தில் உள்ள 'the' என்பதற்கு ஸ்பானிஷில் 'el' (ஆண்பால்) அல்லது 'la' (பெண்பால்) பயன்படுத்தவும். 'a/an' என்பதற்கு 'un' அல்லது 'una' வரும்.",
+              "keyRuleEnglish": "the → el / la (plural: los / las) · a/an → un / una",
+              "keyRuleTamil": "ஒருமை: el/la (the), un/una (ஒரு) · பன்மை: los/las",
+              "examples": [
+                {
+                  "original": "un perro",
+                  "pronunciation": "oon PEH-rroh",
+                  "english": "a dog",
+                  "tamil": "ஒரு நாய்",
+                  "highlightNote": "un + masculine singular",
+                  "audioText": "un perro"
+                },
+                {
+                  "original": "una manzana",
+                  "pronunciation": "OO-nah mahn-SAH-nah",
+                  "english": "an apple",
+                  "tamil": "ஒரு ஆப்பிள்",
+                  "highlightNote": "una + feminine singular",
+                  "audioText": "una manzana"
+                }
+              ]
+            },
+            {
+              "id": "es-g-plural",
+              "topicTag": "Singular & Plural",
+              "title": "Singular and Plural Forms",
+              "tamilTitle": "ஒருமை மற்றும் பன்மை",
+              "explanationEnglish": "To make a noun plural: add -s if it ends in a vowel (casa → casas), or add -es if it ends in a consonant (pan → panes). The article also becomes plural: el → los, la → las.",
+              "explanationTamil": "பெயர்ச்சொல் உயிரெழுத்தில் முடிந்தால் -s சேர்க்கவும் (casas). மெய்யெழுத்தில் முடிந்தால் -es சேர்க்கவும் (panes). 'el/la' என்பதும் 'los/las' என மாறும்.",
+              "keyRuleEnglish": "Vowel + s (libros) · Consonant + es (panes) · el → los · la → las",
+              "keyRuleTamil": "உயிரெழுத்து + s · மெய்யெழுத்து + es · el → los, la → las",
+              "examples": [
+                {
+                  "original": "los libros",
+                  "pronunciation": "lohs LEE-brohs",
+                  "english": "the books",
+                  "tamil": "அந்தப் புத்தகங்கள்",
+                  "highlightNote": "el libro → los libros",
+                  "audioText": "los libros"
+                },
+                {
+                  "original": "las casas",
+                  "pronunciation": "lahs KAH-sahs",
+                  "english": "the houses",
+                  "tamil": "அந்த வீடுகள்",
+                  "highlightNote": "la casa → las casas",
+                  "audioText": "las casas"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "id": "es-g1-q1",
+              "type": "multiple_choice",
+              "prompt": "Which article goes with the feminine noun 'mesa' (table) to mean 'the table'?",
+              "tamilPrompt": "'mesa' (மேசை - பெண்பால்) என்பதற்கு முன் 'the' குறிக்க எந்தச் சொல் வரும்?",
+              "displayTarget": "___ mesa",
+              "options": [
+                "la",
+                "el",
+                "un",
+                "los"
+              ],
+              "correctAnswer": "la",
+              "explanationEnglish": "'Mesa' ends in -a (feminine singular), so 'the table' is 'la mesa'.",
+              "explanationTamil": "'Mesa' பெண்பால் ஒருமை என்பதால் 'la mesa' என்பதே சரி."
+            },
+            {
+              "id": "es-g1-q2",
+              "type": "multiple_choice",
+              "prompt": "How do you say 'the books' (plural of 'el libro')?",
+              "tamilPrompt": "'el libro' (அந்தப் புத்தகம்) என்பதன் பன்மை வடிவம் எது?",
+              "displayTarget": "el libro → ?",
+              "options": [
+                "los libros",
+                "las libros",
+                "el libros",
+                "un libros"
+              ],
+              "correctAnswer": "los libros",
+              "explanationEnglish": "In plural, 'el' becomes 'los' and 'libro' adds -s to become 'libros'.",
+              "explanationTamil": "பன்மையில் 'el' என்பது 'los' ஆகவும் 'libro' என்பது 'libros' ஆகவும் மாறும்."
+            },
+            {
+              "id": "es-g1-q3",
+              "type": "multiple_choice",
+              "prompt": "Choose the correct phrase for 'a house'.",
+              "tamilPrompt": "'ஒரு வீடு' என்பதற்கான சரியான ஸ்பானிஷ் தொடர் எது?",
+              "options": [
+                "una casa",
+                "un casa",
+                "las casa",
+                "el casa"
+              ],
+              "correctAnswer": "una casa",
+              "explanationEnglish": "'Casa' is feminine singular, so 'a' is 'una' → 'una casa'.",
+              "explanationTamil": "'Casa' பெண்பால் ஒருமை என்பதால் 'una casa' என வரும்."
+            },
+            {
+              "id": "es-g1-q4",
+              "type": "multiple_choice",
+              "prompt": "What is the plural of 'pan' (ends in consonant 'n')?",
+              "tamilPrompt": "மெய்யெழுத்தில் முடியும் 'pan' என்பதன் பன்மை வடிவம் எது?",
+              "displayTarget": "pan",
+              "options": [
+                "panes",
+                "pans",
+                "pana",
+                "panos"
+              ],
+              "correctAnswer": "panes",
+              "explanationEnglish": "Nouns ending in a consonant take -es to form the plural: pan → panes.",
+              "explanationTamil": "மெய்யெழுத்தில் முடியும் சொற்களுக்கு -es சேர்க்க வேண்டும்: pan → panes."
+            }
+          ]
+        },
+        {
+          "id": "es-gram-2",
+          "unitId": "es-unit-3",
+          "order": 10,
+          "type": "grammar",
+          "title": "Pronouns & Adjectives",
+          "tamilTitle": "பிரதிபெயர்ச்சொற்களும் பெயரடைகளும்",
+          "subtitle": "Grammar Topics 4–5: Subject pronouns and adjective placement & agreement",
+          "estimatedMinutes": 9,
+          "passScore": 90,
+          "teachingIntroEnglish": "Learn who is performing an action (Pronouns) and how to describe nouns accurately (Adjectives).",
+          "teachingIntroTamil": "செயலைச் செய்பவரைக் குறிக்கும் பிரதிபெயர்ச்சொற்களையும், பெயரை விவரிக்கும் பெயரடைகளையும் கற்போம்.",
+          "grammarSections": [
+            {
+              "id": "es-g-pronouns",
+              "topicTag": "Pronouns",
+              "title": "Subject Pronouns",
+              "tamilTitle": "எழுவாய் பிரதிபெயர்ச்சொற்கள்",
+              "explanationEnglish": "Spanish subject pronouns replace names: yo (I), tú (you, friendly), él (he), ella (she), nosotros (we), and ellos (they).",
+              "explanationTamil": "பெயருக்குப் பதிலாக வருபவை பிரதிபெயர்ச்சொற்கள்: yo (நான்), tú (நீ), él (அவன்), ella (அவள்), nosotros (நாம்), ellos (அவர்கள்).",
+              "keyRuleEnglish": "yo = I · tú = you · él = he · ella = she · nosotros = we · ellos = they",
+              "keyRuleTamil": "yo (நான்) · tú (நீ) · él (அவன்) · ella (அவள்) · nosotros (நாம்) · ellos (அவர்கள்)",
+              "examples": [
+                {
+                  "original": "Ella lee.",
+                  "pronunciation": "EH-yah LEH-eh.",
+                  "english": "She reads.",
+                  "tamil": "அவள் படிக்கிறாள்.",
+                  "highlightNote": "ella = she",
+                  "audioText": "Ella lee."
+                },
+                {
+                  "original": "Nosotros leemos.",
+                  "pronunciation": "Noh-SOH-trohs leh-EH-mohs.",
+                  "english": "We read.",
+                  "tamil": "நாம் படிக்கிறோம்.",
+                  "highlightNote": "nosotros = we",
+                  "audioText": "Nosotros leemos."
+                }
+              ]
+            },
+            {
+              "id": "es-g-adjectives",
+              "topicTag": "Adjectives",
+              "title": "Adjectives: Order & Agreement",
+              "tamilTitle": "பெயரடைகளின் வரிசையும் பொருத்தமும்",
+              "explanationEnglish": "Two golden rules: (1) Descriptive adjectives usually go AFTER the noun ('casa blanca', literally 'house white'). (2) They match the noun in gender and plural (-o/-a/-os/-as).",
+              "explanationTamil": "இரண்டு முக்கிய விதிகள்: (1) பெயரடை பெரும்பாலும் பெயர்ச்சொல்லுக்குப் பின்னால் வரும் (casa blanca). (2) பெயர்ச்சொல்லின் பால், எண் ஆகியவற்றிற்கு ஏற்ப மாறும்.",
+              "keyRuleEnglish": "Noun + Adjective: el libro rojo · la casa roja · los libros rojos",
+              "keyRuleTamil": "பெயர்ச்சொல் + பெயரடை: el libro rojo (சிவப்புப் புத்தகம்)",
+              "examples": [
+                {
+                  "original": "el perro pequeño",
+                  "pronunciation": "ehl PEH-rroh peh-KEH-nyoh",
+                  "english": "the small dog",
+                  "tamil": "சிறிய நாய்",
+                  "highlightNote": "Adjective follows noun + matches masculine -o",
+                  "audioText": "el perro pequeño"
+                },
+                {
+                  "original": "las casas blancas",
+                  "pronunciation": "lahs KAH-sahs BLAHN-kahs",
+                  "english": "the white houses",
+                  "tamil": "வெள்ளை வீடுகள்",
+                  "highlightNote": "Feminine plural → -as on both noun and adjective",
+                  "audioText": "las casas blancas"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "id": "es-g2-q1",
+              "type": "multiple_choice",
+              "prompt": "Which Spanish pronoun means 'we'?",
+              "tamilPrompt": "'நாம் / நாங்கள்' என்பதைக் குறிக்கும் ஸ்பானிஷ் சொல் எது?",
+              "options": [
+                "nosotros",
+                "yo",
+                "ella",
+                "ellos"
+              ],
+              "correctAnswer": "nosotros",
+              "explanationEnglish": "'Nosotros' means 'we'. ('Ellos' means 'they'.)",
+              "explanationTamil": "'Nosotros' என்றால் 'நாம் / நாங்கள்'. 'Ellos' என்றால் 'அவர்கள்'."
+            },
+            {
+              "id": "es-g2-q2",
+              "type": "multiple_choice",
+              "prompt": "Where does a descriptive adjective like 'rojo' normally go?",
+              "tamilPrompt": "'rojo' போன்ற பெயரடை வாக்கியத்தில் எங்கே வரும்?",
+              "options": [
+                "After the noun (el libro rojo)",
+                "Before the article (rojo el libro)",
+                "At the very end of the paragraph",
+                "Between the article and noun always"
+              ],
+              "correctAnswer": "After the noun (el libro rojo)",
+              "explanationEnglish": "Spanish places descriptive adjectives after the noun: 'el libro rojo'.",
+              "explanationTamil": "ஸ்பானிஷில் பெயரடை பெயர்ச்சொல்லுக்குப் பின்னால் வரும்: 'el libro rojo'."
+            },
+            {
+              "id": "es-g2-q3",
+              "type": "multiple_choice",
+              "prompt": "Pick the correct translation for 'the red houses' (casas = feminine plural).",
+              "tamilPrompt": "'சிவப்பு வீடுகள்' என்பதன் சரியான ஸ்பானிஷ் வடிவம் எது?",
+              "options": [
+                "las casas rojas",
+                "las casas rojo",
+                "los casas rojas",
+                "la casas roja"
+              ],
+              "correctAnswer": "las casas rojas",
+              "explanationEnglish": "Feminine plural requires 'las', 'casas', and 'rojas'.",
+              "explanationTamil": "பெண்பால் பன்மை என்பதால் las + casas + rojas என அனைத்தும் பன்மையில் வரும்."
+            },
+            {
+              "id": "es-g2-q4",
+              "type": "multiple_choice",
+              "prompt": "What does 'ella' mean?",
+              "tamilPrompt": "'ella' என்பதன் பொருள் என்ன?",
+              "displayTarget": "ella",
+              "audioText": "ella",
+              "options": [
+                "she",
+                "he",
+                "I",
+                "you"
+              ],
+              "correctAnswer": "she",
+              "explanationEnglish": "'Ella' (pronounced EH-yah) means 'she'.",
+              "explanationTamil": "'Ella' என்றால் 'அவள்' என்று பொருள்."
+            }
+          ]
+        },
+        {
+          "id": "es-gram-3",
+          "unitId": "es-unit-3",
+          "order": 11,
+          "type": "grammar",
+          "title": "Verbs & Present, Past, Future Tenses",
+          "tamilTitle": "வினைச்சொற்கள் & மூன்று காலங்கள்",
+          "subtitle": "Grammar Topics 6–7: How verbs change for who acts and when (Present, Past, Future)",
+          "estimatedMinutes": 11,
+          "passScore": 90,
+          "teachingIntroEnglish": "Verbs carry both the action and the time. Let us examine how a regular verb like 'hablar' (to speak) or 'comer' (to eat) works in Present, Past, and Future.",
+          "teachingIntroTamil": "வினைச்சொற்கள் செயலையும் காலத்தையும் காட்டுகின்றன. நிகழ்காலம், இறந்தகாலம், எதிர்காலம் ஆகிய மூன்று காலங்களையும் காண்போம்.",
+          "grammarSections": [
+            {
+              "id": "es-g-verbs",
+              "topicTag": "Verbs",
+              "title": "Verbs & Conjugation Basics",
+              "tamilTitle": "வினைச்சொல் மாற்றத்தின் அடிப்படை",
+              "explanationEnglish": "Spanish verb endings change to show who is doing the action. Take the stem of 'comer' (com-) and attach personal endings: yo como (I eat), tú comes (you eat), él/ella come (he/she eats).",
+              "explanationTamil": "செயலைச் செய்பவருக்கு ஏற்ப வினைச்சொல்லின் இறுதி எழுத்துக்கள் மாறும். 'comer' என்பதன் வேர் 'com-': yo como (நான்), tú comes (நீ), él come (அவன்).",
+              "keyRuleEnglish": "yo → -o · tú → -es/-as · él/ella → -e/-a · nosotros → -emos/-amos",
+              "keyRuleTamil": "yo (-o) · tú (-es/-as) · él/ella (-e/-a) · nosotros (-emos/-amos)",
+              "examples": [
+                {
+                  "original": "Yo como pan.",
+                  "pronunciation": "Yoh KOH-moh pahn.",
+                  "english": "I eat bread.",
+                  "tamil": "நான் ரொட்டி சாப்பிடுகிறேன்.",
+                  "highlightNote": "yo → como (-o ending)",
+                  "audioText": "Yo como pan."
+                },
+                {
+                  "original": "Tú hablas español.",
+                  "pronunciation": "Too AH-blahs ehs-pah-NYOHL.",
+                  "english": "You speak Spanish.",
+                  "tamil": "நீ ஸ்பானிஷ் பேசுகிறாய்.",
+                  "highlightNote": "tú → hablas (-as ending)",
+                  "audioText": "Tú hablas español."
+                }
+              ]
+            },
+            {
+              "id": "es-g-tenses",
+              "topicTag": "Present, Past & Future Tense",
+              "title": "Present, Past & Future Tense",
+              "tamilTitle": "நிகழ்காலம், இறந்தகாலம் மற்றும் எதிர்காலம்",
+              "explanationEnglish": "1. Present: 'Yo hablo' (I speak). 2. Simple Past (Preterite): 'Yo hablé' (I spoke). 3. Simple Future (ir + a + verb, or -é ending): 'Yo voy a hablar' / 'Yo hablaré' (I will speak).",
+              "explanationTamil": "1. நிகழ்காலம்: Yo hablo (பேசுகிறேன்). 2. இறந்தகாலம்: Yo hablé (பேசினேன்). 3. எதிர்காலம்: Yo hablaré அல்லது Yo voy a hablar (பேசுவேன்).",
+              "keyRuleEnglish": "Present: hablo · Past: hablé (ate: comí) · Future: hablaré / voy a hablar",
+              "keyRuleTamil": "நிகழ்காலம்: hablo · இறந்தகாலம்: hablé · எதிர்காலம்: hablaré",
+              "examples": [
+                {
+                  "original": "Hoy como pan. (Present)",
+                  "pronunciation": "Oy KOH-moh pahn.",
+                  "english": "Today I eat bread.",
+                  "tamil": "இன்று நான் ரொட்டி சாப்பிடுகிறேன்.",
+                  "highlightNote": "Present tense: como",
+                  "audioText": "Hoy como pan."
+                },
+                {
+                  "original": "Ayer comí pan. (Past)",
+                  "pronunciation": "Ah-YEHR koh-MEE pahn.",
+                  "english": "Yesterday I ate bread.",
+                  "tamil": "நேற்று நான் ரொட்டி சாப்பிட்டேன்.",
+                  "highlightNote": "Past tense: comí",
+                  "audioText": "Ayer comí pan."
+                },
+                {
+                  "original": "Mañana comeré pan. (Future)",
+                  "pronunciation": "Mah-NYAH-nah koh-meh-REH pahn.",
+                  "english": "Tomorrow I will eat bread.",
+                  "tamil": "நாளை நான் ரொட்டி சாப்பிடுவேன்.",
+                  "highlightNote": "Future tense: comeré",
+                  "audioText": "Mañana comeré pan."
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "id": "es-g3-q1",
+              "type": "multiple_choice",
+              "prompt": "Which verb form matches 'yo' (I) in the present tense for 'comer' (to eat)?",
+              "tamilPrompt": "நிகழ்காலத்தில் 'yo' (நான்) உடன் வரும் 'comer' வினைச்சொல் வடிவம் எது?",
+              "options": [
+                "como",
+                "comes",
+                "comí",
+                "comeré"
+              ],
+              "correctAnswer": "como",
+              "explanationEnglish": "For 'yo' in present tense, replace -er with -o → 'yo como'.",
+              "explanationTamil": "நிகழ்காலத்தில் 'yo' என்பதற்கு -o சேரும்: 'yo como'."
+            },
+            {
+              "id": "es-g3-q2",
+              "type": "multiple_choice",
+              "prompt": "Identify the tense of 'Ayer comí pan' (Yesterday I ate bread).",
+              "tamilPrompt": "'Ayer comí pan' என்பது எந்தக் காலம்?",
+              "displayTarget": "Ayer comí pan.",
+              "audioText": "Ayer comí pan.",
+              "options": [
+                "Past tense",
+                "Present tense",
+                "Future tense",
+                "Imperative"
+              ],
+              "correctAnswer": "Past tense",
+              "explanationEnglish": "'Ayer' (yesterday) and the ending '-í' in 'comí' indicate the past tense.",
+              "explanationTamil": "'Ayer' (நேற்று) மற்றும் 'comí' ஆகியவை இறந்தகாலத்தைக் காட்டுகின்றன."
+            },
+            {
+              "id": "es-g3-q3",
+              "type": "multiple_choice",
+              "prompt": "How do you say 'Tomorrow I will speak'?",
+              "tamilPrompt": "'நாளை நான் பேசுவேன்' என்பதை எப்படிச் சொல்வது?",
+              "options": [
+                "Mañana hablaré.",
+                "Ayer hablé.",
+                "Hoy hablo.",
+                "Ayer hablaré."
+              ],
+              "correctAnswer": "Mañana hablaré.",
+              "explanationEnglish": "'Mañana' means tomorrow and 'hablaré' is the future tense ('I will speak').",
+              "explanationTamil": "'Mañana' (நாளை) + 'hablaré' (பேசுவேன்) என்பது எதிர்கால வாக்கியம்."
+            },
+            {
+              "id": "es-g3-q4",
+              "type": "multiple_choice",
+              "prompt": "Which ending indicates 'tú' (you) in present tense for 'hablar'?",
+              "tamilPrompt": "நிகழ்காலத்தில் 'tú' (நீ) என்பதற்குரிய 'hablar' வடிவம் எது?",
+              "options": [
+                "tú hablas",
+                "tú hablo",
+                "tú hablamos",
+                "tú hablaré"
+              ],
+              "correctAnswer": "tú hablas",
+              "explanationEnglish": "For 'tú' on -ar verbs, the ending is -as: 'tú hablas'.",
+              "explanationTamil": "'tú' என்பதற்கு -as முடிவு வரும்: 'tú hablas'."
+            }
+          ]
+        },
+        {
+          "id": "es-gram-4",
+          "unitId": "es-unit-3",
+          "order": 12,
+          "type": "grammar",
+          "title": "Sentence Structure, Questions & Negatives",
+          "tamilTitle": "வாக்கிய அமைப்பு, வினா & எதிர்மறை",
+          "subtitle": "Grammar Topics 8–9: SVO word order, ¿...? questions, and 'no' negatives",
+          "estimatedMinutes": 9,
+          "passScore": 90,
+          "teachingIntroEnglish": "Now see how full Spanish sentences fit together—and how simple it is to ask questions or say 'no / not'.",
+          "teachingIntroTamil": "ஸ்பானிஷ் வாக்கியங்களின் பொது அமைப்பையும், கேள்வி மற்றும் எதிர்மறை வாக்கியங்கள் அமைக்கும் எளிய வழிகளையும் கற்போம்.",
+          "grammarSections": [
+            {
+              "id": "es-g-structure",
+              "topicTag": "Sentence Structure",
+              "title": "Basic Sentence Structure (SVO)",
+              "tamilTitle": "வாக்கிய அமைப்பு (எழுவாய் + பயனிலை + செயப்படுபொருள்)",
+              "explanationEnglish": "Like English, Spanish uses Subject + Verb + Object (SVO) order. For example: 'Yo (Subject) leo (Verb) un libro (Object)'. Because the verb ending shows the subject, speakers often drop 'yo' or 'tú' once clear.",
+              "explanationTamil": "ஆங்கிலத்தைப் போலவே ஸ்பானிஷும் எழுவாய் + வினைச்சொல் + செயப்படுபொருள் (SVO) என்ற வரிசையில் அமையும். (தமிழில் வினைச்சொல் கடைசியில் வரும், ஆனால் ஸ்பானிஷில் நடுவில் வரும்.)",
+              "keyRuleEnglish": "Subject + Verb + Object: Ella bebe agua.",
+              "keyRuleTamil": "எழுவாய் + வினைச்சொல் + செயப்படுபொருள்: Ella bebe agua.",
+              "examples": [
+                {
+                  "original": "Ella bebe agua.",
+                  "pronunciation": "EH-yah BEH-beh AH-gwah.",
+                  "english": "She drinks water.",
+                  "tamil": "அவள் தண்ணீர் குடிக்கிறாள்.",
+                  "highlightNote": "Subject (Ella) + Verb (bebe) + Object (agua)",
+                  "audioText": "Ella bebe agua."
+                }
+              ]
+            },
+            {
+              "id": "es-g-questions-neg",
+              "topicTag": "Questions & Negative Sentences",
+              "title": "Questions & Negative Sentences",
+              "tamilTitle": "வினா மற்றும் எதிர்மறை வாக்கியங்கள்",
+              "explanationEnglish": "To make a sentence negative, simply place 'no' directly BEFORE the verb ('Yo no como pan' = I do not eat bread). To turn a statement into a yes/no question, wrap it in ¿...? and raise your voice at the end ('¿Tú comes pan?').",
+              "explanationTamil": "எதிர்மறை வாக்கியமாக்க வினைச்சொல்லுக்கு முன்பு 'no' சேர்க்கவும் ('Yo no como pan'). கேள்வியாக மாற்ற வாக்கியத்தின் முன் '¿' பின் '?' சேர்த்து குரலை உயர்த்திப் படிக்கவும்.",
+              "keyRuleEnglish": "Negative: Subject + no + Verb · Question: ¿... ? (rising tone)",
+              "keyRuleTamil": "எதிர்மறை: no + வினைச்சொல் · வினா: ¿வாக்கியம்?",
+              "examples": [
+                {
+                  "original": "Yo no leo el libro.",
+                  "pronunciation": "Yoh noh LEH-oh ehl LEE-broh.",
+                  "english": "I do not read the book.",
+                  "tamil": "நான் அந்தப் புத்தகத்தைப் படிக்கவில்லை.",
+                  "highlightNote": "'no' sits right before the verb 'leo'",
+                  "audioText": "Yo no leo el libro."
+                },
+                {
+                  "original": "¿Tú hablas español?",
+                  "pronunciation": "Too AH-blahs ehs-pah-NYOHL?",
+                  "english": "Do you speak Spanish?",
+                  "tamil": "நீங்கள் ஸ்பானிஷ் பேசுகிறீர்களா?",
+                  "highlightNote": "Upside-down ¿ signals a question right from the start",
+                  "audioText": "¿Tú hablas español?"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "id": "es-g4-q1",
+              "type": "multiple_choice",
+              "prompt": "Where do you place 'no' to make 'Yo como pan' negative?",
+              "tamilPrompt": "'Yo como pan' என்பதை எதிர்மறையாக மாற்ற 'no' எங்கே சேர்க்க வேண்டும்?",
+              "options": [
+                "Yo no como pan.",
+                "Yo como no pan.",
+                "No yo pan como.",
+                "Yo como pan no."
+              ],
+              "correctAnswer": "Yo no como pan.",
+              "explanationEnglish": "Place 'no' directly before the conjugated verb ('como'): 'Yo no como pan'.",
+              "explanationTamil": "வினைச்சொல்லுக்கு ('como') நேர் முன்பு 'no' வைக்க வேண்டும்: 'Yo no como pan'."
+            },
+            {
+              "id": "es-g4-q2",
+              "type": "multiple_choice",
+              "prompt": "Which sentence follows standard Spanish SVO word order?",
+              "tamilPrompt": "சரியான SVO வாக்கிய அமைப்பில் உள்ள வாக்கியம் எது?",
+              "options": [
+                "Ella bebe agua.",
+                "Agua ella bebe.",
+                "Bebe agua ella?",
+                "Agua bebe."
+              ],
+              "correctAnswer": "Ella bebe agua.",
+              "explanationEnglish": "Subject (Ella) + Verb (bebe) + Object (agua).",
+              "explanationTamil": "எழுவாய் (Ella) + வினை (bebe) + செயப்படுபொருள் (agua)."
+            },
+            {
+              "id": "es-g4-q3",
+              "type": "multiple_choice",
+              "prompt": "How is a written Spanish question properly punctuated?",
+              "tamilPrompt": "ஸ்பானிஷில் கேள்வி வாக்கியத்தின் நிறுத்தற்குறி எப்படி இருக்கும்?",
+              "options": [
+                "With ¿ at the start and ? at the end",
+                "With ? at the end only",
+                "With ! at the start and ? at the end",
+                "With 'do' before the subject"
+              ],
+              "correctAnswer": "With ¿ at the start and ? at the end",
+              "explanationEnglish": "Spanish uses an inverted question mark ¿ at the beginning and ? at the end.",
+              "explanationTamil": "ஸ்பானிஷில் வாக்கியத்தின் தொடக்கத்தில் '¿' மற்றும் முடிவில் '?' இடப்படும்."
+            },
+            {
+              "id": "es-g4-q4",
+              "type": "multiple_choice",
+              "prompt": "What does '¿Hablas español?' mean?",
+              "tamilPrompt": "'¿Hablas español?' என்பதன் பொருள் என்ன?",
+              "displayTarget": "¿Hablas español?",
+              "audioText": "¿Hablas español?",
+              "options": [
+                "Do you speak Spanish?",
+                "I do not speak Spanish.",
+                "She speaks Spanish.",
+                "We spoke Spanish."
+              ],
+              "correctAnswer": "Do you speak Spanish?",
+              "explanationEnglish": "The verb ending -as refers to 'tú' (you) and ¿...? makes it a question.",
+              "explanationTamil": "'Hablas' என்பது 'நீ பேசுகிறாய்' என்பதைக் குறிக்கும்; கேள்விக்குறி வினாவாக மாற்றுகிறது."
+            }
+          ]
+        },
+        {
+          "id": "es-gram-exam",
+          "unitId": "es-unit-3",
+          "order": 13,
+          "type": "topic_exam",
+          "title": "Grammar Mastery Exam",
+          "tamilTitle": "இலக்கண முழுத் தேர்வு",
+          "subtitle": "Major Topic Assessment · Covers all 9 grammar topics (90% to pass)",
+          "estimatedMinutes": 6,
+          "passScore": 90,
+          "teachingIntroEnglish": "Pass this Grammar Mastery Exam to verify your understanding of nouns, articles, plurals, pronouns, adjectives, verbs, tenses, word order, questions, and negatives.",
+          "teachingIntroTamil": "அனைத்து 9 இலக்கணத் தலைப்புகளிலும் உங்கள் புரிதலைச் சோதிக்கும் முழுத் தேர்வு. 90% மதிப்பெண் பெற்றால் வாக்கிய உருவாக்க நிலை திறக்கும்.",
+          "quiz": [
+            {
+              "id": "es-ge-q1",
+              "type": "multiple_choice",
+              "prompt": "Select the correct plural form of 'la casa blanca' (the white house).",
+              "tamilPrompt": "'la casa blanca' என்பதன் சரியான பன்மை வடிவம் எது?",
+              "options": [
+                "las casas blancas",
+                "los casas blancos",
+                "la casas blanca",
+                "las casa blancas"
+              ],
+              "correctAnswer": "las casas blancas",
+              "explanationEnglish": "Article, noun, and adjective all become feminine plural: las casas blancas.",
+              "explanationTamil": "சுட்டிடைச்சொல், பெயர்ச்சொல், பெயரடை மூன்றும் பெண்பால் பன்மையாக மாறும்."
+            },
+            {
+              "id": "es-ge-q2",
+              "type": "multiple_choice",
+              "prompt": "Which sentence is in the Future tense?",
+              "tamilPrompt": "எதிர்கால வாக்கியம் எது?",
+              "options": [
+                "Mañana comeré pan.",
+                "Hoy como pan.",
+                "Ayer comí pan.",
+                "Yo no como pan."
+              ],
+              "correctAnswer": "Mañana comeré pan.",
+              "explanationEnglish": "'Comeré' (-é ending on infinitive) means 'I will eat'.",
+              "explanationTamil": "'Comeré' என்றால் 'நான் சாப்பிடுவேன்' (எதிர்காலம்)."
+            },
+            {
+              "id": "es-ge-q3",
+              "type": "multiple_choice",
+              "prompt": "How do you say 'She does not read'?",
+              "tamilPrompt": "'அவள் படிக்கவில்லை' என்பதை எப்படிச் சொல்வது?",
+              "options": [
+                "Ella no lee.",
+                "Ella lee no.",
+                "No ella lees.",
+                "Ellos no lee."
+              ],
+              "correctAnswer": "Ella no lee.",
+              "explanationEnglish": "Subject (Ella) + negative 'no' + verb (lee).",
+              "explanationTamil": "Ella (அவள்) + no (இல்லை) + lee (படிக்கிறாள்)."
+            },
+            {
+              "id": "es-ge-q4",
+              "type": "multiple_choice",
+              "prompt": "Which pronoun matches the verb 'comemos' (we eat)?",
+              "tamilPrompt": "'comemos' என்ற வினைச்சொல்லுக்குப் பொருத்தமான பிரதிபெயர்ச்சொல் எது?",
+              "options": [
+                "nosotros",
+                "yo",
+                "tú",
+                "ella"
+              ],
+              "correctAnswer": "nosotros",
+              "explanationEnglish": "The -emos ending belongs to 'nosotros' (we).",
+              "explanationTamil": "-emos என்பது 'nosotros' (நாம்/நாங்கள்) என்பதற்குரியது."
+            },
+            {
+              "id": "es-ge-q5",
+              "type": "multiple_choice",
+              "prompt": "Choose the correct article for 'libro' meaning 'a book'.",
+              "tamilPrompt": "'ஒரு புத்தகம்' என்பதற்குச் சரியான சொல் எது?",
+              "options": [
+                "un libro",
+                "una libro",
+                "la libro",
+                "los libro"
+              ],
+              "correctAnswer": "un libro",
+              "explanationEnglish": "'Libro' is masculine singular, so 'a book' is 'un libro'.",
+              "explanationTamil": "'Libro' ஆண்பால் ஒருமை என்பதால் 'un libro' என வரும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-unit-4",
+      "stageNumber": 4,
+      "stageName": "Sentence Formation & Mastery",
+      "tamilStageName": "வாக்கிய உருவாக்கமும் தேர்ச்சியும்",
+      "description": "Combine learned vocabulary and grammar rules to construct real Spanish sentences, questions, and negatives.",
+      "lessons": [
+        {
+          "id": "es-sent-1",
+          "unitId": "es-unit-4",
+          "order": 14,
+          "type": "sentence_formation",
+          "title": "Constructing Statements & Questions",
+          "tamilTitle": "வாக்கியங்களும் வினாக்களும் உருவாக்குதல்",
+          "subtitle": "Arrange word tiles using your vocabulary and SVO grammar rules",
+          "estimatedMinutes": 10,
+          "passScore": 90,
+          "teachingIntroEnglish": "Use the interactive Sentence Builder below to arrange words in natural Spanish order, then complete the Sentence Mastery Check.",
+          "teachingIntroTamil": "கற்ற சொற்களையும் இலக்கணத்தையும் பயன்படுத்திச் சொல் துண்டுகளைச் சரியான வரிசையில் அடுக்கி முழு வாக்கியங்களை உருவாக்குங்கள்.",
+          "sentenceExercises": [
+            {
+              "id": "es-sb-1",
+              "promptEnglish": "Build: 'I read a red book.'",
+              "promptTamil": "உருவாக்குக: 'நான் ஒரு சிவப்புப் புத்தகம் படிக்கிறேன்.'",
+              "grammarFocus": "SVO Order + Noun-Adjective Placement",
+              "targetSentence": "Yo leo un libro rojo",
+              "pronunciation": "Yoh LEH-oh oon LEE-broh ROH-hoh",
+              "audioText": "Yo leo un libro rojo.",
+              "correctTokens": [
+                "Yo",
+                "leo",
+                "un",
+                "libro",
+                "rojo"
+              ],
+              "distractorTokens": [
+                "roja",
+                "una"
+              ],
+              "explanationEnglish": "Put Subject (Yo) + Verb (leo) + Article (un) + Noun (libro) + Masculine Adjective (rojo).",
+              "explanationTamil": "எழுவாய் (Yo) + வினை (leo) + un + ஆண்பால் பெயர் (libro) + பெயரடை (rojo) என்ற வரிசையில் வரும்."
+            },
+            {
+              "id": "es-sb-2",
+              "promptEnglish": "Build: 'She does not eat bread.'",
+              "promptTamil": "உருவாக்குக: 'அவள் ரொட்டி சாப்பிடவில்லை.'",
+              "grammarFocus": "Negation ('no' before verb)",
+              "targetSentence": "Ella no come pan",
+              "pronunciation": "EH-yah noh KOH-meh pahn",
+              "audioText": "Ella no come pan.",
+              "correctTokens": [
+                "Ella",
+                "no",
+                "come",
+                "pan"
+              ],
+              "distractorTokens": [
+                "como",
+                "casa"
+              ],
+              "explanationEnglish": "'no' goes directly before the conjugated verb 'come' (she eats).",
+              "explanationTamil": "வினைச்சொல் 'come'-க்கு நேர் முன்பு 'no' வைக்க வேண்டும்."
+            },
+            {
+              "id": "es-sb-3",
+              "promptEnglish": "Build: 'The big houses are white.'",
+              "promptTamil": "உருவாக்குக: 'அந்தப் பெரிய வீடுகள் வெள்ளையாக உள்ளன.'",
+              "grammarFocus": "Feminine Plural Agreement",
+              "targetSentence": "Las casas grandes son blancas",
+              "pronunciation": "Lahs KAH-sahs GRAHN-dehs sohn BLAHN-kahs",
+              "audioText": "Las casas grandes son blancas.",
+              "correctTokens": [
+                "Las",
+                "casas",
+                "grandes",
+                "son",
+                "blancas"
+              ],
+              "distractorTokens": [
+                "Los",
+                "blancos"
+              ],
+              "explanationEnglish": "All words match feminine plural: Las + casas + grandes + son + blancas.",
+              "explanationTamil": "அனைத்தும் பெண்பால் பன்மையாக 'Las casas grandes son blancas' என வரும்."
+            }
+          ],
+          "quiz": [
+            {
+              "id": "es-s1-q1",
+              "type": "sentence_order",
+              "prompt": "Arrange the words to say: 'We eat fresh bread.'",
+              "tamilPrompt": "'நாங்கள் புதிய ரொட்டி சாப்பிடுகிறோம்' என்ற வாக்கியத்தை உருவாக்குங்கள்.",
+              "audioText": "Nosotros comemos pan fresco.",
+              "correctAnswer": "Nosotros comemos pan fresco",
+              "correctTokens": [
+                "Nosotros",
+                "comemos",
+                "pan",
+                "fresco"
+              ],
+              "distractorTokens": [
+                "como",
+                "fresca"
+              ],
+              "explanationEnglish": "Subject (Nosotros) + Verb (comemos) + Noun (pan) + Masculine Adjective (fresco).",
+              "explanationTamil": "Nosotros + comemos + pan + fresco (ஆண்பால் பெயரடை) என்பதே சரியான வரிசை."
+            },
+            {
+              "id": "es-s1-q2",
+              "type": "sentence_order",
+              "prompt": "Arrange the words to say: 'I do not want cold water.'",
+              "tamilPrompt": "'எனக்குக் குளிர்ந்த தண்ணீர் வேண்டாம்' என்ற வாக்கியத்தை உருவாக்குங்கள்.",
+              "audioText": "Yo no quiero agua fría.",
+              "correctAnswer": "Yo no quiero agua fría",
+              "correctTokens": [
+                "Yo",
+                "no",
+                "quiero",
+                "agua",
+                "fría"
+              ],
+              "distractorTokens": [
+                "frío",
+                "el"
+              ],
+              "explanationEnglish": "Place 'no' before 'quiero'; 'agua' takes the feminine adjective 'fría'.",
+              "explanationTamil": "'quiero'-க்கு முன் 'no' வரும்; 'agua' பெண்பால் என்பதால் 'fría' வரும்."
+            },
+            {
+              "id": "es-s1-q3",
+              "type": "multiple_choice",
+              "prompt": "Which question correctly asks 'Do you read books?'",
+              "tamilPrompt": "'நீங்கள் புத்தகங்கள் படிக்கிறீர்களா?' என்பதற்கான சரியான வினா எது?",
+              "options": [
+                "¿Tú lees libros?",
+                "¿Tú no libros lees?",
+                "¿Libros tú leo?",
+                "¿Yo lees libro?"
+              ],
+              "correctAnswer": "¿Tú lees libros?",
+              "explanationEnglish": "Use ¿...?, 'tú' + 'lees', and plural 'libros'.",
+              "explanationTamil": "¿...? குறியுடன் 'Tú lees libros' என்பதே சரியான கேள்வி."
+            },
+            {
+              "id": "es-s1-q4",
+              "type": "sentence_order",
+              "prompt": "Build the future sentence: 'Tomorrow she will speak Spanish.'",
+              "tamilPrompt": "'நாளை அவள் ஸ்பானிஷ் பேசுவாள்' என்ற எதிர்கால வாக்கியத்தை உருவாக்குங்கள்.",
+              "audioText": "Mañana ella hablará español.",
+              "correctAnswer": "Mañana ella hablará español",
+              "correctTokens": [
+                "Mañana",
+                "ella",
+                "hablará",
+                "español"
+              ],
+              "distractorTokens": [
+                "ayer",
+                "habló"
+              ],
+              "explanationEnglish": "'Mañana' (tomorrow) + 'ella' (she) + 'hablará' (will speak) + 'español'.",
+              "explanationTamil": "Mañana (நாளை) + ella (அவள்) + hablará (பேசுவாள்) + español."
+            }
+          ]
+        },
+        {
+          "id": "es-final-exam",
+          "unitId": "es-unit-4",
+          "order": 15,
+          "type": "topic_exam",
+          "title": "Spanish Course Proficiency Exam",
+          "tamilTitle": "ஸ்பானிஷ் இறுதித் தேர்ச்சித் தேர்வு",
+          "subtitle": "Final Capstone Assessment · Alphabet, Vocabulary, Grammar & Sentences",
+          "estimatedMinutes": 8,
+          "passScore": 90,
+          "teachingIntroEnglish": "Congratulations on reaching the final exam! Pass with 90% or higher to earn your Spanish Beginner-to-Intermediate Mastery completion.",
+          "teachingIntroTamil": "இறுதித் தேர்வை அடைந்ததற்கு வாழ்த்துக்கள்! 90% மதிப்பெண் பெற்று ஸ்பானிஷ் பாடத்திட்டத்தை வெற்றிகரமாக நிறைவு செய்யுங்கள்.",
+          "quiz": [
+            {
+              "id": "es-fe-q1",
+              "type": "sound_to_char",
+              "prompt": "Listen to the word and identify the special consonant with a tilde.",
+              "tamilPrompt": "ஒலியைக் கேட்டு அலைக் குறி (~) கொண்ட சிறப்பு எழுத்தைத் தேர்ந்தெடுக்கவும்.",
+              "audioText": "niño",
+              "options": [
+                "Ñ",
+                "H",
+                "J",
+                "RR"
+              ],
+              "correctAnswer": "Ñ",
+              "explanationEnglish": "The 'ny' sound in 'niño' is written with Ñ.",
+              "explanationTamil": "'niño' என்ற சொல்லில் உள்ள 'ந்ய' ஒலி Ñ எழுத்தால் எழுதப்படுகிறது."
+            },
+            {
+              "id": "es-fe-q2",
+              "type": "listening_meaning",
+              "prompt": "Listen to the greeting and choose its meaning.",
+              "tamilPrompt": "வாழ்த்து ஒலியைக் கேட்டு அதன் பொருளைத் தேர்ந்தெடுக்கவும்.",
+              "audioText": "Muchas gracias",
+              "options": [
+                "Thank you very much · மிக்க நன்றி",
+                "Hello friend · வணக்கம் நண்பா",
+                "Cold water · குளிர்ந்த தண்ணீர்",
+                "Big house · பெரிய வீடு"
+              ],
+              "correctAnswer": "Thank you very much · மிக்க நன்றி",
+              "explanationEnglish": "'Muchas gracias' means 'Thank you very much'.",
+              "explanationTamil": "'Muchas gracias' என்றால் 'மிக்க நன்றி'."
+            },
+            {
+              "id": "es-fe-q3",
+              "type": "multiple_choice",
+              "prompt": "Which sentence correctly uses the past tense?",
+              "tamilPrompt": "இறந்தகாலத்தில் அமைந்த சரியான வாக்கியம் எது?",
+              "options": [
+                "Ayer comí pan.",
+                "Ayer como pan.",
+                "Mañana comí pan.",
+                "Hoy comeré pan."
+              ],
+              "correctAnswer": "Ayer comí pan.",
+              "explanationEnglish": "'Ayer' (yesterday) matches the preterite verb 'comí' (ate).",
+              "explanationTamil": "'Ayer' (நேற்று) மற்றும் 'comí' (சாப்பிட்டேன்) இறந்தகாலமாகும்."
+            },
+            {
+              "id": "es-fe-q4",
+              "type": "sentence_order",
+              "prompt": "Build: 'The dog is not small.'",
+              "tamilPrompt": "உருவாக்குக: 'அந்த நாய் சிறியது அல்ல.'",
+              "audioText": "El perro no es pequeño.",
+              "correctAnswer": "El perro no es pequeño",
+              "correctTokens": [
+                "El",
+                "perro",
+                "no",
+                "es",
+                "pequeño"
+              ],
+              "distractorTokens": [
+                "La",
+                "pequeña"
+              ],
+              "explanationEnglish": "'El perro' (masculine singular) + 'no es' (is not) + 'pequeño' (masculine singular).",
+              "explanationTamil": "'El perro' ஆண்பால் என்பதால் 'pequeño' என வரும்; எதிர்மறை 'no' வினைக்கு முன் வரும்."
+            },
+            {
+              "id": "es-fe-q5",
+              "type": "multiple_choice",
+              "prompt": "What is the plural of 'el libro rojo'?",
+              "tamilPrompt": "'el libro rojo' என்பதன் பன்மை வடிவம் எது?",
+              "options": [
+                "los libros rojos",
+                "las libros rojas",
+                "el libros rojo",
+                "los libro rojos"
+              ],
+              "correctAnswer": "los libros rojos",
+              "explanationEnglish": "Article (los), noun (libros), and adjective (rojos) all take masculine plural endings.",
+              "explanationTamil": "los + libros + rojos என அனைத்தும் ஆண்பால் பன்மையாக மாறும்."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

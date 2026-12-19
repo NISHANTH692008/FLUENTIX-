@@ -1,0 +1,1428 @@
+{
+  "id": "japanese",
+  "name": "Japanese",
+  "nativeName": "日本語",
+  "tamilName": "ஜப்பானிய மொழி",
+  "speechLang": "ja-JP",
+  "scriptLabel": "Hiragana (ひらがな)",
+  "levelRange": "Zero to Intermediate",
+  "overviewEnglish": "Start from zero with Japanese Hiragana characters taught one by one, complete with Tamil phonetic equivalents, stroke guidance, essential vocabulary, and SOV grammar.",
+  "overviewTamil": "ஜப்பானிய மொழியின் அடிப்படை ஹிரகானா எழுத்துக்களில் இருந்து தொடங்கி, தமிழ் உச்சரிப்பு வழிகாட்டியுடன் சொற்கள் மற்றும் வாக்கிய அமைப்பைக் கற்கலாம்.",
+  "units": [
+    {
+      "id": "ja-unit-1",
+      "stageNumber": 1,
+      "stageName": "Hiragana Alphabet",
+      "tamilStageName": "ஹிரகானா எழுத்துக்கள்",
+      "description": "Learn the foundational Hiragana vowels and K-row syllables one character at a time with writing practice.",
+      "lessons": [
+        {
+          "id": "ja-alpha-1",
+          "unitId": "ja-unit-1",
+          "order": 1,
+          "type": "alphabet",
+          "title": "Hiragana Vowels: あ い う え お",
+          "tamilTitle": "ஹிரகானா உயிரெழுத்துக்கள்: あ い う え お",
+          "subtitle": "The 5 pure vowel sounds that power every Japanese syllable",
+          "estimatedMinutes": 10,
+          "passScore": 90,
+          "teachingIntroEnglish": "Japanese uses phonetic syllables rather than individual letters. These five vowels—a, i, u, e, o—sound remarkably close to Tamil short vowels!",
+          "teachingIntroTamil": "ஜப்பானிய ஹிரகானா எழுத்துக்கள் தமிழ் உயிரெழுத்துக்களான அ, இ, உ, எ, ஒ ஆகியவற்றின் ஒலியுடன் மிகவும் ஒத்துப்போகின்றன.",
+          "alphabetItems": [
+            {
+              "id": "ja-char-a",
+              "character": "あ",
+              "pronunciation": "a (ah)",
+              "phoneticGuide": "/a/ like Tamil 'அ'",
+              "audioText": "あ",
+              "englishExplanation": "Hiragana 'あ' is always pronounced as a short, clean 'ah', never 'ay'.",
+              "tamilExplanation": "தமிழ் உயிரெழுத்து 'அ' போல சுத்தமாகவும் குறுகலாகவும் ஒலிக்கவும்.",
+              "howToPronounceEnglish": "Open your mouth comfortably and make a short 'ah' sound without gliding.",
+              "howToPronounceTamil": "வாயைத் திறந்து 'அ' என்று தெளிவாக ஒலிக்கவும்.",
+              "strokeHint": "1. Top horizontal bar. 2. Curved vertical line down. 3. Sweeping loop crossing through.",
+              "exampleWord": {
+                "word": "あめ",
+                "pronunciation": "a-me",
+                "englishMeaning": "rain",
+                "tamilMeaning": "மழை",
+                "audioText": "あめ"
+              }
+            },
+            {
+              "id": "ja-char-i",
+              "character": "い",
+              "pronunciation": "i (ee)",
+              "phoneticGuide": "/i/ like Tamil 'இ'",
+              "audioText": "い",
+              "englishExplanation": "Hiragana 'い' consists of two curved vertical strokes and sounds like 'ee' in 'see'.",
+              "tamilExplanation": "தமிழ் எழுத்து 'இ' போல இனிமையாக ஒலிக்கவும்.",
+              "howToPronounceEnglish": "Smile gently and say a crisp, short 'ee'.",
+              "howToPronounceTamil": "உதடுகளை லேசாக விரித்து 'இ' என்று ஒலிக்கவும்.",
+              "strokeHint": "1. Left downward curve with a slight upward hook. 2. Shorter curved stroke on the right.",
+              "exampleWord": {
+                "word": "いぬ",
+                "pronunciation": "i-nu",
+                "englishMeaning": "dog",
+                "tamilMeaning": "நாய்",
+                "audioText": "いぬ"
+              }
+            },
+            {
+              "id": "ja-char-u",
+              "character": "う",
+              "pronunciation": "u (oo)",
+              "phoneticGuide": "/ɯ/ like soft 'உ'",
+              "audioText": "う",
+              "englishExplanation": "Hiragana 'う' is pronounced 'oo', but with your lips relaxed rather than tightly puckered.",
+              "tamilExplanation": "தமிழ் எழுத்து 'உ' போல, ஆனால் உதடுகளை அதிகம் குவிக்காமல் மென்மையாக ஒலிக்கவும்.",
+              "howToPronounceEnglish": "Keep your lips natural and flat while voicing a gentle 'oo'.",
+              "howToPronounceTamil": "உதடுகளைச் சாதாரணமாக வைத்து 'உ' என்ற ஒலியை எழுப்பவும்.",
+              "strokeHint": "1. Small angled dash at the top. 2. Smooth sweeping curve from left, up, and down.",
+              "exampleWord": {
+                "word": "うみ",
+                "pronunciation": "u-mi",
+                "englishMeaning": "sea / ocean",
+                "tamilMeaning": "கடல்",
+                "audioText": "うみ"
+              }
+            },
+            {
+              "id": "ja-char-e",
+              "character": "え",
+              "pronunciation": "e (eh)",
+              "phoneticGuide": "/e/ like Tamil 'எ'",
+              "audioText": "え",
+              "englishExplanation": "Hiragana 'え' sounds like 'eh' in 'pet'. Notice it looks a bit like a stylized letter Z with a top dot.",
+              "tamilExplanation": "தமிழ் எழுத்து 'எ' போலக் குறுகிய 'எ' ஒலியாகும்.",
+              "howToPronounceEnglish": "Relax your mouth halfway between 'ah' and 'ee' and say 'eh'.",
+              "howToPronounceTamil": "தாடையை லேசாகத் தாழ்த்தி 'எ' என ஒலிக்கவும்.",
+              "strokeHint": "1. Short angled dash at top. 2. Zig-zag stroke: across, diagonally down-left, then arch right.",
+              "exampleWord": {
+                "word": "えき",
+                "pronunciation": "e-ki",
+                "englishMeaning": "train station",
+                "tamilMeaning": "ரயில் நிலையம்",
+                "audioText": "えき"
+              }
+            },
+            {
+              "id": "ja-char-o",
+              "character": "お",
+              "pronunciation": "o (oh)",
+              "phoneticGuide": "/o/ like Tamil 'ஒ'",
+              "audioText": "お",
+              "englishExplanation": "Hiragana 'お' makes a pure 'oh' sound. Do not confuse it with 'あ'—'お' has a small side dash on the upper right.",
+              "tamilExplanation": "தமிழ் எழுத்து 'ஒ' போல ஒலிக்கும். இதன் வலது மேற்புறத்தில் ஒரு சிறிய கோடு இருக்கும்.",
+              "howToPronounceEnglish": "Round your lips gently and produce a clean, steady 'oh'.",
+              "howToPronounceTamil": "உதடுகளை வட்டமாக்கி 'ஒ' என்று தெளிவாக ஒலிக்கவும்.",
+              "strokeHint": "1. Short horizontal bar. 2. Vertical line down looping up and over. 3. Small dash on top right.",
+              "exampleWord": {
+                "word": "おちゃ",
+                "pronunciation": "o-cha",
+                "englishMeaning": "tea",
+                "tamilMeaning": "தேநீர்",
+                "audioText": "おちゃ"
+              }
+            }
+          ],
+          "quiz": [
+            {
+              "id": "ja-a1-q1",
+              "type": "sound_to_char",
+              "prompt": "Listen to the Hiragana vowel and select the matching character.",
+              "tamilPrompt": "ஒலியைக் கேட்டு சரியான ஹிரகானா எழுத்தைத் தேர்ந்தெடுக்கவும்.",
+              "audioText": "あ",
+              "options": [
+                "あ",
+                "い",
+                "う",
+                "お"
+              ],
+              "correctAnswer": "あ",
+              "explanationEnglish": "The sound 'a' (அ) corresponds to Hiragana あ.",
+              "explanationTamil": "'அ' என்ற ஒலி 'あ' என்ற ஹிரகானா எழுத்துக்குரியது."
+            },
+            {
+              "id": "ja-a1-q2",
+              "type": "char_to_sound",
+              "prompt": "What is the pronunciation of Hiragana 'え'?",
+              "tamilPrompt": "'え' என்ற ஹிரகானா எழுத்தின் உச்சரிப்பு என்ன?",
+              "displayTarget": "え",
+              "audioText": "え",
+              "options": [
+                "e (eh / எ)",
+                "i (ee / இ)",
+                "u (oo / உ)",
+                "o (oh / ஒ)"
+              ],
+              "correctAnswer": "e (eh / எ)",
+              "explanationEnglish": "え is pronounced 'e' (like Tamil எ / 'eh' in 'met').",
+              "explanationTamil": "'え' என்பது தமிழ் 'எ' போல உச்சரிக்கப்படுகிறது."
+            },
+            {
+              "id": "ja-a1-q3",
+              "type": "recognition_writing",
+              "prompt": "Which Hiragana character starts the word 'いぬ' (inu = dog)?",
+              "tamilPrompt": "'いぬ' (நாய்) என்ற சொல் எந்த ஹிரகானா எழுத்தில் தொடங்குகிறது?",
+              "displayTarget": "いぬ",
+              "audioText": "いぬ",
+              "options": [
+                "い",
+                "う",
+                "あ",
+                "え"
+              ],
+              "correctAnswer": "い",
+              "explanationEnglish": "The two-stroke character い ('i') starts 'inu' (dog).",
+              "explanationTamil": "'い' ('இ') என்ற எழுத்தில் 'いぬ' (நாய்) தொடங்குகிறது."
+            },
+            {
+              "id": "ja-a1-q4",
+              "type": "multiple_choice",
+              "prompt": "How is 'お' visually different from 'あ'?",
+              "tamilPrompt": "'お' எழுத்து 'あ' எழுத்திலிருந்து எவ்வாறு வேறுபடுகிறது?",
+              "displayTarget": "お vs あ",
+              "options": [
+                "お has a small stroke on the upper right and a continuous loop",
+                "お has only two strokes",
+                "お has a flat bottom",
+                "They are identical"
+              ],
+              "correctAnswer": "お has a small stroke on the upper right and a continuous loop",
+              "explanationEnglish": "Look for the third small dash on the top right of お ('o').",
+              "explanationTamil": "'お' எழுத்தின் வலது மேல் பகுதியில் ஒரு சிறிய கோடு தனியாக இருக்கும்."
+            },
+            {
+              "id": "ja-a1-q5",
+              "type": "sound_to_char",
+              "prompt": "Listen and select the character for 'u' (sea = うみ).",
+              "tamilPrompt": "ஒலியைக் கேட்டு 'உ' (うみ = கடல்) எழுத்தைத் தேர்ந்தெடுக்கவும்.",
+              "audioText": "う",
+              "options": [
+                "う",
+                "お",
+                "い",
+                "え"
+              ],
+              "correctAnswer": "う",
+              "explanationEnglish": "う is pronounced 'u' (like soft Tamil உ).",
+              "explanationTamil": "'う' என்பது மென்மையான 'உ' ஒலியாகும்."
+            }
+          ]
+        },
+        {
+          "id": "ja-alpha-2",
+          "unitId": "ja-unit-1",
+          "order": 2,
+          "type": "alphabet",
+          "title": "Hiragana K-Row: か き く け こ",
+          "tamilTitle": "ஹிரகானா K வரிசை: か き く け こ",
+          "subtitle": "Combine the 'k' consonant with the five pure vowels",
+          "estimatedMinutes": 10,
+          "passScore": 90,
+          "teachingIntroEnglish": "In Japanese, each consonant row pairs with the exact same five vowels (a, i, u, e, o): ka, ki, ku, ke, ko.",
+          "teachingIntroTamil": "தமிழ் உயிர்மெய் எழுத்துக்களைப் போலவே, ஜப்பானிய K வரிசையும் ka, ki, ku, ke, ko என அமைகிறது.",
+          "alphabetItems": [
+            {
+              "id": "ja-char-ka",
+              "character": "か",
+              "pronunciation": "ka",
+              "phoneticGuide": "/ka/ like 'க'",
+              "audioText": "か",
+              "englishExplanation": "Hiragana 'か' is pronounced 'ka' (like 'ka' in 'karma', shorter and crisp).",
+              "tamilExplanation": "தமிழ் உயிர்மெய் எழுத்து 'க' போல ஒலிக்கவும்.",
+              "howToPronounceEnglish": "Place the back of your tongue briefly against the soft palate and release 'ka'.",
+              "howToPronounceTamil": "நாக்கின் பின்பகுதியால் மேல் அண்ணத்தைத் தொட்டு 'க' என உச்சரிக்கவும்.",
+              "strokeHint": "1. Horizontal line curving down with hook. 2. Diagonal stroke cutting through. 3. Small dash on the right.",
+              "exampleWord": {
+                "word": "かさ",
+                "pronunciation": "ka-sa",
+                "englishMeaning": "umbrella",
+                "tamilMeaning": "குடை",
+                "audioText": "かさ"
+              }
+            },
+            {
+              "id": "ja-char-ki",
+              "character": "き",
+              "pronunciation": "ki",
+              "phoneticGuide": "/ki/ like 'கி'",
+              "audioText": "き",
+              "englishExplanation": "Hiragana 'き' sounds like 'key' (short). Notice two parallel crossbars and a curved base.",
+              "tamilExplanation": "தமிழ் எழுத்து 'கி' போல ஒலிக்கவும்.",
+              "howToPronounceEnglish": "Say 'k' followed immediately by the bright vowel 'ee'.",
+              "howToPronounceTamil": "'க்' + 'இ' சேர்த்து 'கி' எனச் சுத்தமாக ஒலிக்கவும்.",
+              "strokeHint": "1. Top horizontal bar. 2. Second horizontal bar. 3. Slanted vertical spine. 4. Bottom curve.",
+              "exampleWord": {
+                "word": "き",
+                "pronunciation": "ki",
+                "englishMeaning": "tree",
+                "tamilMeaning": "மரம்",
+                "audioText": "き"
+              }
+            },
+            {
+              "id": "ja-char-ku",
+              "character": "く",
+              "pronunciation": "ku",
+              "phoneticGuide": "/kɯ/ like 'கு'",
+              "audioText": "く",
+              "englishExplanation": "Hiragana 'く' is the simplest character to write—just one sharp angle pointing left, pronounced 'ku'.",
+              "tamilExplanation": "எழுதுவதற்கு மிகவும் எளிய எழுத்து: ஒரே கூர்மையான கோணம், ஒலி 'கு'.",
+              "howToPronounceEnglish": "Release a soft 'k' into the relaxed Japanese 'u' vowel.",
+              "howToPronounceTamil": "மென்மையான 'கு' என உச்சரிக்கவும்.",
+              "strokeHint": "One single stroke: slant down-left to a crisp corner, then slant down-right.",
+              "exampleWord": {
+                "word": "くつ",
+                "pronunciation": "ku-tsu",
+                "englishMeaning": "shoes",
+                "tamilMeaning": "காலணிகள்",
+                "audioText": "くつ"
+              }
+            },
+            {
+              "id": "ja-char-ke",
+              "character": "け",
+              "pronunciation": "ke",
+              "phoneticGuide": "/ke/ like 'கெ'",
+              "audioText": "け",
+              "englishExplanation": "Hiragana 'け' sounds like 'ke' in 'kettle'.",
+              "tamilExplanation": "தமிழ் எழுத்து 'கெ' போல ஒலிக்கும்.",
+              "howToPronounceEnglish": "Pronounce 'k' directly into 'eh'.",
+              "howToPronounceTamil": "'க்' + 'எ' சேர்த்து 'கெ' என ஒலிக்கவும்.",
+              "strokeHint": "1. Left vertical curve. 2. Short horizontal bar on right. 3. Vertical curve slicing down-left.",
+              "exampleWord": {
+                "word": "けさ",
+                "pronunciation": "ke-sa",
+                "englishMeaning": "this morning",
+                "tamilMeaning": "இன்று காலை",
+                "audioText": "けさ"
+              }
+            },
+            {
+              "id": "ja-char-ko",
+              "character": "こ",
+              "pronunciation": "ko",
+              "phoneticGuide": "/ko/ like 'கொ'",
+              "audioText": "こ",
+              "englishExplanation": "Hiragana 'こ' has two horizontal curved lines (top and bottom) and sounds like 'ko'.",
+              "tamilExplanation": "மேலும் கீழும் இரண்டு வளைந்த கோடுகள் கொண்ட 'கொ' ஒலி எழுத்து.",
+              "howToPronounceEnglish": "Pair a crisp 'k' with the rounded 'oh' vowel.",
+              "howToPronounceTamil": "'க்' + 'ஒ' சேர்த்து 'கொ' என ஒலிக்கவும்.",
+              "strokeHint": "1. Top horizontal curve with slight hook. 2. Bottom curve opening upward.",
+              "exampleWord": {
+                "word": "こども",
+                "pronunciation": "ko-do-mo",
+                "englishMeaning": "child",
+                "tamilMeaning": "குழந்தை",
+                "audioText": "こども"
+              }
+            }
+          ],
+          "quiz": [
+            {
+              "id": "ja-a2-q1",
+              "type": "sound_to_char",
+              "prompt": "Listen to the syllable and pick the matching Hiragana character.",
+              "tamilPrompt": "ஒலியைக் கேட்டு சரியான ஹிரகானா எழுத்தைத் தேர்ந்தெடுக்கவும்.",
+              "audioText": "き",
+              "options": [
+                "か",
+                "き",
+                "く",
+                "こ"
+              ],
+              "correctAnswer": "き",
+              "explanationEnglish": "き is pronounced 'ki' (meaning 'tree').",
+              "explanationTamil": "'கி' என்ற ஒலி 'き' எழுத்துக்குரியது."
+            },
+            {
+              "id": "ja-a2-q2",
+              "type": "char_to_sound",
+              "prompt": "How is 'く' pronounced?",
+              "tamilPrompt": "'く' எவ்வாறு உச்சரிக்கப்படும்?",
+              "displayTarget": "く",
+              "audioText": "く",
+              "options": [
+                "ku (கு)",
+                "ka (க)",
+                "ke (கெ)",
+                "ko (கொ)"
+              ],
+              "correctAnswer": "ku (கு)",
+              "explanationEnglish": "く is the single-stroke character pronounced 'ku'.",
+              "explanationTamil": "'く' என்பது 'கு' என உச்சரிக்கப்படும்."
+            },
+            {
+              "id": "ja-a2-q3",
+              "type": "recognition_writing",
+              "prompt": "Which character is written with just two horizontal curved bars?",
+              "tamilPrompt": "இரண்டு கிடைமட்ட வளைகோடுகளால் மட்டும் எழுதப்படும் எழுத்து எது?",
+              "options": [
+                "こ (ko)",
+                "か (ka)",
+                "き (ki)",
+                "け (ke)"
+              ],
+              "correctAnswer": "こ (ko)",
+              "explanationEnglish": "こ ('ko') consists of two horizontal curved strokes stacked vertically.",
+              "explanationTamil": "'こ' ('கொ') இரண்டு கிடைமட்ட கோடுகளை மட்டுமே கொண்டது."
+            },
+            {
+              "id": "ja-a2-q4",
+              "type": "multiple_choice",
+              "prompt": "What does 'かさ' (ka-sa) mean?",
+              "tamilPrompt": "'かさ' என்பதன் பொருள் என்ன?",
+              "displayTarget": "かさ",
+              "audioText": "かさ",
+              "options": [
+                "umbrella · குடை",
+                "tree · மரம்",
+                "child · குழந்தை",
+                "shoes · காலணிகள்"
+              ],
+              "correctAnswer": "umbrella · குடை",
+              "explanationEnglish": "'Kasa' (かさ) means umbrella (குடை).",
+              "explanationTamil": "'かさ' என்றால் 'குடை' என்று பொருள்."
+            }
+          ]
+        },
+        {
+          "id": "ja-alpha-exam",
+          "unitId": "ja-unit-1",
+          "order": 3,
+          "type": "topic_exam",
+          "title": "Hiragana Mastery Exam",
+          "tamilTitle": "ஹிரகானா முழுத் தேர்வு",
+          "subtitle": "Major Topic Assessment · Score 90% to unlock Japanese Vocabulary",
+          "estimatedMinutes": 5,
+          "passScore": 90,
+          "teachingIntroEnglish": "Test your recognition of all 10 Hiragana characters (あ–お and か–こ). Passing at 90% unlocks Vocabulary.",
+          "teachingIntroTamil": "இதுவரை கற்ற 10 ஹிரகானா எழுத்துக்களையும் சோதிக்கும் தேர்வு. 90% மதிப்பெண் பெற்றால் சொற்களஞ்சிய நிலை திறக்கும்.",
+          "quiz": [
+            {
+              "id": "ja-ae-q1",
+              "type": "sound_to_char",
+              "prompt": "Listen and pick the matching Hiragana for 'o'.",
+              "tamilPrompt": "ஒலியைக் கேட்டு 'ஒ' எழுத்தைத் தேர்ந்தெடுக்கவும்.",
+              "audioText": "お",
+              "options": [
+                "あ",
+                "お",
+                "こ",
+                "え"
+              ],
+              "correctAnswer": "お",
+              "explanationEnglish": "お is 'o' (ஒ).",
+              "explanationTamil": "'お' என்பது 'ஒ' ஒலி எழுத்தாகும்."
+            },
+            {
+              "id": "ja-ae-q2",
+              "type": "char_to_sound",
+              "prompt": "Read 'えき' aloud—which pronunciation is correct?",
+              "tamilPrompt": "'えき' என்ற சொல்லின் சரியான உச்சரிப்பு எது?",
+              "displayTarget": "えき",
+              "audioText": "えき",
+              "options": [
+                "eki (train station)",
+                "aki (autumn)",
+                "ika (squid)",
+                "oki (open sea)"
+              ],
+              "correctAnswer": "eki (train station)",
+              "explanationEnglish": "え (e) + き (ki) = eki (train station · ரயில் நிலையம்).",
+              "explanationTamil": "え (எ) + き (கி) = eki (ரயில் நிலையம்)."
+            },
+            {
+              "id": "ja-ae-q3",
+              "type": "multiple_choice",
+              "prompt": "Which Hiragana pair represents 'kaki' (persimmon)?",
+              "tamilPrompt": "'kaki' என்பதை எழுதச் சரியான ஹிரகானா இணை எது?",
+              "options": [
+                "かき",
+                "きか",
+                "くけ",
+                "こあ"
+              ],
+              "correctAnswer": "かき",
+              "explanationEnglish": "か (ka) followed by き (ki) spells かき (kaki).",
+              "explanationTamil": "か (க) + き (கி) = かき."
+            },
+            {
+              "id": "ja-ae-q4",
+              "type": "sound_to_char",
+              "prompt": "Listen and choose the Hiragana character 'ke'.",
+              "tamilPrompt": "ஒலியைக் கேட்டு 'கெ' எழுத்தைத் தேர்ந்தெடுக்கவும்.",
+              "audioText": "け",
+              "options": [
+                "け",
+                "く",
+                "い",
+                "か"
+              ],
+              "correctAnswer": "け",
+              "explanationEnglish": "け is pronounced 'ke' (கெ).",
+              "explanationTamil": "'け' என்பது 'கெ' ஒலி எழுத்து."
+            },
+            {
+              "id": "ja-ae-q5",
+              "type": "multiple_choice",
+              "prompt": "Which word means 'sea · கடல்'?",
+              "tamilPrompt": "'கடல்' என்பதற்கான ஜப்பானியச் சொல் எது?",
+              "options": [
+                "うみ (umi)",
+                "あめ (ame)",
+                "いぬ (inu)",
+                "き (ki)"
+              ],
+              "correctAnswer": "うみ (umi)",
+              "explanationEnglish": "'Umi' (うみ) means sea/ocean.",
+              "explanationTamil": "'うみ' (உமி) என்றால் 'கடல்'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-unit-2",
+      "stageNumber": 2,
+      "stageName": "Core Vocabulary",
+      "tamilStageName": "அடிப்படைச் சொற்களஞ்சியம்",
+      "description": "Learn foundational Japanese words with Hiragana, romaji pronunciation, English & Tamil meanings, and audio sentences.",
+      "lessons": [
+        {
+          "id": "ja-vocab-1",
+          "unitId": "ja-unit-2",
+          "order": 4,
+          "type": "vocabulary",
+          "title": "Greetings & Essential Words",
+          "tamilTitle": "வாழ்த்துக்களும் அடிப்படைச் சொற்களும்",
+          "subtitle": "Polite greetings and everyday nouns with audio sentences",
+          "estimatedMinutes": 10,
+          "passScore": 90,
+          "teachingIntroEnglish": "Practice each word with its Hiragana script, pronunciation, Tamil meaning, and full example sentence.",
+          "teachingIntroTamil": "ஹிரகானா எழுத்துக்களுடன் அன்றாட ஜப்பானியச் சொற்களையும் வாக்கியங்களையும் கற்போம்.",
+          "vocabularyItems": [
+            {
+              "id": "ja-v-konnichiwa",
+              "word": "こんにちは",
+              "pronunciation": "kon-ni-chi-wa",
+              "englishMeaning": "hello / good afternoon",
+              "tamilMeaning": "வணக்கம்",
+              "partOfSpeech": "greeting",
+              "audioText": "こんにちは",
+              "teacherNoteEnglish": "Even though written with は (ha) at the end, it is pronounced 'wa' as a greeting.",
+              "teacherNoteTamil": "இறுதி எழுத்து は என எழுதப்பட்டாலும் 'வா' என்றே உச்சரிக்கப்படுகிறது.",
+              "exampleSentence": {
+                "original": "こんにちは、せんせい。",
+                "pronunciation": "Kon-ni-chi-wa, sen-sei.",
+                "english": "Hello, teacher.",
+                "tamil": "வணக்கம், ஆசிரியரே.",
+                "audioText": "こんにちは、せんせい。"
+              }
+            },
+            {
+              "id": "ja-v-arigatou",
+              "word": "ありがとう",
+              "pronunciation": "a-ri-ga-tou",
+              "englishMeaning": "thank you",
+              "tamilMeaning": "நன்றி",
+              "partOfSpeech": "expression",
+              "audioText": "ありがとう",
+              "teacherNoteEnglish": "Add 'gozaimasu' (ございます) at the end for formal politeness.",
+              "teacherNoteTamil": "மரியாதையாகக் கூற 'ありがとうございます' எனச் சேர்த்துக் கொள்ளலாம்.",
+              "exampleSentence": {
+                "original": "ありがとうございます。",
+                "pronunciation": "A-ri-ga-tou go-za-i-ma-su.",
+                "english": "Thank you very much.",
+                "tamil": "மிக்க நன்றி.",
+                "audioText": "ありがとうございます。"
+              }
+            },
+            {
+              "id": "ja-v-mizu",
+              "word": "みず",
+              "pronunciation": "mi-zu",
+              "englishMeaning": "water",
+              "tamilMeaning": "தண்ணீர்",
+              "partOfSpeech": "noun",
+              "audioText": "みず",
+              "teacherNoteEnglish": "In polite conversation you can say 'o-mizu' (おみず).",
+              "teacherNoteTamil": "மரியாதையாகக் கூறும்போது 'おみず' (ஒ-மிசு) என அழைப்பர்.",
+              "exampleSentence": {
+                "original": "わたしはみずをのみます。",
+                "pronunciation": "Wa-ta-shi wa mi-zu o no-mi-ma-su.",
+                "english": "I drink water.",
+                "tamil": "நான் தண்ணீர் குடிக்கிறேன்.",
+                "audioText": "わたしはみずをのみます。"
+              }
+            },
+            {
+              "id": "ja-v-hon",
+              "word": "ほん",
+              "pronunciation": "hon",
+              "englishMeaning": "book",
+              "tamilMeaning": "புத்தகம்",
+              "partOfSpeech": "noun",
+              "audioText": "ほん",
+              "teacherNoteEnglish": "Japanese nouns do not change for singular or plural: 'hon' can mean one book or books!",
+              "teacherNoteTamil": "ஜப்பானியப் பெயர்ச்சொற்கள் ஒருமை-பன்மைக்காக மாறாது; சூழலைப் பொறுத்துப் பொருள் மாறும்.",
+              "exampleSentence": {
+                "original": "あかいほんをよみます。",
+                "pronunciation": "A-ka-i hon o yo-mi-ma-su.",
+                "english": "I read a red book.",
+                "tamil": "நான் சிவப்புப் புத்தகம் படிக்கிறேன்.",
+                "audioText": "あかいほんをよみます。"
+              }
+            }
+          ],
+          "quiz": [
+            {
+              "id": "ja-v1-q1",
+              "type": "listening_meaning",
+              "prompt": "Listen to the Japanese word and choose its meaning.",
+              "tamilPrompt": "ஜப்பானியச் சொல்லைக் கேட்டு அதன் பொருளைத் தேர்ந்தெடுக்கவும்.",
+              "audioText": "みず",
+              "options": [
+                "water · தண்ணீர்",
+                "book · புத்தகம்",
+                "hello · வணக்கம்",
+                "thank you · நன்றி"
+              ],
+              "correctAnswer": "water · தண்ணீர்",
+              "explanationEnglish": "'Mizu' (みず) means water (தண்ணீர்).",
+              "explanationTamil": "'みず' (மிசு) என்றால் 'தண்ணீர்'."
+            },
+            {
+              "id": "ja-v1-q2",
+              "type": "multiple_choice",
+              "prompt": "What does 'ほん' (hon) mean?",
+              "tamilPrompt": "'ほん' என்பதன் பொருள் என்ன?",
+              "displayTarget": "ほん",
+              "audioText": "ほん",
+              "options": [
+                "book",
+                "tea",
+                "rain",
+                "umbrella"
+              ],
+              "correctAnswer": "book",
+              "explanationEnglish": "'Hon' (ほん) means book (புத்தகம்).",
+              "explanationTamil": "'ほん' என்றால் 'புத்தகம்' என்று பொருள்."
+            },
+            {
+              "id": "ja-v1-q3",
+              "type": "multiple_choice",
+              "prompt": "Which expression means 'thank you · நன்றி'?",
+              "tamilPrompt": "'நன்றி' என்பதற்கான ஜப்பானியச் சொல் எது?",
+              "options": [
+                "ありがとう",
+                "こんにちは",
+                "みず",
+                "えき"
+              ],
+              "correctAnswer": "ありがとう",
+              "explanationEnglish": "'Arigatou' (ありがとう) means thank you.",
+              "explanationTamil": "'ありがとう' என்றால் 'நன்றி'."
+            },
+            {
+              "id": "ja-v1-q4",
+              "type": "listening_meaning",
+              "prompt": "Listen to the sentence and pick its meaning.",
+              "tamilPrompt": "வாக்கியத்தைக் கேட்டு சரியான பொருளைத் தேர்ந்தெடுக்கவும்.",
+              "audioText": "こんにちは",
+              "options": [
+                "hello · வணக்கம்",
+                "I drink water",
+                "red book",
+                "train station"
+              ],
+              "correctAnswer": "hello · வணக்கம்",
+              "explanationEnglish": "'Konnichiwa' means hello / good afternoon.",
+              "explanationTamil": "'こんにちは' என்றால் 'வணக்கம்'."
+            }
+          ]
+        },
+        {
+          "id": "ja-vocab-exam",
+          "unitId": "ja-unit-2",
+          "order": 5,
+          "type": "topic_exam",
+          "title": "Japanese Vocabulary Exam",
+          "tamilTitle": "ஜப்பானியச் சொற்களஞ்சியத் தேர்வு",
+          "subtitle": "Major Topic Assessment · Pass with 90% to unlock Grammar",
+          "estimatedMinutes": 5,
+          "passScore": 90,
+          "teachingIntroEnglish": "Verify your mastery of essential Japanese words before entering Grammar.",
+          "teachingIntroTamil": "இலக்கணப் பகுதிக்குச் செல்லும் முன் அடிப்படைச் சொற்களைச் சோதிக்கும் தேர்வு.",
+          "quiz": [
+            {
+              "id": "ja-ve-q1",
+              "type": "multiple_choice",
+              "prompt": "Which word means 'water · தண்ணீர்'?",
+              "tamilPrompt": "'தண்ணீர்' என்பதற்கான ஜப்பானியச் சொல் எது?",
+              "options": [
+                "みず (mizu)",
+                "ほん (hon)",
+                "き (ki)",
+                "あめ (ame)"
+              ],
+              "correctAnswer": "みず (mizu)",
+              "explanationEnglish": "'Mizu' (みず) is water.",
+              "explanationTamil": "'みず' என்றால் தண்ணீர்."
+            },
+            {
+              "id": "ja-ve-q2",
+              "type": "listening_meaning",
+              "prompt": "Listen to the word and pick its translation.",
+              "tamilPrompt": "ஒலியைக் கேட்டுப் பொருளைத் தேர்ந்தெடுக்கவும்.",
+              "audioText": "ありがとう",
+              "options": [
+                "thank you · நன்றி",
+                "hello · வணக்கம்",
+                "dog · நாய்",
+                "book · புத்தகம்"
+              ],
+              "correctAnswer": "thank you · நன்றி",
+              "explanationEnglish": "'Arigatou' means thank you.",
+              "explanationTamil": "'ありがとう' என்றால் நன்றி."
+            },
+            {
+              "id": "ja-ve-q3",
+              "type": "multiple_choice",
+              "prompt": "What does 'ほん' (hon) refer to?",
+              "tamilPrompt": "'ほん' எதைக் குறிக்கிறது?",
+              "options": [
+                "book · புத்தகம்",
+                "sea · கடல்",
+                "tea · தேநீர்",
+                "shoes · காலணிகள்"
+              ],
+              "correctAnswer": "book · புத்தகம்",
+              "explanationEnglish": "'Hon' means book.",
+              "explanationTamil": "'ほん' என்றால் புத்தகம்."
+            },
+            {
+              "id": "ja-ve-q4",
+              "type": "multiple_choice",
+              "prompt": "How do you greet someone with 'hello' in Japanese?",
+              "tamilPrompt": "ஜப்பானிய மொழியில் 'வணக்கம்' என எப்படி வாழ்த்துவது?",
+              "options": [
+                "こんにちは",
+                "ありがとう",
+                "さようなら",
+                "みず"
+              ],
+              "correctAnswer": "こんにちは",
+              "explanationEnglish": "'Konnichiwa' (こんにちは) is the standard daytime greeting.",
+              "explanationTamil": "'こんにちは' என்பது 'வணக்கம்' என்பதற்கான வாழ்த்து."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-unit-3",
+      "stageNumber": 3,
+      "stageName": "Grammar Foundations",
+      "tamilStageName": "இலக்கண அடிப்படைகள்",
+      "description": "Cover all 9 grammar pillars: Nouns, Articles, Singular/Plural, Pronouns, Adjectives, Verbs, Tenses, SOV Structure (just like Tamil!), Questions, and Negatives.",
+      "lessons": [
+        {
+          "id": "ja-gram-1",
+          "unitId": "ja-unit-3",
+          "order": 6,
+          "type": "grammar",
+          "title": "Nouns, Articles, Plurals, Pronouns & Adjectives",
+          "tamilTitle": "பெயர், சுட்டு, பன்மை, பிரதிபெயர் & பெயரடை",
+          "subtitle": "Grammar Topics 1–5: How Japanese handles nouns without gendered articles",
+          "estimatedMinutes": 10,
+          "passScore": 90,
+          "teachingIntroEnglish": "Good news for beginners: Japanese has NO 'a/the' articles and NO masculine/feminine noun genders! Read each rule carefully.",
+          "teachingIntroTamil": "தமிழ் மாணவர்களுக்கு நற்செய்தி: ஜப்பானிய மொழியில் a/the போன்ற சுட்டிடைச்சொற்களோ, பொருட்களுக்கு ஆண்பால்/பெண்பால் வேறுபாடோ இல்லை!",
+          "grammarSections": [
+            {
+              "id": "ja-g-nouns-articles-plural",
+              "topicTag": "Nouns",
+              "title": "Nouns, Articles & Singular/Plural",
+              "tamilTitle": "பெயர்ச்சொற்கள், சுட்டிடைச்சொற்கள் & ஒருமை/பன்மை",
+              "explanationEnglish": "Japanese nouns (like 'hon' = book, 'inu' = dog) stay identical for singular and plural and do not use 'a' or 'the' articles. For people, '-tachi' can mark plural (e.g., watashi = I → watashi-tachi = we).",
+              "explanationTamil": "ஜப்பானியப் பெயர்ச்சொற்களுக்கு a/the இல்லை. 'ほん' (hon) என்றால் ஒரு புத்தகம் அல்லது பல புத்தகங்கள் என இரண்டையும் குறிக்கும். மனிதர்களைக் குறிக்கும்போது '-tachi' (-கள் போல) சேரும்.",
+              "keyRuleEnglish": "No 'a/the' articles · Nouns stay unchanged for plural · People plural: +たち (-tachi)",
+              "keyRuleTamil": "சுட்டிடைச்சொல் (a/the) இல்லை · ஒருமை-பன்மை பெயர்ச்சொல் மாறாது · மக்கள் பன்மை: +たち",
+              "examples": [
+                {
+                  "original": "ほん",
+                  "pronunciation": "hon",
+                  "english": "a book / the book / books",
+                  "tamil": "ஒரு புத்தகம் / புத்தகங்கள்",
+                  "highlightNote": "Context shows singular or plural",
+                  "audioText": "ほん"
+                },
+                {
+                  "original": "わたしたち",
+                  "pronunciation": "wa-ta-shi-ta-chi",
+                  "english": "we (plural of 'I')",
+                  "tamil": "நாங்கள்",
+                  "highlightNote": "watashi (I) + tachi = we",
+                  "audioText": "わたしたち"
+                }
+              ]
+            },
+            {
+              "id": "ja-g-articles-note",
+              "topicTag": "Articles",
+              "title": "Pointing Words Instead of Articles (kono / sono)",
+              "tamilTitle": "சுட்டுச் சொற்கள் (இந்த / அந்த)",
+              "explanationEnglish": "Because Japanese has no 'a' or 'the', when you need to point specifically, use 'kono' (this) or 'sono' (that) before a noun—just like Tamil 'இந்த' and 'அந்த'!",
+              "explanationTamil": "ஆங்கில 'the' இல்லாததால், குறிப்பிட்டுக் காட்ட 'kono' (இந்த) அல்லது 'sono' (அந்த) பயன்படுகிறது — தமிழ் போலவே!",
+              "keyRuleEnglish": "kono + noun = this ... · sono + noun = that ...",
+              "keyRuleTamil": "kono (இந்த) + பெயர் · sono (அந்த) + பெயர்",
+              "examples": [
+                {
+                  "original": "このほん",
+                  "pronunciation": "ko-no hon",
+                  "english": "this book",
+                  "tamil": "இந்தப் புத்தகம்",
+                  "highlightNote": "kono = this",
+                  "audioText": "このほん"
+                }
+              ]
+            },
+            {
+              "id": "ja-g-plural-tag",
+              "topicTag": "Singular & Plural",
+              "title": "Counting & Plural Clarity",
+              "tamilTitle": "எண்ணிக்கையும் பன்மைத் தெளிவும்",
+              "explanationEnglish": "Whenever quantity matters, Japanese simply places a number or word like 'takusan' (many) instead of changing the noun ending.",
+              "explanationTamil": "பன்மையைத் தெளிவாகக் கூற 'takusan' (பல) போன்ற எண்ணிக்கைச் சொல்லைச் சேர்த்தால் போதும்.",
+              "keyRuleEnglish": "takusan no hon = many books",
+              "keyRuleTamil": "takusan no hon = பல புத்தகங்கள்",
+              "examples": [
+                {
+                  "original": "たくさんのほん",
+                  "pronunciation": "ta-ku-san no hon",
+                  "english": "many books",
+                  "tamil": "பல புத்தகங்கள்",
+                  "highlightNote": "'hon' never adds -s",
+                  "audioText": "たくさんのほん"
+                }
+              ]
+            },
+            {
+              "id": "ja-g-pronouns",
+              "topicTag": "Pronouns",
+              "title": "Pronouns (watashi, anata, kare, kanojo)",
+              "tamilTitle": "பிரதிபெயர்ச்சொற்கள்",
+              "explanationEnglish": "Common pronouns: watashi (I), anata (you), kare (he), kanojo (she). Mark the topic with the particle 'wa' (written は).",
+              "explanationTamil": "watashi (நான்), anata (நீங்கள்), kare (அவன்), kanojo (அவள்). எழுவாய்க்குப் பின் 'wa' (は) அசைச்சொல் வரும்.",
+              "keyRuleEnglish": "watashi wa (I) · kare wa (he) · kanojo wa (she)",
+              "keyRuleTamil": "watashi wa (நான்) · kare wa (அவன்) · kanojo wa (அவள்)",
+              "examples": [
+                {
+                  "original": "わたしはがくせいです。",
+                  "pronunciation": "Wa-ta-shi wa ga-ku-se-i de-su.",
+                  "english": "I am a student.",
+                  "tamil": "நான் ஒரு மாணவன்.",
+                  "highlightNote": "watashi + wa = As for me...",
+                  "audioText": "わたしはがくせいです。"
+                }
+              ]
+            },
+            {
+              "id": "ja-g-adjectives",
+              "topicTag": "Adjectives",
+              "title": "Adjectives Before Nouns",
+              "tamilTitle": "பெயரடைகள் (பெயர்ச்சொல்லுக்கு முன்)",
+              "explanationEnglish": "Just like English and Tamil, Japanese adjectives come BEFORE the noun! For example: 'akai' (red) + 'hon' (book) = 'akai hon' (red book).",
+              "explanationTamil": "தமிழ் போலவே ஜப்பானிய மொழியிலும் பெயரடை பெயர்ச்சொல்லுக்கு முன்பு வரும்: 'あかい ほん' (சிவப்புப் புத்தகம்).",
+              "keyRuleEnglish": "Adjective + Noun: akai hon (red book) · ookii inu (big dog)",
+              "keyRuleTamil": "பெயரடை + பெயர்ச்சொல்: akai hon (சிவப்புப் புத்தகம்)",
+              "examples": [
+                {
+                  "original": "あかいほん",
+                  "pronunciation": "a-ka-i hon",
+                  "english": "red book",
+                  "tamil": "சிவப்புப் புத்தகம்",
+                  "highlightNote": "akai (red) precedes hon (book)",
+                  "audioText": "あかいほん"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "id": "ja-g1-q1",
+              "type": "multiple_choice",
+              "prompt": "How do you say 'this book' in Japanese?",
+              "tamilPrompt": "'இந்தப் புத்தகம்' என்பதை ஜப்பானிய மொழியில் எப்படிச் சொல்வது?",
+              "options": [
+                "このほん (kono hon)",
+                "ほんこの (hon kono)",
+                "あかい (akai)",
+                "わたし (watashi)"
+              ],
+              "correctAnswer": "このほん (kono hon)",
+              "explanationEnglish": "'Kono' (this) goes directly before the noun 'hon' (book).",
+              "explanationTamil": "'kono' (இந்த) பெயர்ச்சொல்லுக்கு முன்பு வரும்: このほん."
+            },
+            {
+              "id": "ja-g1-q2",
+              "type": "multiple_choice",
+              "prompt": "Where are adjectives placed relative to nouns in Japanese?",
+              "tamilPrompt": "ஜப்பானிய மொழியில் பெயரடை எங்கே இடம்பெறும்?",
+              "options": [
+                "Before the noun (akai hon)",
+                "After the noun (hon akai)",
+                "At the very end of the sentence only",
+                "Japanese has no adjectives"
+              ],
+              "correctAnswer": "Before the noun (akai hon)",
+              "explanationEnglish": "Adjectives precede the noun they modify: 'akai hon' (red book).",
+              "explanationTamil": "தமிழ் போலவே பெயரடை பெயர்ச்சொல்லுக்கு முன் வரும் (あかい ほん)."
+            },
+            {
+              "id": "ja-g1-q3",
+              "type": "multiple_choice",
+              "prompt": "Which pronoun means 'I'?",
+              "tamilPrompt": "'நான்' என்பதைக் குறிக்கும் ஜப்பானியச் சொல் எது?",
+              "options": [
+                "わたし (watashi)",
+                "かれ (kare)",
+                "かのじょ (kanojo)",
+                "ほん (hon)"
+              ],
+              "correctAnswer": "わたし (watashi)",
+              "explanationEnglish": "'Watashi' (わたし) means 'I'.",
+              "explanationTamil": "'わたし' என்றால் 'நான்'."
+            },
+            {
+              "id": "ja-g1-q4",
+              "type": "multiple_choice",
+              "prompt": "How does Japanese make 'watashi' (I) into 'we'?",
+              "tamilPrompt": "'watashi' (நான்) என்பதை 'நாங்கள்' என எப்படி மாற்றுவது?",
+              "options": [
+                "Add -tachi → watashi-tachi",
+                "Add -s → watashis",
+                "Change 'wa' to 'el'",
+                "Repeat it twice"
+              ],
+              "correctAnswer": "Add -tachi → watashi-tachi",
+              "explanationEnglish": "Adding '-tachi' creates plural pronouns like 'watashi-tachi' (we).",
+              "explanationTamil": "'-tachi' சேர்ப்பதன் மூலம் 'わたしたち' (நாங்கள்) எனப் பன்மையாக மாறும்."
+            }
+          ]
+        },
+        {
+          "id": "ja-gram-2",
+          "unitId": "ja-unit-3",
+          "order": 7,
+          "type": "grammar",
+          "title": "Verbs, Tenses, SOV Structure, Questions & Negatives",
+          "tamilTitle": "வினை, காலங்கள், வாக்கிய அமைப்பு, வினா & எதிர்மறை",
+          "subtitle": "Grammar Topics 6–9: Polite verbs, Past/Present/Future, SOV order, and -ka questions",
+          "estimatedMinutes": 11,
+          "passScore": 90,
+          "teachingIntroEnglish": "Japanese sentence structure is Subject–Object–Verb (SOV)—the exact same word order as Tamil! Verbs always stand at the end of the sentence.",
+          "teachingIntroTamil": "ஜப்பானிய வாக்கிய அமைப்பு (SOV) தமிழ் வாக்கிய அமைப்பைப் போலவே இருக்கும்! வினைச்சொல் எப்போதும் வாக்கியத்தின் கடைசியில் நிற்கும்.",
+          "grammarSections": [
+            {
+              "id": "ja-g-verbs-tenses",
+              "topicTag": "Present, Past & Future Tense",
+              "title": "Verbs & Present, Past, Future Tenses",
+              "tamilTitle": "வினைச்சொற்களும் மூன்று காலங்களும்",
+              "explanationEnglish": "Polite verbs end in '-masu' for BOTH Present and Future (context or time words like 'ashita' = tomorrow distinguish them). For Past tense, '-masu' simply changes to '-mashita'! For Negative present/future, '-masu' becomes '-masen'.",
+              "explanationTamil": "மரியாதை வினைச்சொல் நிகழ்காலம், எதிர்காலம் இரண்டிலும் '-masu' என முடியும் ('இன்று' அல்லது 'நாளை' என்ற சொல்லால் வேறுபடும்). இறந்தகாலத்தில் '-mashita' என மாறும்!",
+              "keyRuleEnglish": "Present/Future: tabemasu (eat / will eat) · Past: tabemashita (ate) · Negative: tabemasen",
+              "keyRuleTamil": "நிகழ்/எதிர்காலம்: tabemasu · இறந்தகாலம்: tabemashita · எதிர்மறை: tabemasen",
+              "examples": [
+                {
+                  "original": "きょう パンを たべます。(Present)",
+                  "pronunciation": "Kyou pan o ta-be-ma-su.",
+                  "english": "Today I eat bread.",
+                  "tamil": "இன்று நான் ரொட்டி சாப்பிடுகிறேன்.",
+                  "highlightNote": "tabemasu = present",
+                  "audioText": "きょうパンをたべます。"
+                },
+                {
+                  "original": "きのう パンを たべました。(Past)",
+                  "pronunciation": "Ki-nou pan o ta-be-ma-shi-ta.",
+                  "english": "Yesterday I ate bread.",
+                  "tamil": "நேற்று நான் ரொட்டி சாப்பிட்டேன்.",
+                  "highlightNote": "tabemashita = past",
+                  "audioText": "きのうパンをたべました。"
+                },
+                {
+                  "original": "あした パンを たべます。(Future)",
+                  "pronunciation": "A-shi-ta pan o ta-be-ma-su.",
+                  "english": "Tomorrow I will eat bread.",
+                  "tamil": "நாளை நான் ரொட்டி சாப்பிடுவேன்.",
+                  "highlightNote": "ashita (tomorrow) + tabemasu = future",
+                  "audioText": "あしたパンをたべます。"
+                }
+              ]
+            },
+            {
+              "id": "ja-g-verbs-tag",
+              "topicTag": "Verbs",
+              "title": "Verbs Never Change for 'I', 'You', or 'They'",
+              "tamilTitle": "எழுவாய்க்கு ஏற்ப மாறாத வினைச்சொற்கள்",
+              "explanationEnglish": "Unlike European languages, 'nomimasu' (drink) is identical whether the subject is 'I', 'she', or 'we'!",
+              "explanationTamil": "ஜப்பானிய வினைச்சொற்கள் 'நான்', 'அவள்', 'நாங்கள்' என யாருக்காகவும் மாறாமல் ஒரே வடிவில் இருக்கும்.",
+              "keyRuleEnglish": "watashi / kanojo / watashi-tachi + nomimasu",
+              "keyRuleTamil": "அனைத்து எழுவாய்களுக்கும் ஒரே வினை வடிவம் (nomimasu)",
+              "examples": [
+                {
+                  "original": "かのじょは みずを のみます。",
+                  "pronunciation": "Ka-no-jo wa mi-zu o no-mi-ma-su.",
+                  "english": "She drinks water.",
+                  "tamil": "அவள் தண்ணீர் குடிக்கிறாள்.",
+                  "highlightNote": "nomimasu works for all subjects",
+                  "audioText": "かのじょはみずをのみます。"
+                }
+              ]
+            },
+            {
+              "id": "ja-g-structure",
+              "topicTag": "Sentence Structure",
+              "title": "SOV Sentence Structure + Particles (wa / o)",
+              "tamilTitle": "SOV வாக்கிய அமைப்பு (தமிழ் போல!)",
+              "explanationEnglish": "Order is Subject (wa) + Object (o) + Verb. Example: Watashi wa (I) + hon o (book) + yomimasu (read).",
+              "explanationTamil": "வரிசை: எழுவாய் (は) + செயப்படுபொருள் (を) + வினைச்சொல். தமிழ் போலவே வினை கடைசியில் வரும்!",
+              "keyRuleEnglish": "Subject + は (wa) + Object + を (o) + Verb",
+              "keyRuleTamil": "எழுவாய் + は + செயப்படுபொருள் + を + வினை",
+              "examples": [
+                {
+                  "original": "わたしは ほんを よみます。",
+                  "pronunciation": "Wa-ta-shi wa hon o yo-mi-ma-su.",
+                  "english": "I read a book.",
+                  "tamil": "நான் புத்தகம் படிக்கிறேன்.",
+                  "highlightNote": "S (watashi wa) + O (hon o) + V (yomimasu)",
+                  "audioText": "わたしはほんをよみます。"
+                }
+              ]
+            },
+            {
+              "id": "ja-g-qn",
+              "topicTag": "Questions & Negative Sentences",
+              "title": "Questions (-ka) & Negatives (-masen)",
+              "tamilTitle": "வினா (-か) & எதிர்மறை (-ません)",
+              "explanationEnglish": "Add 'ka' (か) at the very end of any sentence to turn it into a question! Replace '-masu' with '-masen' to make it negative.",
+              "explanationTamil": "வாக்கியத்தின் முடிவில் 'か' (ka) சேர்த்தால் அது கேள்வியாகும் (தமிழ் '-ஆ' போல!). '-ます' என்பதற்குப் பதில் '-ません' போட்டால் எதிர்மறையாகும்.",
+              "keyRuleEnglish": "Question: ...ますか (masu ka?) · Negative: ...ません (masen)",
+              "keyRuleTamil": "வினா: ...ますか · எதிர்மறை: ...ません",
+              "examples": [
+                {
+                  "original": "みずを のみませんか。",
+                  "pronunciation": "Mi-zu o no-mi-ma-sen ka?",
+                  "english": "Won't you drink water? / Do you not drink water?",
+                  "tamil": "நீங்கள் தண்ணீர் குடிக்கவில்லையா?",
+                  "highlightNote": "-masen (negative) + ka (question)",
+                  "audioText": "みずをのみませんか。"
+                },
+                {
+                  "original": "わたしは ほんを よみません。",
+                  "pronunciation": "Wa-ta-shi wa hon o yo-mi-ma-sen.",
+                  "english": "I do not read books.",
+                  "tamil": "நான் புத்தகம் படிப்பதில்லை.",
+                  "highlightNote": "yomimasu → yomimasen",
+                  "audioText": "わたしはほんをよみません。"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "id": "ja-g2-q1",
+              "type": "multiple_choice",
+              "prompt": "Where does the verb ALWAYS go in a standard Japanese sentence?",
+              "tamilPrompt": "ஜப்பானிய வாக்கியத்தில் வினைச்சொல் எப்போதும் எங்கே வரும்?",
+              "options": [
+                "At the end of the sentence (SOV)",
+                "At the beginning of the sentence",
+                "Before the subject",
+                "Between the adjective and noun"
+              ],
+              "correctAnswer": "At the end of the sentence (SOV)",
+              "explanationEnglish": "Japanese uses Subject–Object–Verb (SOV) order, just like Tamil.",
+              "explanationTamil": "தமிழ் போலவே ஜப்பானிய வாக்கியத்திலும் வினைச்சொல் கடைசியில் வரும்."
+            },
+            {
+              "id": "ja-g2-q2",
+              "type": "multiple_choice",
+              "prompt": "How do you change 'nomimasu' (drink) to the past tense ('drank')?",
+              "tamilPrompt": "'nomimasu' (குடிக்கிறேன்) என்பதை இறந்தகாலமாக ('குடித்தேன்') எப்படி மாற்றுவது?",
+              "options": [
+                "nomimashita",
+                "nomimasen",
+                "nomimasu ka",
+                "no nomimasu"
+              ],
+              "correctAnswer": "nomimashita",
+              "explanationEnglish": "Change '-masu' to '-mashita' for the past tense: nomimashita.",
+              "explanationTamil": "'-masu' என்பதை '-mashita' என மாற்றினால் இறந்தகாலம் ஆகும்."
+            },
+            {
+              "id": "ja-g2-q3",
+              "type": "multiple_choice",
+              "prompt": "What particle placed at the end of a sentence turns it into a question?",
+              "tamilPrompt": "வாக்கியத்தின் முடிவில் எதைச் சேர்த்தால் கேள்வியாகும்?",
+              "options": [
+                "か (ka)",
+                "を (o)",
+                "は (wa)",
+                "の (no)"
+              ],
+              "correctAnswer": "か (ka)",
+              "explanationEnglish": "Adding か (ka) at the end acts like a spoken question mark.",
+              "explanationTamil": "இறுதியில் 'か' (ka) சேர்ப்பது வாக்கியத்தை வினாவாக்கும்."
+            },
+            {
+              "id": "ja-g2-q4",
+              "type": "multiple_choice",
+              "prompt": "Which ending makes a verb negative ('do not...')?",
+              "tamilPrompt": "வினைச்சொல்லை எதிர்மறையாக்கும் முடிவு எது?",
+              "options": [
+                "-masen (ません)",
+                "-mashita (ました)",
+                "-tachi (たち)",
+                "-ka (か)"
+              ],
+              "correctAnswer": "-masen (ません)",
+              "explanationEnglish": "'-masen' replaces '-masu' to form negative sentences.",
+              "explanationTamil": "'-ます' என்பதற்குப் பதில் '-ません' போட்டால் எதிர்மறை வாக்கியமாகும்."
+            }
+          ]
+        },
+        {
+          "id": "ja-gram-exam",
+          "unitId": "ja-unit-3",
+          "order": 8,
+          "type": "topic_exam",
+          "title": "Japanese Grammar Mastery Exam",
+          "tamilTitle": "ஜப்பானிய இலக்கணத் தேர்ச்சித் தேர்வு",
+          "subtitle": "Level 3 Assessment · Covers nouns, particles, tenses, SOV order, questions & negatives (90% to pass)",
+          "estimatedMinutes": 8,
+          "passScore": 90,
+          "teachingIntroEnglish": "Prove your mastery of Japanese grammar from Level 3! Score 90% or higher to unlock Stage 4.",
+          "teachingIntroTamil": "நிலை 3-இல் கற்ற ஜப்பானிய இலக்கணத்தைச் சோதிக்கும் தேர்வு. 90% மேல் மதிப்பெண் பெற்று அடுத்த நிலைக்குச் செல்லுங்கள்.",
+          "quiz": [
+            {
+              "id": "ja-ge-q1",
+              "type": "multiple_choice",
+              "prompt": "How do you say 'this book' in Japanese?",
+              "tamilPrompt": "'இந்தப் புத்தகம்' என்பதை ஜப்பானிய மொழியில் எவ்வாறு கூறுவது?",
+              "options": [
+                "このほん (kono hon)",
+                "ほんこの (hon kono)",
+                "わたしたち",
+                "あしたほん"
+              ],
+              "correctAnswer": "このほん (kono hon)",
+              "explanationEnglish": "'Kono' (this) is placed directly before the noun 'hon'.",
+              "explanationTamil": "'kono' (இந்த) பெயர்ச்சொல்லுக்கு முன்பு வரும்."
+            },
+            {
+              "id": "ja-ge-q2",
+              "type": "multiple_choice",
+              "prompt": "Which ending changes a polite verb like 'tabemasu' into past tense?",
+              "tamilPrompt": "'tabemasu' என்பதை இறந்தகாலமாக மாற்றும் முடிவு எது?",
+              "options": [
+                "-mashita (ました)",
+                "-masen (ません)",
+                "-tachi (たち)",
+                "-ka (か)"
+              ],
+              "correctAnswer": "-mashita (ました)",
+              "explanationEnglish": "Replacing '-masu' with '-mashita' forms the polite past tense (tabemashita).",
+              "explanationTamil": "'-masu' என்பதற்குப் பதில் '-mashita' போட்டால் இறந்தகாலம் ஆகும்."
+            },
+            {
+              "id": "ja-ge-q3",
+              "type": "multiple_choice",
+              "prompt": "In Japanese SOV structure, which particle marks the direct object (e.g., water in 'drink water')?",
+              "tamilPrompt": "செயப்படுபொருளை (எ.கா. தண்ணீர்) குறிக்கும் அசைச்சொல் எது?",
+              "options": [
+                "を (o)",
+                "は (wa)",
+                "か (ka)",
+                "の (no)"
+              ],
+              "correctAnswer": "を (o)",
+              "explanationEnglish": "The object particle を (o) follows the object before the verb: 'mizu o nomimasu'.",
+              "explanationTamil": "செயப்படுபொருளுக்குப் பின் 'を' (o) அசைச்சொல் வரும்."
+            },
+            {
+              "id": "ja-ge-q4",
+              "type": "multiple_choice",
+              "prompt": "What does 'のみません' (nomimasen) mean?",
+              "tamilPrompt": "'のみません' என்பதன் பொருள் என்ன?",
+              "displayTarget": "のみません",
+              "audioText": "のみません",
+              "options": [
+                "do not drink",
+                "drank yesterday",
+                "will drink",
+                "many drinks"
+              ],
+              "correctAnswer": "do not drink",
+              "explanationEnglish": "'-masen' makes a polite verb negative: nomimasen = do not drink.",
+              "explanationTamil": "'-masen' எதிர்மறையைக் குறிக்கும்: குடிப்பதில்லை."
+            },
+            {
+              "id": "ja-ge-q5",
+              "type": "multiple_choice",
+              "prompt": "How do you turn 'ほんをよみます' (read a book) into a question?",
+              "tamilPrompt": "'ほんをよみます' என்பதைக் கேள்வியாக எப்படி மாற்றுவது?",
+              "options": [
+                "Add か (ka) at the end: ほんをよみますか",
+                "Put か at the very beginning",
+                "Replace は with たち",
+                "Remove the verb"
+              ],
+              "correctAnswer": "Add か (ka) at the end: ほんをよみますか",
+              "explanationEnglish": "Adding か (ka) to the end turns any polite Japanese sentence into a question.",
+              "explanationTamil": "இறுதியில் 'か' (ka) சேர்த்தால் கேள்வியாகும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-unit-4",
+      "stageNumber": 4,
+      "stageName": "Sentence Formation & Mastery",
+      "tamilStageName": "வாக்கிய உருவாக்கமும் தேர்ச்சியும்",
+      "description": "Construct real Japanese sentences in SOV order and pass the final assessment.",
+      "lessons": [
+        {
+          "id": "ja-sent-1",
+          "unitId": "ja-unit-4",
+          "order": 9,
+          "type": "sentence_formation",
+          "title": "Building Japanese Sentences (SOV)",
+          "tamilTitle": "ஜப்பானிய வாக்கிய உருவாக்கம்",
+          "subtitle": "Combine particles, vocabulary, and verb endings in SOV order",
+          "estimatedMinutes": 9,
+          "passScore": 90,
+          "teachingIntroEnglish": "Assemble the Japanese word tiles in Subject–Object–Verb order, paying attention to particles は (wa) and を (o).",
+          "teachingIntroTamil": "எழுவாய் + செயப்படுபொருள் + வினை என்ற வரிசையில் சொல் துண்டுகளை இணைத்து முழு வாக்கியம் உருவாக்குங்கள்.",
+          "sentenceExercises": [
+            {
+              "id": "ja-sb-1",
+              "promptEnglish": "Build: 'I drink water.'",
+              "promptTamil": "உருவாக்குக: 'நான் தண்ணீர் குடிக்கிறேன்.'",
+              "grammarFocus": "SOV + Particles は and を",
+              "targetSentence": "わたしは みずを のみます",
+              "pronunciation": "Wa-ta-shi wa mi-zu o no-mi-ma-su",
+              "audioText": "わたしはみずをのみます。",
+              "correctTokens": [
+                "わたしは",
+                "みずを",
+                "のみます"
+              ],
+              "distractorTokens": [
+                "ほんを",
+                "のみません"
+              ],
+              "explanationEnglish": "Subject (わたしは) + Object (みずを) + Verb (のみます).",
+              "explanationTamil": "எழுவாய் (わたしは) + செயப்படுபொருள் (みずを) + வினை (のみます)."
+            },
+            {
+              "id": "ja-sb-2",
+              "promptEnglish": "Build: 'Do you read a book?'",
+              "promptTamil": "உருவாக்குக: 'நீங்கள் புத்தகம் படிக்கிறீர்களா?'",
+              "grammarFocus": "Question Particle か",
+              "targetSentence": "ほんを よみます か",
+              "pronunciation": "Hon o yo-mi-ma-su ka",
+              "audioText": "ほんをよみますか。",
+              "correctTokens": [
+                "ほんを",
+                "よみます",
+                "か"
+              ],
+              "distractorTokens": [
+                "みずを",
+                "よみません"
+              ],
+              "explanationEnglish": "Object (ほんを) + Verb (よみます) + Question marker (か).",
+              "explanationTamil": "செயப்படுபொருள் (ほんを) + வினை (よみます) + வினா (か)."
+            }
+          ],
+          "quiz": [
+            {
+              "id": "ja-s1-q1",
+              "type": "sentence_order",
+              "prompt": "Arrange the tiles to say: 'I do not drink water.'",
+              "tamilPrompt": "'நான் தண்ணீர் குடிப்பதில்லை' என்ற வாக்கியத்தை உருவாக்குங்கள்.",
+              "audioText": "わたしはみずをのみません。",
+              "correctAnswer": "わたしは みずを のみません",
+              "correctTokens": [
+                "わたしは",
+                "みずを",
+                "のみません"
+              ],
+              "distractorTokens": [
+                "のみます",
+                "か"
+              ],
+              "explanationEnglish": "Use the negative verb ending 'nomimasen' (のみません) at the end.",
+              "explanationTamil": "எதிர்மறை வாக்கியம் என்பதால் இறுதியில் 'のみません' வர வேண்டும்."
+            },
+            {
+              "id": "ja-s1-q2",
+              "type": "sentence_order",
+              "prompt": "Arrange the tiles to say: 'Yesterday I read a book.'",
+              "tamilPrompt": "'நேற்று நான் புத்தகம் படித்தேன்' என்ற இறந்தகால வாக்கியத்தை உருவாக்குங்கள்.",
+              "audioText": "きのうほんをよみました。",
+              "correctAnswer": "きのう ほんを よみました",
+              "correctTokens": [
+                "きのう",
+                "ほんを",
+                "よみました"
+              ],
+              "distractorTokens": [
+                "あした",
+                "よみます"
+              ],
+              "explanationEnglish": "'Kinou' (yesterday) + 'hon o' (book) + 'yomimashita' (past tense of read).",
+              "explanationTamil": "'きのう' (நேற்று) + 'ほんを' + 'よみました' (படித்தேன்)."
+            },
+            {
+              "id": "ja-s1-q3",
+              "type": "multiple_choice",
+              "prompt": "What does 'あかいほん' mean?",
+              "tamilPrompt": "'あかいほん' என்பதன் பொருள் என்ன?",
+              "displayTarget": "あかいほん",
+              "audioText": "あかいほん",
+              "options": [
+                "red book",
+                "cold water",
+                "big dog",
+                "thank you"
+              ],
+              "correctAnswer": "red book",
+              "explanationEnglish": "'Akai' (red) + 'hon' (book) = red book.",
+              "explanationTamil": "'あかい' (சிவப்பு) + 'ほん' (புத்தகம்) = சிவப்புப் புத்தகம்."
+            },
+            {
+              "id": "ja-s1-q4",
+              "type": "multiple_choice",
+              "prompt": "Which sentence means 'Tomorrow I will eat bread'?",
+              "tamilPrompt": "'நாளை நான் ரொட்டி சாப்பிடுவேன்' என்பதற்கான வாக்கியம் எது?",
+              "options": [
+                "あしたパンをたべます。",
+                "きのうパンをたべました。",
+                "パンをたべません。",
+                "みずをのみますか。"
+              ],
+              "correctAnswer": "あしたパンをたべます。",
+              "explanationEnglish": "'Ashita' (tomorrow) + '-masu' expresses future action.",
+              "explanationTamil": "'あした' (நாளை) + 'たべます' என்பது எதிர்காலத்தைக் குறிக்கும்."
+            }
+          ]
+        },
+        {
+          "id": "ja-final-exam",
+          "unitId": "ja-unit-4",
+          "order": 10,
+          "type": "topic_exam",
+          "title": "Japanese Course Proficiency Exam",
+          "tamilTitle": "ஜப்பானிய முழுத் தேர்ச்சி இறுதித் தேர்வு",
+          "subtitle": "Level 4 Capstone Assessment · Hiragana, Vocabulary, Grammar & SOV Sentences (90% to pass)",
+          "estimatedMinutes": 9,
+          "passScore": 90,
+          "teachingIntroEnglish": "Congratulations on reaching the final Japanese level test! Score 90% or higher across Hiragana, vocabulary, and SOV sentence building.",
+          "teachingIntroTamil": "இறுதி ஜப்பானியத் தேர்வை அடைந்ததற்கு வாழ்த்துக்கள்! 90% மேல் மதிப்பெண் பெற்று முழுத் தேர்ச்சி பெறுங்கள்.",
+          "quiz": [
+            {
+              "id": "ja-fe-q1",
+              "type": "sound_to_char",
+              "prompt": "Listen and select the matching Hiragana character for 'ki'.",
+              "tamilPrompt": "ஒலியைக் கேட்டு 'ki' எழுத்தைத் தேர்ந்தெடுக்கவும்.",
+              "audioText": "き",
+              "options": [
+                "き",
+                "か",
+                "あ",
+                "え"
+              ],
+              "correctAnswer": "き",
+              "explanationEnglish": "き is pronounced 'ki' (as in key).",
+              "explanationTamil": "き என்பது 'கி' (ki) என ஒலிக்கும்."
+            },
+            {
+              "id": "ja-fe-q2",
+              "type": "listening_meaning",
+              "prompt": "Listen to the Japanese word and select its meaning.",
+              "tamilPrompt": "சொல்லைக் கேட்டுப் பொருளைத் தேர்ந்தெடுக்கவும்.",
+              "audioText": "ありがとう",
+              "options": [
+                "thank you · நன்றி",
+                "hello · வணக்கம்",
+                "water · தண்ணீர்",
+                "book · புத்தகம்"
+              ],
+              "correctAnswer": "thank you · நன்றி",
+              "explanationEnglish": "'Arigatou' (ありがとう) means thank you.",
+              "explanationTamil": "'ありがとう' என்றால் 'நன்றி'."
+            },
+            {
+              "id": "ja-fe-q3",
+              "type": "sentence_order",
+              "prompt": "Arrange the tiles to say: 'I drink water.'",
+              "tamilPrompt": "'நான் தண்ணீர் குடிக்கிறேன்' என்ற வாக்கியத்தை உருவாக்குங்கள்.",
+              "audioText": "わたしはみずをのみます。",
+              "correctAnswer": "わたしは みずを のみます",
+              "correctTokens": [
+                "わたしは",
+                "みずを",
+                "のみます"
+              ],
+              "distractorTokens": [
+                "のみません",
+                "きのう"
+              ],
+              "explanationEnglish": "Subject (わたしは) + Object (みずを) + Verb (のみます).",
+              "explanationTamil": "எழுவாய் + செயப்படுபொருள் + வினை (SOV)."
+            },
+            {
+              "id": "ja-fe-q4",
+              "type": "sentence_order",
+              "prompt": "Arrange the tiles to say: 'Do you read a book?'",
+              "tamilPrompt": "'நீங்கள் புத்தகம் படிக்கிறீர்களா?' என்ற வினாவை உருவாக்குங்கள்.",
+              "audioText": "ほんをよみますか。",
+              "correctAnswer": "ほんを よみます か",
+              "correctTokens": [
+                "ほんを",
+                "よみます",
+                "か"
+              ],
+              "distractorTokens": [
+                "みずを",
+                "よみません"
+              ],
+              "explanationEnglish": "Object (ほんを) + Verb (よみます) + Question marker (か).",
+              "explanationTamil": "ほんを + よみます + か."
+            },
+            {
+              "id": "ja-fe-q5",
+              "type": "multiple_choice",
+              "prompt": "Which phrase correctly uses an adjective before a noun for 'red book'?",
+              "tamilPrompt": "'சிவப்புப் புத்தகம்' என்பதற்கான சரியான சொற்றொடர் எது?",
+              "options": [
+                "あかいほん (akai hon)",
+                "ほんあかい (hon akai)",
+                "あしたほん",
+                "このみず"
+              ],
+              "correctAnswer": "あかいほん (akai hon)",
+              "explanationEnglish": "Adjectives come before nouns in Japanese: akai + hon.",
+              "explanationTamil": "பெயரடை பெயர்ச்சொல்லுக்கு முன் வரும்: あかいほん."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

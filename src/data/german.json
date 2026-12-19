@@ -1,0 +1,2184 @@
+{
+  "id": "german",
+  "name": "German",
+  "nativeName": "Deutsch",
+  "tamilName": "ஜெர்மன் மொழி",
+  "speechLang": "de-DE",
+  "scriptLabel": "Latin + Umlauts (Ä, Ö, Ü, ß)",
+  "levelRange": "Zero to Intermediate",
+  "overviewEnglish": "Build German step by step from the alphabet's four special characters (Ä, Ö, Ü, ß) to everyday words, all 9 core grammar topics including V2 word order, and sentence formation.",
+  "overviewTamil": "ஜெர்மன் மொழியின் சிறப்பு எழுத்துக்களான Ä, Ö, Ü, ß ஆகியவற்றில் இருந்து தொடங்கி சொற்களஞ்சியம், இலக்கணம் மற்றும் வாக்கிய உருவாக்கம் வரை கற்போம்.",
+  "units": [
+    {
+      "id": "de-unit-1",
+      "stageNumber": 1,
+      "stageName": "Alphabet A–Z, Umlauts & Eszett",
+      "tamilStageName": "எழுத்துக்களும் உம்லாட் குறிகளும்",
+      "description": "Learn the entire German alphabet from A to Z plus Ä, Ö, Ü, and ß with clear pronunciation rules, Tamil guides, and writing practice.",
+      "lessons": [
+        {
+          "id": "de-alpha-1",
+          "unitId": "de-unit-1",
+          "order": 1,
+          "type": "alphabet",
+          "title": "German Alphabet A – G",
+          "tamilTitle": "ஜெர்மன் எழுத்துக்கள் A முதல் G வரை",
+          "subtitle": "Learn A, B, C, D, E, F, G one character at a time",
+          "estimatedMinutes": 10,
+          "passScore": 90,
+          "teachingIntroEnglish": "Start the German A–Z alphabet with A through G! Remember that all German nouns—like Apfel and Buch—always start with a capital letter.",
+          "teachingIntroTamil": "A முதல் G வரையிலான ஜெர்மன் எழுத்துக்களைக் கற்போம். ஜெர்மன் பெயர்ச்சொற்கள் (Apfel, Buch) எப்போதும் பெரிய எழுத்தில் தொடங்கும்!",
+          "alphabetItems": [
+            {
+              "id": "de-char-a",
+              "character": "A",
+              "uppercase": "A",
+              "lowercase": "a",
+              "pronunciation": "ah",
+              "phoneticGuide": "IPA: /a/ · Letter name: ah",
+              "audioText": "a",
+              "englishExplanation": "German A makes a clean, open 'ah' sound as in 'Apfel' (apple) or 'Abend'.",
+              "tamilExplanation": "ஜெர்மன் A எப்போதும் 'அ/ஆ' (ah) எனத் தெளிவாக ஒலிக்கும்.",
+              "howToPronounceEnglish": "Open your mouth naturally and pronounce a pure 'ah'.",
+              "howToPronounceTamil": "வாயைத் திறந்து 'அ' எனத் தெளிவாக ஒலிக்கவும்.",
+              "strokeHint": "Slant up to apex, slant down right, then connect horizontally across the middle.",
+              "exampleWord": {
+                "word": "Apfel",
+                "pronunciation": "AHP-fel",
+                "englishMeaning": "apple",
+                "tamilMeaning": "ஆப்பிள்",
+                "audioText": "Apfel"
+              }
+            },
+            {
+              "id": "de-char-b",
+              "character": "B",
+              "uppercase": "B",
+              "lowercase": "b",
+              "pronunciation": "beh / b",
+              "phoneticGuide": "IPA: /b/ · Letter name: beh",
+              "audioText": "be",
+              "englishExplanation": "German B sounds like English 'b' (Buch = book). At the very end of a word (ab), it sharpens slightly toward 'p'.",
+              "tamilExplanation": "சொல்லின் தொடக்கத்தில் B என்பது 'ப' (b) போல ஒலிக்கும் (Buch).",
+              "howToPronounceEnglish": "Close both lips cleanly for 'b' in 'Buch'.",
+              "howToPronounceTamil": "'Buch' என்பதில் 'ப' (b) என ஒலிக்கவும்.",
+              "strokeHint": "Draw vertical line down, then two rounded loops on the right.",
+              "exampleWord": {
+                "word": "Buch",
+                "pronunciation": "bookh",
+                "englishMeaning": "book",
+                "tamilMeaning": "புத்தகம்",
+                "audioText": "Buch"
+              }
+            },
+            {
+              "id": "de-char-c",
+              "character": "C",
+              "uppercase": "C",
+              "lowercase": "c",
+              "pronunciation": "tseh / k or ch",
+              "phoneticGuide": "IPA: /k/ or /ts/ · Letter name: tseh",
+              "audioText": "ce",
+              "englishExplanation": "Alone, C sounds like 'k' in loanwords (Café). Most famously, CH makes a soft cat-hiss or throat sound (ich, Buch).",
+              "tamilExplanation": "தனி C 'க' (Café) என ஒலிக்கும்; CH சேரும்போது மென்மையான 'க/ஹ' (ich) ஒலியைத் தரும்.",
+              "howToPronounceEnglish": "Say 'k' in 'Café' and watch for 'ch' pairs in German words.",
+              "howToPronounceTamil": "'Café'-இல் 'க' என ஒலிக்கவும்.",
+              "strokeHint": "Curve smoothly from top right down and around to bottom right.",
+              "exampleWord": {
+                "word": "Café",
+                "pronunciation": "kah-FAY",
+                "englishMeaning": "cafe",
+                "tamilMeaning": "காபிக்கடை",
+                "audioText": "Café"
+              }
+            },
+            {
+              "id": "de-char-d",
+              "character": "D",
+              "uppercase": "D",
+              "lowercase": "d",
+              "pronunciation": "deh / d",
+              "phoneticGuide": "IPA: /d/ · Letter name: deh",
+              "audioText": "de",
+              "englishExplanation": "German D sounds like crisp English 'd' (danke = thank you). Remember: at the end of a word (Hund), D sounds like 't'.",
+              "tamilExplanation": "சொல்லின் தொடக்கத்தில் D என்பது 'ட' (d) என ஒலிக்கும் (danke).",
+              "howToPronounceEnglish": "Press tongue tip behind your upper teeth ridge for a crisp 'd'.",
+              "howToPronounceTamil": "'danke' என்பதில் 'ட' எனத் தெளிவாக ஒலிக்கவும்.",
+              "strokeHint": "Draw straight vertical line down, then one large loop from top to bottom.",
+              "exampleWord": {
+                "word": "danke",
+                "pronunciation": "DAHN-kuh",
+                "englishMeaning": "thank you",
+                "tamilMeaning": "நன்றி",
+                "audioText": "danke"
+              }
+            },
+            {
+              "id": "de-char-e",
+              "character": "E",
+              "uppercase": "E",
+              "lowercase": "e",
+              "pronunciation": "eh",
+              "phoneticGuide": "IPA: /eː/ or /ɛ/ · Letter name: eh",
+              "audioText": "e",
+              "englishExplanation": "Stressed German E makes a pure 'eh/ay' sound (Essen). Unstressed final -e (danke) sounds like a soft 'uh'!",
+              "tamilExplanation": "அழுத்தமான E 'எ' (eh) எனவும், இறுதி -e (danke) மென்மையான 'அ' போலவும் ஒலிக்கும்.",
+              "howToPronounceEnglish": "Say 'eh' in 'Essen' and soft 'uh' at the end of 'danke'.",
+              "howToPronounceTamil": "'Essen'-இல் 'எ' எனவும் 'danke' முடிவில் மென்மையான 'அ' எனவும் ஒலிக்கவும்.",
+              "strokeHint": "Draw vertical line down, then top, middle, and bottom horizontal bars.",
+              "exampleWord": {
+                "word": "Essen",
+                "pronunciation": "EH-sen",
+                "englishMeaning": "food / meal",
+                "tamilMeaning": "உணவு",
+                "audioText": "Essen"
+              }
+            },
+            {
+              "id": "de-char-f",
+              "character": "F",
+              "uppercase": "F",
+              "lowercase": "f",
+              "pronunciation": "ef / f",
+              "phoneticGuide": "IPA: /f/ · Letter name: ef",
+              "audioText": "ef",
+              "englishExplanation": "German F sounds identical to English 'f' (Fisch = fish).",
+              "tamilExplanation": "ஜெர்மன் F ஆங்கில 'f' போலவே 'ஃப' என ஒலிக்கும்.",
+              "howToPronounceEnglish": "Rest upper teeth lightly on lower lip and exhale cleanly.",
+              "howToPronounceTamil": "மேல் பற்களைக் கீழ் உதட்டில் வைத்து 'ஃப' எனச் சொல்லவும்.",
+              "strokeHint": "Draw vertical line down, then add top and middle horizontal bars.",
+              "exampleWord": {
+                "word": "Fisch",
+                "pronunciation": "fish",
+                "englishMeaning": "fish",
+                "tamilMeaning": "மீன்",
+                "audioText": "Fisch"
+              }
+            },
+            {
+              "id": "de-char-g",
+              "character": "G",
+              "uppercase": "G",
+              "lowercase": "g",
+              "pronunciation": "geh / g",
+              "phoneticGuide": "IPA: /g/ · Letter name: geh",
+              "audioText": "ge",
+              "englishExplanation": "German G almost always sounds like a hard 'g' as in 'go' (gut = good)!",
+              "tamilExplanation": "ஜெர்மன் G எப்போதும் 'gut' போலத் தெளிவான 'க' (g as in go) ஒலியைத் தரும்.",
+              "howToPronounceEnglish": "Keep G hard like in 'good' — never soft like 'gem'!",
+              "howToPronounceTamil": "'gut' என்பதில் உள்ள 'க' (hard g) போல ஒலிக்கவும்.",
+              "strokeHint": "Draw a large C curve, then add a short horizontal bar inward.",
+              "exampleWord": {
+                "word": "gut",
+                "pronunciation": "goot",
+                "englishMeaning": "good",
+                "tamilMeaning": "நல்ல",
+                "audioText": "gut"
+              }
+            }
+          ],
+          "quiz": [
+            {
+              "id": "de-a1-q1",
+              "type": "sound_to_char",
+              "prompt": "Listen to 'Apfel' (apple) and select its starting letter.",
+              "tamilPrompt": "'Apfel' (ஆப்பிள்) தொடங்கும் எழுத்தைத் தேர்ந்தெடுக்கவும்.",
+              "audioText": "Apfel",
+              "options": [
+                "A",
+                "E",
+                "B",
+                "F"
+              ],
+              "correctAnswer": "A",
+              "explanationEnglish": "'Apfel' begins with open 'ah' (A).",
+              "explanationTamil": "'Apfel' A எழுத்தில் தொடங்குகிறது."
+            },
+            {
+              "id": "de-a1-q2",
+              "type": "char_to_sound",
+              "prompt": "How is German G pronounced in 'gut' (good)?",
+              "tamilPrompt": "'gut' என்பதில் ஜெர்மன் G எவ்வாறு ஒலிக்கும்?",
+              "displayTarget": "G",
+              "audioText": "gut",
+              "options": [
+                "Hard 'g' as in go",
+                "Soft 'j' as in gem",
+                "Silent",
+                "Like 'f'"
+              ],
+              "correctAnswer": "Hard 'g' as in go",
+              "explanationEnglish": "German G in 'gut' is always a hard 'g'.",
+              "explanationTamil": "'gut'-இல் G எப்போதும் 'க' (hard g) என ஒலிக்கும்."
+            },
+            {
+              "id": "de-a1-q3",
+              "type": "multiple_choice",
+              "prompt": "Which word starts with D and means 'thank you'?",
+              "tamilPrompt": "D எழுத்தில் தொடங்கும் 'நன்றி' என்ற ஜெர்மன் சொல் எது?",
+              "audioText": "danke",
+              "options": [
+                "danke",
+                "Buch",
+                "Fisch",
+                "gut"
+              ],
+              "correctAnswer": "danke",
+              "explanationEnglish": "'Danke' starts with D and means thank you.",
+              "explanationTamil": "'Danke' என்றால் 'நன்றி'."
+            },
+            {
+              "id": "de-a1-q4",
+              "type": "multiple_choice",
+              "prompt": "How does unstressed final -e sound at the end of 'danke'?",
+              "tamilPrompt": "'danke' சொல்லின் இறுதியில் உள்ள -e எவ்வாறு ஒலிக்கும்?",
+              "displayTarget": "E",
+              "audioText": "danke",
+              "options": [
+                "Soft 'uh'",
+                "Completely silent",
+                "Like 'oo'",
+                "Like 'k'"
+              ],
+              "correctAnswer": "Soft 'uh'",
+              "explanationEnglish": "Final -e in German is pronounced softly as 'uh' (DAHN-kuh).",
+              "explanationTamil": "இறுதி -e மென்மையான 'அ' (uh) போல ஒலிக்கும்."
+            },
+            {
+              "id": "de-a1-q5",
+              "type": "recognition_writing",
+              "prompt": "Which letter begins 'Buch' (book) and 'Fisch' (fish)? Pick the one for 'Fisch'.",
+              "tamilPrompt": "'Fisch' (மீன்) தொடங்கும் எழுத்து எது?",
+              "audioText": "Fisch",
+              "options": [
+                "F",
+                "B",
+                "C",
+                "D"
+              ],
+              "correctAnswer": "F",
+              "explanationEnglish": "'Fisch' starts with F.",
+              "explanationTamil": "'Fisch' F எழுத்தில் தொடங்குகிறது."
+            }
+          ]
+        },
+        {
+          "id": "de-alpha-2",
+          "unitId": "de-unit-1",
+          "order": 2,
+          "type": "alphabet",
+          "title": "German Alphabet H – N",
+          "tamilTitle": "ஜெர்மன் எழுத்துக்கள் H முதல் N வரை",
+          "subtitle": "Learn H, I, J (sounds like Y!), K, L, M, and N",
+          "estimatedMinutes": 10,
+          "passScore": 90,
+          "teachingIntroEnglish": "Master letters H through N! Pay close attention to German J, which ALWAYS sounds like 'y' in yes ('ja' = yah).",
+          "teachingIntroTamil": "H முதல் N வரையிலான எழுத்துக்களைக் கற்போம். ஜெர்மனில் J எப்போதும் 'ய' (y) போல ஒலிப்பதை நினைவில் கொள்ளுங்கள்.",
+          "alphabetItems": [
+            {
+              "id": "de-char-h",
+              "character": "H",
+              "uppercase": "H",
+              "lowercase": "h",
+              "pronunciation": "hah / h",
+              "phoneticGuide": "IPA: /h/ · Letter name: ha",
+              "audioText": "ha",
+              "englishExplanation": "At the beginning of a word (hallo, Haus), German H is pronounced clearly like English 'h'. After a vowel (sehen), it is silent and lengthens the vowel!",
+              "tamilExplanation": "சொல்லின் தொடக்கத்தில் H தெளிவாக 'ஹ' என ஒலிக்கும் (hallo); உயிரெழுத்துக்குப் பின் வந்தால் ஒலிக்காமல் நீட்டும்.",
+              "howToPronounceEnglish": "Exhale gently like English 'h' in 'hello'.",
+              "howToPronounceTamil": "ஆங்கில 'h' போல 'hallo'-இல் 'ஹ' எனச் சொல்லவும்.",
+              "strokeHint": "Draw two vertical lines and connect them across the middle.",
+              "exampleWord": {
+                "word": "Haus",
+                "pronunciation": "hows",
+                "englishMeaning": "house",
+                "tamilMeaning": "வீடு",
+                "audioText": "Haus"
+              }
+            },
+            {
+              "id": "de-char-i",
+              "character": "I",
+              "uppercase": "I",
+              "lowercase": "i",
+              "pronunciation": "ee",
+              "phoneticGuide": "IPA: /iː/ or /ɪ/ · Letter name: ih",
+              "audioText": "i",
+              "englishExplanation": "German I sounds like 'ee' or short 'i' (ich = I). Never pronounce it like English 'eye'!",
+              "tamilExplanation": "ஜெர்மன் I எப்போதும் 'இ/ஈ' என ஒலிக்கும் ('ich' = நான்).",
+              "howToPronounceEnglish": "Say short 'i' in 'ich' or pure 'ee' in 'Igel'.",
+              "howToPronounceTamil": "'ich' என்பதில் 'இ' எனவும் 'Igel'-இல் 'ஈ' எனவும் ஒலிக்கவும்.",
+              "strokeHint": "Draw one straight vertical line from top to bottom.",
+              "exampleWord": {
+                "word": "ich",
+                "pronunciation": "ikh",
+                "englishMeaning": "I",
+                "tamilMeaning": "நான்",
+                "audioText": "ich"
+              }
+            },
+            {
+              "id": "de-char-j",
+              "character": "J",
+              "uppercase": "J",
+              "lowercase": "j",
+              "pronunciation": "yot / y",
+              "phoneticGuide": "IPA: /j/ · Letter name: jot",
+              "audioText": "jot",
+              "englishExplanation": "Key German rule: J ALWAYS sounds like English 'y' in 'yes'! ('ja' = yah).",
+              "tamilExplanation": "முக்கிய விதி: ஜெர்மன் J எப்போதும் ஆங்கில 'y' ('ய') போல ஒலிக்கும்! ('ja' = யா).",
+              "howToPronounceEnglish": "Pronounce 'ja' exactly like 'yah', never with an English 'j'.",
+              "howToPronounceTamil": "'ja' என்பதை 'யா' எனத் தெளிவாக ஒலிக்கவும்.",
+              "strokeHint": "Draw straight down and hook smoothly to the left at the bottom.",
+              "exampleWord": {
+                "word": "ja",
+                "pronunciation": "yah",
+                "englishMeaning": "yes",
+                "tamilMeaning": "ஆம்",
+                "audioText": "ja"
+              }
+            },
+            {
+              "id": "de-char-k",
+              "character": "K",
+              "uppercase": "K",
+              "lowercase": "k",
+              "pronunciation": "kah / k",
+              "phoneticGuide": "IPA: /k/ · Letter name: ka",
+              "audioText": "ka",
+              "englishExplanation": "German K sounds like a crisp 'k' (Kaffee = coffee).",
+              "tamilExplanation": "ஜெர்மன் K எப்போதும் 'க' (k) எனத் தெளிவாக ஒலிக்கும்.",
+              "howToPronounceEnglish": "Pronounce a firm, clear 'k' before the vowel.",
+              "howToPronounceTamil": "'Kaffee' என்பதில் 'க' எனச் சொல்லவும்.",
+              "strokeHint": "Draw vertical line down, then add two diagonal lines meeting at center.",
+              "exampleWord": {
+                "word": "Kaffee",
+                "pronunciation": "KAH-feh",
+                "englishMeaning": "coffee",
+                "tamilMeaning": "காபி",
+                "audioText": "Kaffee"
+              }
+            },
+            {
+              "id": "de-char-l",
+              "character": "L",
+              "uppercase": "L",
+              "lowercase": "l",
+              "pronunciation": "el / l",
+              "phoneticGuide": "IPA: /l/ · Letter name: el",
+              "audioText": "el",
+              "englishExplanation": "German L is bright and clear in every position (lesen = to read).",
+              "tamilExplanation": "ஜெர்மன் L எப்போதும் தெளிவான 'ல' ஒலியைத் தரும்.",
+              "howToPronounceEnglish": "Keep your tongue tip light right behind your upper teeth.",
+              "howToPronounceTamil": "நாக்கு நுனியை மேல் பற்களின் பின் வைத்து 'ல' என ஒலிக்கவும்.",
+              "strokeHint": "Draw vertical line down, then horizontal line to the right.",
+              "exampleWord": {
+                "word": "lesen",
+                "pronunciation": "LAY-zen",
+                "englishMeaning": "to read",
+                "tamilMeaning": "படிக்க",
+                "audioText": "lesen"
+              }
+            },
+            {
+              "id": "de-char-m",
+              "character": "M",
+              "uppercase": "M",
+              "lowercase": "m",
+              "pronunciation": "em / m",
+              "phoneticGuide": "IPA: /m/ · Letter name: em",
+              "audioText": "em",
+              "englishExplanation": "German M sounds identical to English 'm' (morgen = tomorrow).",
+              "tamilExplanation": "ஜெர்மன் M ஆங்கில 'm' மற்றும் தமிழ் 'ம' போலவே ஒலிக்கும்.",
+              "howToPronounceEnglish": "Close your lips softly and hum 'm'.",
+              "howToPronounceTamil": "இரு உதடுகளையும் மூடி 'ம' என ஒலிக்கவும்.",
+              "strokeHint": "Draw vertical up, slant to center, slant up, then straight down.",
+              "exampleWord": {
+                "word": "Morgen",
+                "pronunciation": "MOHR-gen",
+                "englishMeaning": "morning / tomorrow",
+                "tamilMeaning": "காலை / நாளை",
+                "audioText": "Morgen"
+              }
+            },
+            {
+              "id": "de-char-n",
+              "character": "N",
+              "uppercase": "N",
+              "lowercase": "n",
+              "pronunciation": "en / n",
+              "phoneticGuide": "IPA: /n/ · Letter name: en",
+              "audioText": "en",
+              "englishExplanation": "German N sounds just like English 'n' (nein = no, Nacht = night).",
+              "tamilExplanation": "ஜெர்மன் N தமிழ் 'ந/ன' போலத் தெளிவாக ஒலிக்கும் (nein = இல்லை).",
+              "howToPronounceEnglish": "Place tongue tip behind upper front teeth cleanly.",
+              "howToPronounceTamil": "நாக்கு நுனியை மேல் பற்களின் பின் வைத்து 'ந' என ஒலிக்கவும்.",
+              "strokeHint": "Draw vertical up, slant diagonally down right, then straight up.",
+              "exampleWord": {
+                "word": "nein",
+                "pronunciation": "nayn",
+                "englishMeaning": "no",
+                "tamilMeaning": "இல்லை",
+                "audioText": "nein"
+              }
+            }
+          ],
+          "quiz": [
+            {
+              "id": "de-a2-q1",
+              "type": "char_to_sound",
+              "prompt": "How is the German letter J pronounced (as in 'ja')?",
+              "tamilPrompt": "'ja' என்ற சொல்லில் ஜெர்மன் J எவ்வாறு ஒலிக்கும்?",
+              "displayTarget": "J",
+              "audioText": "ja",
+              "options": [
+                "Like English 'y' in yes ('yah')",
+                "Like 'j' in jump",
+                "Silent",
+                "Like 'k'"
+              ],
+              "correctAnswer": "Like English 'y' in yes ('yah')",
+              "explanationEnglish": "German J always sounds like 'y' in yes ('ja' = yah).",
+              "explanationTamil": "ஜெர்மன் J எப்போதும் 'ய' (y) என ஒலிக்கும்."
+            },
+            {
+              "id": "de-a2-q2",
+              "type": "sound_to_char",
+              "prompt": "Listen to 'nein' (no) and select its starting letter.",
+              "tamilPrompt": "'nein' (இல்லை) தொடங்கும் எழுத்தைத் தேர்ந்தெடுக்கவும்.",
+              "audioText": "nein",
+              "options": [
+                "N",
+                "M",
+                "L",
+                "H"
+              ],
+              "correctAnswer": "N",
+              "explanationEnglish": "'Nein' begins with N.",
+              "explanationTamil": "'Nein' N எழுத்தில் தொடங்குகிறது."
+            },
+            {
+              "id": "de-a2-q3",
+              "type": "multiple_choice",
+              "prompt": "How does German I sound in 'ich' (I)?",
+              "tamilPrompt": "'ich' (நான்) என்பதில் I எவ்வாறு ஒலிக்கிறது?",
+              "displayTarget": "I",
+              "audioText": "ich",
+              "options": [
+                "Short 'i' / 'ee'",
+                "Like English 'eye'",
+                "Like 'oo'",
+                "Silent"
+              ],
+              "correctAnswer": "Short 'i' / 'ee'",
+              "explanationEnglish": "German I sounds like 'i/ee', never like English 'eye'.",
+              "explanationTamil": "ஜெர்மன் I எப்போதும் 'இ/ஈ' என ஒலிக்கும்."
+            },
+            {
+              "id": "de-a2-q4",
+              "type": "multiple_choice",
+              "prompt": "Which word starts with H and means 'house'?",
+              "tamilPrompt": "H எழுத்தில் தொடங்கும் 'வீடு' என்ற சொல் எது?",
+              "audioText": "Haus",
+              "options": [
+                "Haus",
+                "Kaffee",
+                "lesen",
+                "Morgen"
+              ],
+              "correctAnswer": "Haus",
+              "explanationEnglish": "'Haus' begins with a clear 'h' sound and means house.",
+              "explanationTamil": "'Haus' என்றால் 'வீடு'."
+            },
+            {
+              "id": "de-a2-q5",
+              "type": "recognition_writing",
+              "prompt": "Which letter begins 'lesen' (to read)?",
+              "tamilPrompt": "'lesen' (படிக்க) தொடங்கும் எழுத்து எது?",
+              "audioText": "lesen",
+              "options": [
+                "L",
+                "K",
+                "M",
+                "I"
+              ],
+              "correctAnswer": "L",
+              "explanationEnglish": "'Lesen' starts with a bright L.",
+              "explanationTamil": "'Lesen' L எழுத்தில் தொடங்குகிறது."
+            }
+          ]
+        },
+        {
+          "id": "de-alpha-3",
+          "unitId": "de-unit-1",
+          "order": 3,
+          "type": "alphabet",
+          "title": "German Alphabet O – T",
+          "tamilTitle": "ஜெர்மன் எழுத்துக்கள் O முதல் T வரை",
+          "subtitle": "Learn O, P, Q (kv), R, S (z before vowels), and T",
+          "estimatedMinutes": 9,
+          "passScore": 90,
+          "teachingIntroEnglish": "Practice letters O through T! Notice that 'qu' sounds like 'kv' and initial S before a vowel buzzes like 'z' ('Sonne' = ZOH-nuh).",
+          "teachingIntroTamil": "O முதல் T வரையிலான எழுத்துக்களைக் கற்போம். 'qu' (kv) மற்றும் 'Sonne' (S = z) ஒலிகளைக் கவனியுங்கள்.",
+          "alphabetItems": [
+            {
+              "id": "de-char-o",
+              "character": "O",
+              "uppercase": "O",
+              "lowercase": "o",
+              "pronunciation": "oh",
+              "phoneticGuide": "IPA: /oː/ or /ɔ/ · Letter name: oh",
+              "audioText": "o",
+              "englishExplanation": "German O makes a pure rounded 'oh' sound (Obst = fruit).",
+              "tamilExplanation": "ஜெர்மன் O வட்டமான 'ஒ/ஓ' ஒலியைக் கொடுக்கும்.",
+              "howToPronounceEnglish": "Shape your lips into a clean circle and hold a steady 'oh'.",
+              "howToPronounceTamil": "உதடுகளை வட்டமாக்கி 'ஓ' எனச் சொல்லவும்.",
+              "strokeHint": "Draw a smooth closed oval counter-clockwise.",
+              "exampleWord": {
+                "word": "Obst",
+                "pronunciation": "ohpst",
+                "englishMeaning": "fruit",
+                "tamilMeaning": "பழம்",
+                "audioText": "Obst"
+              }
+            },
+            {
+              "id": "de-char-p",
+              "character": "P",
+              "uppercase": "P",
+              "lowercase": "p",
+              "pronunciation": "peh / p",
+              "phoneticGuide": "IPA: /p/ · Letter name: pe",
+              "audioText": "pe",
+              "englishExplanation": "German P sounds like English 'p' (Park, Papier = paper).",
+              "tamilExplanation": "ஜெர்மன் P என்பது 'ப' (p) எனத் தெளிவாக ஒலிக்கும்.",
+              "howToPronounceEnglish": "Release a crisp 'p' from both lips.",
+              "howToPronounceTamil": "இரு உதடுகளையும் மூடித் திறந்து 'ப' எனச் சொல்லவும்.",
+              "strokeHint": "Draw vertical line down, then add upper loop on the right.",
+              "exampleWord": {
+                "word": "Papier",
+                "pronunciation": "pah-PEER",
+                "englishMeaning": "paper",
+                "tamilMeaning": "காகிதம்",
+                "audioText": "Papier"
+              }
+            },
+            {
+              "id": "de-char-q",
+              "character": "Q",
+              "uppercase": "Q",
+              "lowercase": "q",
+              "pronunciation": "koo / kv",
+              "phoneticGuide": "IPA: /kv/ · Letter name: ku",
+              "audioText": "qu",
+              "englishExplanation": "Important German rule: Q is always written 'qu' and pronounced like 'kv' (k + v) — e.g., 'Quelle' = KVEH-luh!",
+              "tamilExplanation": "ஜெர்மனில் 'qu' எப்போதும் 'க்வ்' (kv) என ஒலிக்கும்!",
+              "howToPronounceEnglish": "Say a quick 'k' followed immediately by 'v' ('qu' = kv).",
+              "howToPronounceTamil": "'க்' மற்றும் 'வ்' ஒலிகளை இணைத்து 'க்வ' (kv) எனச் சொல்லவும்.",
+              "strokeHint": "Draw a full oval O, then add a short tail at the bottom right.",
+              "exampleWord": {
+                "word": "Quelle",
+                "pronunciation": "KVEH-luh",
+                "englishMeaning": "source / spring",
+                "tamilMeaning": "ஊற்று / மூலம்",
+                "audioText": "Quelle"
+              }
+            },
+            {
+              "id": "de-char-r",
+              "character": "R",
+              "uppercase": "R",
+              "lowercase": "r",
+              "pronunciation": "ehr / r",
+              "phoneticGuide": "IPA: /ʁ/ · Letter name: er",
+              "audioText": "er",
+              "englishExplanation": "German R is usually pronounced gently in the back of the throat (rot = red). At the end of words like 'Wasser', it softens into 'uh'.",
+              "tamilExplanation": "சொல்லின் தொடக்கத்தில் R தொண்டையின் பின்புறம் மென்மையாக ஒலிக்கும் (rot). இறுதி -er (Wasser) மென்மையான 'அ' போல ஒலிக்கும்.",
+              "howToPronounceEnglish": "Articulate R softly in the back of your throat in 'rot'.",
+              "howToPronounceTamil": "'rot' என்பதில் தொண்டையின் பின்பகுதியில் மென்மையாக ஒலிக்கவும்.",
+              "strokeHint": "Draw vertical line down, add top loop, then slant leg down right.",
+              "exampleWord": {
+                "word": "rot",
+                "pronunciation": "roht",
+                "englishMeaning": "red",
+                "tamilMeaning": "சிவப்பு",
+                "audioText": "rot"
+              }
+            },
+            {
+              "id": "de-char-s",
+              "character": "S",
+              "uppercase": "S",
+              "lowercase": "s",
+              "pronunciation": "es / z or sh",
+              "phoneticGuide": "IPA: /z/ or /s/ · Letter name: es",
+              "audioText": "es",
+              "englishExplanation": "Before a vowel at the start of a word (Sonne = sun), German S buzzes like 'z'! Before T or P (Straße, sprechen), it sounds like 'sh'.",
+              "tamilExplanation": "உயிரெழுத்துக்கு முன் தொடங்கும் S 'z' (Sonne) என ஒலிக்கும்; T/P முன் வந்தால் 'ஷ' (sh) என ஒலிக்கும்.",
+              "howToPronounceEnglish": "Buzz like 'z' in 'Sonne' (ZOH-nuh).",
+              "howToPronounceTamil": "'Sonne' என்பதில் 'z' போல அதிர்வுடன் ஒலிக்கவும்.",
+              "strokeHint": "Curve left at top, sweep diagonally, and curve back left at bottom.",
+              "exampleWord": {
+                "word": "Sonne",
+                "pronunciation": "ZOH-nuh",
+                "englishMeaning": "sun",
+                "tamilMeaning": "சூரியன்",
+                "audioText": "Sonne"
+              }
+            },
+            {
+              "id": "de-char-t",
+              "character": "T",
+              "uppercase": "T",
+              "lowercase": "t",
+              "pronunciation": "teh / t",
+              "phoneticGuide": "IPA: /t/ · Letter name: te",
+              "audioText": "te",
+              "englishExplanation": "German T sounds like a crisp 't' (trinken = to drink, Tee = tea).",
+              "tamilExplanation": "ஜெர்மன் T தெளிவான 'ட' (t) ஒலியைக் கொடுக்கும்.",
+              "howToPronounceEnglish": "Tap your tongue behind your upper teeth ridge firmly.",
+              "howToPronounceTamil": "நாக்கு நுனியால் மேல் அண்ணத்தைத் தட்டி 'ட' எனச் சொல்லவும்.",
+              "strokeHint": "Draw top horizontal bar, then vertical line down from the middle.",
+              "exampleWord": {
+                "word": "trinken",
+                "pronunciation": "TRING-ken",
+                "englishMeaning": "to drink",
+                "tamilMeaning": "குடிக்க",
+                "audioText": "trinken"
+              }
+            }
+          ],
+          "quiz": [
+            {
+              "id": "de-a3-q1",
+              "type": "multiple_choice",
+              "prompt": "How is 'qu' pronounced in German words like 'Quelle'?",
+              "tamilPrompt": "'Quelle' போன்ற சொற்களில் 'qu' எவ்வாறு ஒலிக்கும்?",
+              "displayTarget": "Q",
+              "audioText": "Quelle",
+              "options": [
+                "Like 'kv'",
+                "Like 'sh'",
+                "Silent",
+                "Like 'z'"
+              ],
+              "correctAnswer": "Like 'kv'",
+              "explanationEnglish": "German 'qu' is always pronounced 'kv' (KVEH-luh).",
+              "explanationTamil": "ஜெர்மனில் 'qu' எப்போதும் 'க்வ்' (kv) என ஒலிக்கும்."
+            },
+            {
+              "id": "de-a3-q2",
+              "type": "char_to_sound",
+              "prompt": "How does initial S sound before a vowel in 'Sonne' (sun)?",
+              "tamilPrompt": "'Sonne' சொல்லில் உயிரெழுத்துக்கு முன் உள்ள S எவ்வாறு ஒலிக்கும்?",
+              "displayTarget": "S",
+              "audioText": "Sonne",
+              "options": [
+                "Buzzing 'z' (ZOH-nuh)",
+                "Silent",
+                "Like 'k'",
+                "Like 't'"
+              ],
+              "correctAnswer": "Buzzing 'z' (ZOH-nuh)",
+              "explanationEnglish": "Before a vowel at the start of a word, German S sounds like 'z'.",
+              "explanationTamil": "உயிரெழுத்துக்கு முன் வரும் S 'z' போல அதிர்வுடன் ஒலிக்கும்."
+            },
+            {
+              "id": "de-a3-q3",
+              "type": "sound_to_char",
+              "prompt": "Listen to 'rot' (red) and pick its starting letter.",
+              "tamilPrompt": "'rot' (சிவப்பு) தொடங்கும் எழுத்தைத் தேர்ந்தெடுக்கவும்.",
+              "audioText": "rot",
+              "options": [
+                "R",
+                "O",
+                "P",
+                "T"
+              ],
+              "correctAnswer": "R",
+              "explanationEnglish": "'Rot' begins with German throat R.",
+              "explanationTamil": "'Rot' R எழுத்தில் தொடங்குகிறது."
+            },
+            {
+              "id": "de-a3-q4",
+              "type": "multiple_choice",
+              "prompt": "Which word starts with T and means 'to drink'?",
+              "tamilPrompt": "T எழுத்தில் தொடங்கும் 'குடிக்க' என்ற சொல் எது?",
+              "audioText": "trinken",
+              "options": [
+                "trinken",
+                "Papier",
+                "Obst",
+                "Sonne"
+              ],
+              "correctAnswer": "trinken",
+              "explanationEnglish": "'Trinken' starts with T and means to drink.",
+              "explanationTamil": "'Trinken' என்றால் 'குடிக்க'."
+            },
+            {
+              "id": "de-a3-q5",
+              "type": "recognition_writing",
+              "prompt": "Which letter begins 'Obst' (fruit)?",
+              "tamilPrompt": "'Obst' (பழம்) தொடங்கும் எழுத்து எது?",
+              "audioText": "Obst",
+              "options": [
+                "O",
+                "P",
+                "Q",
+                "S"
+              ],
+              "correctAnswer": "O",
+              "explanationEnglish": "'Obst' starts with rounded O.",
+              "explanationTamil": "'Obst' O எழுத்தில் தொடங்குகிறது."
+            }
+          ]
+        },
+        {
+          "id": "de-alpha-4",
+          "unitId": "de-unit-1",
+          "order": 4,
+          "type": "alphabet",
+          "title": "German Alphabet U – Z",
+          "tamilTitle": "ஜெர்மன் எழுத்துக்கள் U முதல் Z வரை",
+          "subtitle": "Finish A–Z and master German V (= f), W (= v), and Z (= ts)",
+          "estimatedMinutes": 9,
+          "passScore": 90,
+          "teachingIntroEnglish": "Complete the A–Z German alphabet! Master the classic German trio: V sounds like 'f' (Vater), W sounds like 'v' (Wasser), and Z sounds like 'ts' (Zug).",
+          "teachingIntroTamil": "U முதல் Z வரை கற்று ஜெர்மன் A–Z-ஐ நிறைவு செய்வோம்! V ('ஃப'), W ('வ'), Z ('ட்ஸ்') விதிகளைக் கவனியுங்கள்.",
+          "alphabetItems": [
+            {
+              "id": "de-char-u",
+              "character": "U",
+              "uppercase": "U",
+              "lowercase": "u",
+              "pronunciation": "oo",
+              "phoneticGuide": "IPA: /uː/ or /ʊ/ · Letter name: uh",
+              "audioText": "u",
+              "englishExplanation": "Plain German U (without dots!) sounds like a deep 'oo' in 'moon' (Uhr = clock/hour).",
+              "tamilExplanation": "புள்ளிகள் இல்லாத சாதாரண U எப்போதும் 'உ/ஊ' (oo as in moon) என ஒலிக்கும்.",
+              "howToPronounceEnglish": "Round your lips forward and say a pure 'oo'.",
+              "howToPronounceTamil": "உதடுகளைக் குவித்து 'ஊ' எனத் தெளிவாக ஒலிக்கவும்.",
+              "strokeHint": "Draw down on left, curve smoothly along bottom, and go up on right.",
+              "exampleWord": {
+                "word": "Uhr",
+                "pronunciation": "oor",
+                "englishMeaning": "clock / hour",
+                "tamilMeaning": "கடிகாரம் / மணி",
+                "audioText": "Uhr"
+              }
+            },
+            {
+              "id": "de-char-v",
+              "character": "V",
+              "uppercase": "V",
+              "lowercase": "v",
+              "pronunciation": "fow / f",
+              "phoneticGuide": "IPA: /f/ or /v/ · Letter name: vau",
+              "audioText": "vau",
+              "englishExplanation": "Famous German rule: V usually sounds like English 'F' in native German words! ('Vater' = FAH-ter = father).",
+              "tamilExplanation": "முக்கிய விதி: ஜெர்மன் சொற்களில் V பெரும்பாலும் ஆங்கில 'F' ('ஃப') போல ஒலிக்கும்! ('Vater' = ஃபாட்டர்).",
+              "howToPronounceEnglish": "Rest upper teeth on bottom lip and blow air cleanly like 'f' in 'Vater'.",
+              "howToPronounceTamil": "'Vater' என்பதில் 'ஃப' (f) போல ஒலிக்கவும்.",
+              "strokeHint": "Slant down to bottom center, then slant diagonally up to top right.",
+              "exampleWord": {
+                "word": "Vater",
+                "pronunciation": "FAH-ter",
+                "englishMeaning": "father",
+                "tamilMeaning": "தந்தை",
+                "audioText": "Vater"
+              }
+            },
+            {
+              "id": "de-char-w",
+              "character": "W",
+              "uppercase": "W",
+              "lowercase": "w",
+              "pronunciation": "veh / v",
+              "phoneticGuide": "IPA: /v/ · Letter name: weh",
+              "audioText": "we",
+              "englishExplanation": "Partner rule to V: German W ALWAYS sounds like English 'V'! ('Wasser' = VAH-ser = water).",
+              "tamilExplanation": "முக்கிய விதி: ஜெர்மன் W எப்போதும் ஆங்கில 'V' ('வ') போல ஒலிக்கும்! ('Wasser' = வாசர்).",
+              "howToPronounceEnglish": "Touch upper teeth lightly to lower lip and vibrate cleanly like 'v'.",
+              "howToPronounceTamil": "மேல் பற்களைக் கீழ் உதட்டில் வைத்து 'வ' (v) என ஒலிக்கவும்.",
+              "strokeHint": "Draw four connected diagonal strokes: down, up, down, up.",
+              "exampleWord": {
+                "word": "Wasser",
+                "pronunciation": "VAH-ser",
+                "englishMeaning": "water",
+                "tamilMeaning": "தண்ணீர்",
+                "audioText": "Wasser"
+              }
+            },
+            {
+              "id": "de-char-x",
+              "character": "X",
+              "uppercase": "X",
+              "lowercase": "x",
+              "pronunciation": "iks / ks",
+              "phoneticGuide": "IPA: /ks/ · Letter name: ix",
+              "audioText": "ix",
+              "englishExplanation": "German X always sounds like 'ks' (Taxi, Xylofon).",
+              "tamilExplanation": "ஜெர்மன் X எப்போதும் 'க்ஸ்' (ks) என ஒலிக்கும்.",
+              "howToPronounceEnglish": "Pronounce 'k' and 's' together cleanly.",
+              "howToPronounceTamil": "'க் + ஸ்' என இணைத்து 'Taxi' என ஒலிக்கவும்.",
+              "strokeHint": "Cross two diagonal lines at the center.",
+              "exampleWord": {
+                "word": "Taxi",
+                "pronunciation": "TAHK-see",
+                "englishMeaning": "taxi",
+                "tamilMeaning": "வாடகை கார்",
+                "audioText": "Taxi"
+              }
+            },
+            {
+              "id": "de-char-y",
+              "character": "Y",
+              "uppercase": "Y",
+              "lowercase": "y",
+              "pronunciation": "uep-si-lon / ue",
+              "phoneticGuide": "IPA: /yː/ or /j/ · Letter name: Ypsilon",
+              "audioText": "ypsilon",
+              "englishExplanation": "In Greek/loanwords like 'Yoga', Y sounds like 'y'; inside words like 'System', it sounds like rounded German Ü.",
+              "tamilExplanation": "'Yoga' போன்ற சொற்களில் Y 'ய' என ஒலிக்கும்.",
+              "howToPronounceEnglish": "Say 'y' in 'Yoga'.",
+              "howToPronounceTamil": "'Yoga' என்பதில் 'ய' என ஒலிக்கவும்.",
+              "strokeHint": "Draw two short upper diagonals meeting at center, then vertical line down.",
+              "exampleWord": {
+                "word": "Yoga",
+                "pronunciation": "YOH-gah",
+                "englishMeaning": "yoga",
+                "tamilMeaning": "யோகா",
+                "audioText": "Yoga"
+              }
+            },
+            {
+              "id": "de-char-z",
+              "character": "Z",
+              "uppercase": "Z",
+              "lowercase": "z",
+              "pronunciation": "tset / ts",
+              "phoneticGuide": "IPA: /ts/ · Letter name: zet",
+              "audioText": "zett",
+              "englishExplanation": "Essential German rule: Z ALWAYS sounds like 'ts' as in 'cats' — never like English 'z'! ('Zeit' = tsayt, 'Zug' = tsook).",
+              "tamilExplanation": "முக்கிய விதி: ஜெர்மன் Z எப்போதும் 'ட்ஸ்' (ts) என ஒலிக்கும்! ('Zug' = ட்சூக்).",
+              "howToPronounceEnglish": "Put 't' and 's' right together: 'ts' in 'Zug' (train).",
+              "howToPronounceTamil": "'த் + ஸ்' என இணைத்து 'ட்ச்' (ts) ஒலியை எழுப்பவும்.",
+              "strokeHint": "Draw top horizontal line, slant down-left, then bottom horizontal right.",
+              "exampleWord": {
+                "word": "Zug",
+                "pronunciation": "tsook",
+                "englishMeaning": "train",
+                "tamilMeaning": "ரயில்",
+                "audioText": "Zug"
+              }
+            }
+          ],
+          "quiz": [
+            {
+              "id": "de-a4-q1",
+              "type": "char_to_sound",
+              "prompt": "How is German W always pronounced (as in 'Wasser')?",
+              "tamilPrompt": "'Wasser' என்பதில் ஜெர்மன் W எவ்வாறு ஒலிக்கிறது?",
+              "displayTarget": "W",
+              "audioText": "Wasser",
+              "options": [
+                "Like English 'V' (VAH-ser)",
+                "Like English 'W'",
+                "Silent",
+                "Like 'ts'"
+              ],
+              "correctAnswer": "Like English 'V' (VAH-ser)",
+              "explanationEnglish": "German W always sounds like English 'V'.",
+              "explanationTamil": "ஜெர்மனில் W எப்போதும் 'வ' (V) போல ஒலிக்கும்."
+            },
+            {
+              "id": "de-a4-q2",
+              "type": "char_to_sound",
+              "prompt": "How is V pronounced in native German words like 'Vater' (father)?",
+              "tamilPrompt": "'Vater' போன்ற ஜெர்மன் சொற்களில் V எவ்வாறு ஒலிக்கும்?",
+              "displayTarget": "V",
+              "audioText": "Vater",
+              "options": [
+                "Like English 'F' (FAH-ter)",
+                "Like 'ts'",
+                "Like 'ks'",
+                "Silent"
+              ],
+              "correctAnswer": "Like English 'F' (FAH-ter)",
+              "explanationEnglish": "In native German words like 'Vater', V sounds like 'F'.",
+              "explanationTamil": "'Vater' என்பதில் V ஆங்கில 'F' ('ஃப') போல ஒலிக்கும்."
+            },
+            {
+              "id": "de-a4-q3",
+              "type": "multiple_choice",
+              "prompt": "What sound does Z ALWAYS make in German (as in 'Zug')?",
+              "tamilPrompt": "ஜெர்மனில் Z ('Zug') எப்போதும் எவ்வாறு ஒலிக்கும்?",
+              "displayTarget": "Z",
+              "audioText": "Zug",
+              "options": [
+                "'ts' (as in cats)",
+                "English 'z'",
+                "Silent",
+                "Like 'y'"
+              ],
+              "correctAnswer": "'ts' (as in cats)",
+              "explanationEnglish": "German Z always sounds like 'ts' ('Zug' = tsook).",
+              "explanationTamil": "ஜெர்மன் Z எப்போதும் 'ட்ஸ்' (ts) என ஒலிக்கும்."
+            },
+            {
+              "id": "de-a4-q4",
+              "type": "sound_to_char",
+              "prompt": "Listen to 'Uhr' (clock) and choose its starting vowel.",
+              "tamilPrompt": "'Uhr' (கடிகாரம்) தொடங்கும் எழுத்தைத் தேர்ந்தெடுக்கவும்.",
+              "audioText": "Uhr",
+              "options": [
+                "U",
+                "V",
+                "W",
+                "Y"
+              ],
+              "correctAnswer": "U",
+              "explanationEnglish": "Plain U makes a deep 'oo' sound ('Uhr' = oor).",
+              "explanationTamil": "சாதாரண U எப்போதும் 'ஊ' என ஒலிக்கும்."
+            },
+            {
+              "id": "de-a4-q5",
+              "type": "recognition_writing",
+              "prompt": "How is X pronounced in 'Taxi'?",
+              "tamilPrompt": "'Taxi' என்பதில் X எவ்வாறு ஒலிக்கும்?",
+              "audioText": "Taxi",
+              "options": [
+                "'ks'",
+                "'ts'",
+                "'oo'",
+                "Silent"
+              ],
+              "correctAnswer": "'ks'",
+              "explanationEnglish": "German X always sounds like 'ks'.",
+              "explanationTamil": "X எப்போதும் 'க்ஸ்' (ks) என ஒலிக்கும்."
+            }
+          ]
+        },
+        {
+          "id": "de-alpha-5",
+          "unitId": "de-unit-1",
+          "order": 5,
+          "type": "alphabet",
+          "title": "German Umlauts & Eszett: Ä, Ö, Ü, ß",
+          "tamilTitle": "ஜெர்மன் சிறப்பு எழுத்துக்கள்: Ä, Ö, Ü, ß",
+          "subtitle": "Master the 4 extra German letters beyond A–Z",
+          "estimatedMinutes": 8,
+          "passScore": 90,
+          "teachingIntroEnglish": "Now that you know all 26 A–Z letters, learn Germany's 4 extra characters: the three umlauts (Ä, Ö, Ü) and Eszett (ß).",
+          "teachingIntroTamil": "A–Z 26 எழுத்துக்களுக்குப் பிறகு, ஜெர்மனியின் 4 கூடுதல் சிறப்பு எழுத்துக்களான Ä, Ö, Ü, ß ஆகியவற்றைக் கற்போம்.",
+          "alphabetItems": [
+            {
+              "id": "de-char-ae",
+              "character": "Ä",
+              "uppercase": "Ä",
+              "lowercase": "ä",
+              "pronunciation": "eh",
+              "phoneticGuide": "/ɛː/ like 'eh' in 'bear'",
+              "audioText": "ä",
+              "englishExplanation": "A-umlaut (Ä) changes the 'ah' of A into an open 'eh' sound, similar to 'e' in 'bet' or 'ai' in 'air'.",
+              "tamilExplanation": "A-க்கு மேல் இரண்டு புள்ளிகள் (Ä) வரும்போது 'ஆ' ஒலி மாறி 'எ / ஏ' என ஒலிக்கும்.",
+              "howToPronounceEnglish": "Say 'eh' with your mouth slightly open and tongue mid-low.",
+              "howToPronounceTamil": "வாயை லேசாகத் திறந்து 'எ' என்று ஒலிக்கவும்.",
+              "strokeHint": "Write capital A, then place two crisp dots evenly centered above the peak.",
+              "exampleWord": {
+                "word": "Äpfel",
+                "pronunciation": "EP-fel",
+                "englishMeaning": "apples",
+                "tamilMeaning": "ஆப்பிள்கள்",
+                "audioText": "Äpfel"
+              }
+            },
+            {
+              "id": "de-char-oe",
+              "character": "Ö",
+              "uppercase": "Ö",
+              "lowercase": "ö",
+              "pronunciation": "oe",
+              "phoneticGuide": "/øː/ say 'eh' with rounded lips",
+              "audioText": "ö",
+              "englishExplanation": "O-umlaut (Ö) blends 'eh' and 'oh': keep your tongue on 'eh' while rounding your lips like 'oh'.",
+              "tamilExplanation": "நாக்கை 'எ' நிலையில் வைத்து, உதடுகளை 'ஒ' போல வட்டமாக்கி ஒலிக்கவும்.",
+              "howToPronounceEnglish": "Start saying 'eh' like in 'bed', then gently round your lips into an O shape without moving your tongue.",
+              "howToPronounceTamil": "'எ' ஒலிக்கும்போது உதடுகளை மட்டும் 'ஒ' போல வட்டமாகக் குவிக்கவும்.",
+              "strokeHint": "Draw a round O, then add two evenly spaced dots above the top edge.",
+              "exampleWord": {
+                "word": "Öl",
+                "pronunciation": "oel",
+                "englishMeaning": "oil",
+                "tamilMeaning": "எண்ணெய்",
+                "audioText": "Öl"
+              }
+            },
+            {
+              "id": "de-char-ue",
+              "character": "Ü",
+              "uppercase": "Ü",
+              "lowercase": "ü",
+              "pronunciation": "ue",
+              "phoneticGuide": "/yː/ say 'ee' with rounded lips",
+              "audioText": "ü",
+              "englishExplanation": "U-umlaut (Ü) is made by holding an 'ee' tongue position while rounding your lips forward like 'oo'.",
+              "tamilExplanation": "நாக்கை 'இ' நிலையில் வைத்து, உதடுகளை 'உ' போலக் குவித்து ஒலிக்கும் சிறப்பு எழுத்து Ü.",
+              "howToPronounceEnglish": "Say 'ee', freeze your tongue, and push your lips into a tight 'oo' whistle shape.",
+              "howToPronounceTamil": "'இ' என நாக்கை வைத்துக்கொண்டு உதடுகளை 'உ' போல வட்டமாக்கி ஒலிக்கவும்.",
+              "strokeHint": "Draw U smoothly, then place two dots above the open top.",
+              "exampleWord": {
+                "word": "Bücher",
+                "pronunciation": "BEW-kher",
+                "englishMeaning": "books",
+                "tamilMeaning": "புத்தகங்கள்",
+                "audioText": "Bücher"
+              }
+            },
+            {
+              "id": "de-char-eszett",
+              "character": "ß",
+              "uppercase": "ẞ",
+              "lowercase": "ß",
+              "pronunciation": "ss",
+              "phoneticGuide": "/s/ crisp double-s",
+              "audioText": "eszett",
+              "englishExplanation": "Eszett (ß) is NOT a 'B'! It is always pronounced like a crisp, voiceless 'ss' (as in 'snake').",
+              "tamilExplanation": "ß என்பது B அல்ல! இது எப்போதும் அழுத்தமான 'ஸ்ஸ்' (ss) ஒலியைத் தரும்.",
+              "howToPronounceEnglish": "Hiss a clean, sharp 'ss'—never a buzzing 'z'.",
+              "howToPronounceTamil": "'ஸ்' எனத் தெளிவாகவும் கூர்மையாகவும் ஒலிக்கவும்.",
+              "strokeHint": "Start at the bottom left, draw up vertically, curve over the top into a double loop on the right.",
+              "exampleWord": {
+                "word": "Straße",
+                "pronunciation": "SHTRAH-suh",
+                "englishMeaning": "street",
+                "tamilMeaning": "தெரு",
+                "audioText": "Straße"
+              }
+            }
+          ],
+          "quiz": [
+            {
+              "id": "de-a5-q1",
+              "type": "char_to_sound",
+              "prompt": "What sound does ß (Eszett) always represent?",
+              "tamilPrompt": "ß (Eszett) எப்போதும் எந்த ஒலியைத் தரும்?",
+              "displayTarget": "ß",
+              "audioText": "Straße",
+              "options": [
+                "Sharp double 'ss'",
+                "Soft 'b'",
+                "Like 'ts'",
+                "Silent"
+              ],
+              "correctAnswer": "Sharp double 'ss'",
+              "explanationEnglish": "ß is always pronounced as a sharp double 'ss' (Straße = SHTRAH-suh).",
+              "explanationTamil": "ß எப்போதும் கூர்மையான 'ஸ்ஸ்' (ss) என ஒலிக்கும்."
+            },
+            {
+              "id": "de-a5-q2",
+              "type": "sound_to_char",
+              "prompt": "Listen to 'Bücher' (books) and identify its umlaut letter.",
+              "tamilPrompt": "'Bücher' (புத்தகங்கள்) சொல்லில் உள்ள சிறப்பு எழுத்து எது?",
+              "audioText": "Bücher",
+              "options": [
+                "Ü",
+                "Ä",
+                "Ö",
+                "ß"
+              ],
+              "correctAnswer": "Ü",
+              "explanationEnglish": "'Bücher' uses Ü (ee tongue with rounded oo lips).",
+              "explanationTamil": "'Bücher' என்பதில் Ü எழுத்து உள்ளது."
+            },
+            {
+              "id": "de-a5-q3",
+              "type": "multiple_choice",
+              "prompt": "How do you form the Ö sound?",
+              "tamilPrompt": "Ö ஒலியை எவ்வாறு உருவாக்க வேண்டும்?",
+              "displayTarget": "Ö",
+              "audioText": "Öl",
+              "options": [
+                "Say 'eh' with lips rounded like 'oh'",
+                "Say 'ah' loudly",
+                "Say 'ss'",
+                "Silent"
+              ],
+              "correctAnswer": "Say 'eh' with lips rounded like 'oh'",
+              "explanationEnglish": "Ö combines an 'eh' tongue position with rounded 'oh' lips.",
+              "explanationTamil": "'எ' நாக்கு நிலையுடன் 'ஒ' போல உதடுகளை வட்டமாக்க வேண்டும்."
+            },
+            {
+              "id": "de-a5-q4",
+              "type": "recognition_writing",
+              "prompt": "Which word starts with Ä and means 'apples'?",
+              "tamilPrompt": "Ä எழுத்தில் தொடங்கும் 'ஆப்பிள்கள்' என்ற சொல் எது?",
+              "audioText": "Äpfel",
+              "options": [
+                "Äpfel (apples)",
+                "Öl (oil)",
+                "Bücher (books)",
+                "Straße (street)"
+              ],
+              "correctAnswer": "Äpfel (apples)",
+              "explanationEnglish": "'Äpfel' starts with Ä.",
+              "explanationTamil": "'Äpfel' Ä எழுத்தில் தொடங்குகிறது."
+            }
+          ]
+        },
+        {
+          "id": "de-alpha-exam",
+          "unitId": "de-unit-1",
+          "order": 6,
+          "type": "topic_exam",
+          "title": "German Alphabet A–Z & Umlauts Exam",
+          "tamilTitle": "ஜெர்மன் எழுத்துக்கள் & உம்லவுட் தேர்வு",
+          "subtitle": "Level 1 Assessment · Full German A–Z + Ä, Ö, Ü, ß (Pass with 90%+ to unlock Vocabulary)",
+          "estimatedMinutes": 6,
+          "passScore": 90,
+          "teachingIntroEnglish": "Test your recognition of German special characters Ä, Ö, Ü, and ß taught in Level 1. Score 90% or higher to advance to Vocabulary.",
+          "teachingIntroTamil": "நிலை 1-இல் கற்ற Ä, Ö, Ü, ß எழுத்துக்களைச் சோதிக்கும் தேர்வு. 90% மேல் மதிப்பெண் பெற்று சொற்களஞ்சிய நிலைக்குச் செல்லுங்கள்.",
+          "quiz": [
+            {
+              "id": "de-ae-q1",
+              "type": "char_to_sound",
+              "prompt": "Which sound matches the German letter ß (Eszett)?",
+              "tamilPrompt": "ஜெர்மன் எழுத்து ß (Eszett) எப்போதும் எவ்வாறு ஒலிக்கும்?",
+              "displayTarget": "ß",
+              "audioText": "Straße",
+              "options": [
+                "Sharp double 'ss' (like street)",
+                "B sound",
+                "Z sound",
+                "Silent letter"
+              ],
+              "correctAnswer": "Sharp double 'ss' (like street)",
+              "explanationEnglish": "ß is always pronounced as a sharp voiceless 'ss' (as in Straße).",
+              "explanationTamil": "ß எப்போதும் கூர்மையான 'ஸ்ஸ்' (ss) என ஒலிக்கும்."
+            },
+            {
+              "id": "de-ae-q2",
+              "type": "sound_to_char",
+              "prompt": "Listen and identify the special German character in 'Bücher' (books).",
+              "tamilPrompt": "'Bücher' என்ற சொல்லில் உள்ள சிறப்பு ஜெர்மன் எழுத்து எது?",
+              "audioText": "Bücher",
+              "options": [
+                "Ü",
+                "Ä",
+                "Ö",
+                "ß"
+              ],
+              "correctAnswer": "Ü",
+              "explanationEnglish": "'Bücher' uses Ü (say 'ee' with rounded 'oo' lips).",
+              "explanationTamil": "'Bücher' என்பதில் Ü எழுத்து உள்ளது."
+            },
+            {
+              "id": "de-ae-q3",
+              "type": "multiple_choice",
+              "prompt": "How do you pronounce Ä in 'Äpfel' (apples)?",
+              "tamilPrompt": "'Äpfel' என்பதில் உள்ள Ä எவ்வாறு ஒலிக்கும்?",
+              "displayTarget": "Ä",
+              "audioText": "Äpfel",
+              "options": [
+                "Like 'eh' in bet",
+                "Like 'oo' in moon",
+                "Like 'ss' in sun",
+                "Like 'oh' in go"
+              ],
+              "correctAnswer": "Like 'eh' in bet",
+              "explanationEnglish": "Ä sounds like 'eh' in bet or get.",
+              "explanationTamil": "Ä என்பது 'எ' (eh) போல ஒலிக்கும்."
+            },
+            {
+              "id": "de-ae-q4",
+              "type": "recognition_writing",
+              "prompt": "Which word contains Ö (O-umlaut)?",
+              "tamilPrompt": "Ö (O-umlaut) எழுத்தைக் கொண்ட சொல் எது?",
+              "audioText": "Öl",
+              "options": [
+                "Öl (oil)",
+                "Äpfel (apples)",
+                "Bücher (books)",
+                "Straße (street)"
+              ],
+              "correctAnswer": "Öl (oil)",
+              "explanationEnglish": "'Öl' starts with Ö (say 'eh' with rounded 'oh' lips).",
+              "explanationTamil": "'Öl' (எண்ணெய்) Ö எழுத்தில் தொடங்குகிறது."
+            },
+            {
+              "id": "de-ae-q5",
+              "type": "multiple_choice",
+              "prompt": "What happens to the two dots above a vowel (Ä, Ö, Ü) in German?",
+              "tamilPrompt": "ஜெர்மனில் எழுத்தின் மேல் உள்ள இரு புள்ளிகள் (Umlaut) என்ன செய்கின்றன?",
+              "options": [
+                "They change the vowel sound",
+                "They make the letter silent",
+                "They turn the word plural only with -s",
+                "They indicate a question"
+              ],
+              "correctAnswer": "They change the vowel sound",
+              "explanationEnglish": "An umlaut (¨) shifts the vowel quality forward into a distinct sound.",
+              "explanationTamil": "இரு புள்ளிகள் (Umlaut) உயிரெழுத்தின் ஒலியை மாற்றுகின்றன."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de-unit-2",
+      "stageNumber": 2,
+      "stageName": "Core Vocabulary",
+      "tamilStageName": "அடிப்படைச் சொற்களஞ்சியம்",
+      "description": "Master foundational German words with clear pronunciation, Tamil meanings, and audio sentences.",
+      "lessons": [
+        {
+          "id": "de-vocab-1",
+          "unitId": "de-unit-2",
+          "order": 7,
+          "type": "vocabulary",
+          "title": "Greetings & Everyday Nouns",
+          "tamilTitle": "வாழ்த்துக்களும் அன்றாடச் சொற்களும்",
+          "subtitle": "Note that ALL German nouns begin with a Capital letter!",
+          "estimatedMinutes": 9,
+          "passScore": 90,
+          "teachingIntroEnglish": "Here is an instant German tip: EVERY noun—person, place, or object—is always capitalized (Buch, Haus, Wasser).",
+          "teachingIntroTamil": "ஒரு முக்கிய குறிப்பு: ஜெர்மனில் அனைத்துப் பெயர்ச்சொற்களும் (Buch, Haus, Wasser) எப்போதும் பெரிய எழுத்தில் (Capital letter) தொடங்கும்!",
+          "vocabularyItems": [
+            {
+              "id": "de-v-hallo",
+              "word": "hallo",
+              "pronunciation": "HAH-loh",
+              "englishMeaning": "hello",
+              "tamilMeaning": "வணக்கம்",
+              "partOfSpeech": "greeting",
+              "audioText": "hallo",
+              "teacherNoteEnglish": "Friendly universal greeting at any time of day.",
+              "teacherNoteTamil": "எந்த நேரத்திலும் 'வணக்கம்' கூறப் பயன்படும் எளிய சொல்.",
+              "exampleSentence": {
+                "original": "Hallo, wie geht es dir?",
+                "pronunciation": "HAH-loh, vee gayt ehs deer?",
+                "english": "Hello, how are you?",
+                "tamil": "வணக்கம், எப்படி இருக்கிறீர்கள்?",
+                "audioText": "Hallo, wie geht es dir?"
+              }
+            },
+            {
+              "id": "de-v-danke",
+              "word": "danke",
+              "pronunciation": "DAHN-kuh",
+              "englishMeaning": "thank you",
+              "tamilMeaning": "நன்றி",
+              "partOfSpeech": "expression",
+              "audioText": "danke",
+              "teacherNoteEnglish": "Always pronounce the final -e softly as 'uh' (DAHN-kuh).",
+              "teacherNoteTamil": "இறுதி -e எழுத்தை மென்மையாக 'அ' போல ஒலிக்கவும் ('தாங்கெ').",
+              "exampleSentence": {
+                "original": "Danke schön!",
+                "pronunciation": "DAHN-kuh shoen!",
+                "english": "Thank you very much!",
+                "tamil": "மிக்க நன்றி!",
+                "audioText": "Danke schön!"
+              }
+            },
+            {
+              "id": "de-v-buch",
+              "word": "Buch",
+              "pronunciation": "bookh",
+              "englishMeaning": "book",
+              "tamilMeaning": "புத்தகம்",
+              "partOfSpeech": "noun (neuter)",
+              "audioText": "Buch",
+              "teacherNoteEnglish": "Neuter noun ('das Buch'). Notice the capital B!",
+              "teacherNoteTamil": "அஃறிணை/பொதுப்பால் பெயர்ச்சொல் ('das Buch'). பெரிய எழுத்து B கவனிக்கவும்.",
+              "exampleSentence": {
+                "original": "Ich lese ein Buch.",
+                "pronunciation": "Ikh LAY-zuh ayn bookh.",
+                "english": "I read a book.",
+                "tamil": "நான் ஒரு புத்தகம் படிக்கிறேன்.",
+                "audioText": "Ich lese ein Buch."
+              }
+            },
+            {
+              "id": "de-v-wasser",
+              "word": "Wasser",
+              "pronunciation": "VAH-ser",
+              "englishMeaning": "water",
+              "tamilMeaning": "தண்ணீர்",
+              "partOfSpeech": "noun (neuter)",
+              "audioText": "Wasser",
+              "teacherNoteEnglish": "German W always sounds like English 'V'! So Wasser = VAH-ser.",
+              "teacherNoteTamil": "ஜெர்மனில் W எப்போதும் 'வ' (V) போல ஒலிக்கும்! எனவே Wasser = வாசர்.",
+              "exampleSentence": {
+                "original": "Ich trinke Wasser.",
+                "pronunciation": "Ikh TRING-kuh VAH-ser.",
+                "english": "I drink water.",
+                "tamil": "நான் தண்ணீர் குடிக்கிறேன்.",
+                "audioText": "Ich trinke Wasser."
+              }
+            }
+          ],
+          "quiz": [
+            {
+              "id": "de-v1-q1",
+              "type": "listening_meaning",
+              "prompt": "Listen to the word and select its meaning.",
+              "tamilPrompt": "சொல்லைக் கேட்டு அதன் பொருளைத் தேர்ந்தெடுக்கவும்.",
+              "audioText": "danke",
+              "options": [
+                "thank you · நன்றி",
+                "hello · வணக்கம்",
+                "water · தண்ணீர்",
+                "book · புத்தகம்"
+              ],
+              "correctAnswer": "thank you · நன்றி",
+              "explanationEnglish": "'Danke' means thank you.",
+              "explanationTamil": "'Danke' என்றால் 'நன்றி'."
+            },
+            {
+              "id": "de-v1-q2",
+              "type": "multiple_choice",
+              "prompt": "How is the 'W' in 'Wasser' pronounced in German?",
+              "tamilPrompt": "'Wasser' என்ற சொல்லில் உள்ள 'W' எழுத்து எப்படி உச்சரிக்கப்படும்?",
+              "displayTarget": "Wasser",
+              "audioText": "Wasser",
+              "options": [
+                "Like 'v' (VAH-ser)",
+                "Like English 'w' (WAH-ser)",
+                "Silent (AH-ser)",
+                "Like 'f' (FAH-ser)"
+              ],
+              "correctAnswer": "Like 'v' (VAH-ser)",
+              "explanationEnglish": "German W always makes a 'v' sound.",
+              "explanationTamil": "ஜெர்மனில் W எப்போதும் 'வ' (V) ஒலியாகவே வரும்."
+            },
+            {
+              "id": "de-v1-q3",
+              "type": "multiple_choice",
+              "prompt": "Why is 'Buch' written with a capital B?",
+              "tamilPrompt": "'Buch' ஏன் பெரிய எழுத்தில் (Capital B) எழுதப்பட்டுள்ளது?",
+              "options": [
+                "All German nouns are capitalized",
+                "It is a person's name",
+                "It is at the end of a sentence",
+                "It is an adjective"
+              ],
+              "correctAnswer": "All German nouns are capitalized",
+              "explanationEnglish": "In German spelling, every noun begins with a capital letter.",
+              "explanationTamil": "ஜெர்மனில் அனைத்துப் பெயர்ச்சொற்களும் பெரிய எழுத்தில் தொடங்கும்."
+            },
+            {
+              "id": "de-v1-q4",
+              "type": "listening_meaning",
+              "prompt": "Listen to the sentence and select its translation.",
+              "tamilPrompt": "வாக்கியத்தைக் கேட்டுப் பொருளைத் தேர்ந்தெடுக்கவும்.",
+              "audioText": "Ich lese ein Buch.",
+              "options": [
+                "I read a book.",
+                "I drink water.",
+                "Thank you very much.",
+                "Hello, how are you?"
+              ],
+              "correctAnswer": "I read a book.",
+              "explanationEnglish": "'Ich lese ein Buch' translates to 'I read a book'.",
+              "explanationTamil": "'Ich lese ein Buch' என்றால் 'நான் ஒரு புத்தகம் படிக்கிறேன்'."
+            }
+          ]
+        },
+        {
+          "id": "de-vocab-exam",
+          "unitId": "de-unit-2",
+          "order": 8,
+          "type": "topic_exam",
+          "title": "German Vocabulary Mastery Exam",
+          "tamilTitle": "ஜெர்மன் சொற்களஞ்சியத் தேர்ச்சித் தேர்வு",
+          "subtitle": "Level 2 Assessment · Pass with 90%+ to unlock Grammar",
+          "estimatedMinutes": 7,
+          "passScore": 90,
+          "teachingIntroEnglish": "Verify your recall of Level 2 German vocabulary (hallo, danke, Buch, Wasser) and noun capitalization. Score 90%+ to unlock Grammar!",
+          "teachingIntroTamil": "நிலை 2-இல் கற்ற ஜெர்மன் சொற்களைச் சோதிக்கும் தேர்வு. 90% மேல் மதிப்பெண் பெற்று இலக்கண நிலைக்குச் செல்லுங்கள்.",
+          "quiz": [
+            {
+              "id": "de-ve-q1",
+              "type": "listening_meaning",
+              "prompt": "Listen to the German expression and pick its meaning.",
+              "tamilPrompt": "ஜெர்மன் சொல்லைக் கேட்டுப் பொருளைத் தேர்ந்தெடுக்கவும்.",
+              "audioText": "Danke schön!",
+              "options": [
+                "Thank you very much! · மிக்க நன்றி",
+                "Hello! · வணக்கம்",
+                "Water · தண்ணீர்",
+                "Book · புத்தகம்"
+              ],
+              "correctAnswer": "Thank you very much! · மிக்க நன்றி",
+              "explanationEnglish": "'Danke schön!' means thank you very much.",
+              "explanationTamil": "'Danke schön!' என்றால் 'மிக்க நன்றி!'."
+            },
+            {
+              "id": "de-ve-q2",
+              "type": "multiple_choice",
+              "prompt": "How is the letter W pronounced in 'Wasser'?",
+              "tamilPrompt": "'Wasser' என்ற சொல்லில் W எவ்வாறு ஒலிக்கும்?",
+              "displayTarget": "Wasser",
+              "audioText": "Wasser",
+              "options": [
+                "Like English V (VAH-ser)",
+                "Like English W",
+                "Silent",
+                "Like Sh"
+              ],
+              "correctAnswer": "Like English V (VAH-ser)",
+              "explanationEnglish": "In German, W always sounds like English 'V': Wasser = VAH-ser.",
+              "explanationTamil": "ஜெர்மனில் W எப்போதும் 'வ' (V) போல ஒலிக்கும்."
+            },
+            {
+              "id": "de-ve-q3",
+              "type": "multiple_choice",
+              "prompt": "Why are 'Buch' and 'Wasser' always written with a capital first letter?",
+              "tamilPrompt": "'Buch' மற்றும் 'Wasser' ஏன் எப்போதும் பெரிய எழுத்தில் (Capital) தொடங்குகின்றன?",
+              "options": [
+                "ALL German nouns start with a capital letter",
+                "Only food words are capitalized",
+                "They only appear at the start of sentences",
+                "They are questions"
+              ],
+              "correctAnswer": "ALL German nouns start with a capital letter",
+              "explanationEnglish": "Every noun in German is capitalized, anywhere in a sentence.",
+              "explanationTamil": "ஜெர்மனில் அனைத்துப் பெயர்ச்சொற்களும் பெரிய எழுத்தில் தொடங்கும்."
+            },
+            {
+              "id": "de-ve-q4",
+              "type": "multiple_choice",
+              "prompt": "Which German word means 'hello · வணக்கம்'?",
+              "tamilPrompt": "'வணக்கம்' என்பதைக் குறிக்கும் ஜெர்மன் சொல் எது?",
+              "options": [
+                "hallo",
+                "danke",
+                "Buch",
+                "nicht"
+              ],
+              "correctAnswer": "hallo",
+              "explanationEnglish": "'Hallo' is the universal German greeting meaning hello.",
+              "explanationTamil": "'Hallo' என்றால் 'வணக்கம்'."
+            },
+            {
+              "id": "de-ve-q5",
+              "type": "listening_meaning",
+              "prompt": "Listen to the sentence and select its translation.",
+              "tamilPrompt": "வாக்கியத்தைக் கேட்டுப் பொருளைத் தேர்ந்தெடுக்கவும்.",
+              "audioText": "Ich lese ein Buch.",
+              "options": [
+                "I read a book.",
+                "I drink water.",
+                "Hello, how are you?",
+                "Thank you."
+              ],
+              "correctAnswer": "I read a book.",
+              "explanationEnglish": "'Ich lese ein Buch' means I read a book.",
+              "explanationTamil": "'Ich lese ein Buch' என்றால் 'நான் ஒரு புத்தகம் படிக்கிறேன்'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de-unit-3",
+      "stageNumber": 3,
+      "stageName": "Grammar Foundations",
+      "tamilStageName": "இலக்கண அடிப்படைகள்",
+      "description": "Cover all 9 required grammar topics in simple English with optional Tamil explanations.",
+      "lessons": [
+        {
+          "id": "de-gram-1",
+          "unitId": "de-unit-3",
+          "order": 9,
+          "type": "grammar",
+          "title": "Nouns, Articles, Plurals, Pronouns & Adjectives",
+          "tamilTitle": "பெயர், சுட்டு, பன்மை, பிரதிபெயர் & பெயரடை",
+          "subtitle": "Grammar Topics 1–5: der/die/das, plural forms, pronouns, and adjectives",
+          "estimatedMinutes": 10,
+          "passScore": 90,
+          "teachingIntroEnglish": "German has three grammatical genders (masculine der, feminine die, neuter das). Let us break them down cleanly.",
+          "teachingIntroTamil": "ஜெர்மனில் மூன்று பால்கள் உள்ளன: ஆண்பால் (der), பெண்பால் (die), பொதுப்பால் (das). எளிமையாகப் பார்ப்போம்.",
+          "grammarSections": [
+            {
+              "id": "de-g-nouns-articles",
+              "topicTag": "Nouns",
+              "title": "Nouns & Three Genders (der, die, das)",
+              "tamilTitle": "பெயர்ச்சொற்களும் மூன்று பால்களும்",
+              "explanationEnglish": "German nouns are capitalized and belong to one of three genders: Masculine (der), Feminine (die), or Neuter (das).",
+              "explanationTamil": "ஜெர்மன் பெயர்ச்சொற்கள் பெரிய எழுத்தில் தொடங்கும்: ஆண்பால் (der), பெண்பால் (die), பொதுப்பால் (das).",
+              "keyRuleEnglish": "der Mann (m.) · die Frau (f.) · das Buch (n.)",
+              "keyRuleTamil": "der (ஆ) · die (பெ) · das (பொது)",
+              "examples": [
+                {
+                  "original": "das Buch / die Katze",
+                  "pronunciation": "dahs bookh / dee KAHT-suh",
+                  "english": "the book (neuter) / the cat (feminine)",
+                  "tamil": "புத்தகம் / பூனை",
+                  "highlightNote": "Capitalized nouns with gender article",
+                  "audioText": "das Buch, die Katze"
+                }
+              ]
+            },
+            {
+              "id": "de-g-articles",
+              "topicTag": "Articles",
+              "title": "Definite & Indefinite Articles",
+              "tamilTitle": "சுட்டிடைச்சொற்கள் (the / a)",
+              "explanationEnglish": "Definite ('the'): der (m.), die (f.), das (n.), die (plural). Indefinite ('a/an'): ein (m. and n.), eine (f.).",
+              "explanationTamil": "'the' = der/die/das. 'a/an' = ein (ஆண் & பொது), eine (பெண்).",
+              "keyRuleEnglish": "the → der / die / das · a → ein / eine",
+              "keyRuleTamil": "the → der/die/das · ஒரு → ein / eine",
+              "examples": [
+                {
+                  "original": "ein Buch / eine Katze",
+                  "pronunciation": "ayn bookh / AY-nuh KAHT-suh",
+                  "english": "a book / a cat",
+                  "tamil": "ஒரு புத்தகம் / ஒரு பூனை",
+                  "highlightNote": "ein (neuter) vs eine (feminine)",
+                  "audioText": "ein Buch, eine Katze"
+                }
+              ]
+            },
+            {
+              "id": "de-g-plural",
+              "topicTag": "Singular & Plural",
+              "title": "Singular & Plural",
+              "tamilTitle": "ஒருமை மற்றும் பன்மை",
+              "explanationEnglish": "In plural, ALL genders share the article 'die'! Nouns form plurals with endings like -e, -er, or -n (often adding an umlaut: das Buch → die Bücher).",
+              "explanationTamil": "பன்மையில் அனைத்து பால்களுக்கும் 'die' என்ற ஒரே சொல் வரும்! சொற்களில் -e, -er, அல்லது உம்லாட் சேரும் (das Buch → die Bücher).",
+              "keyRuleEnglish": "Plural 'the' is ALWAYS 'die': das Buch → die Bücher",
+              "keyRuleTamil": "பன்மையில் எப்போதும் 'die': das Buch → die Bücher",
+              "examples": [
+                {
+                  "original": "die Bücher",
+                  "pronunciation": "dee BEW-kher",
+                  "english": "the books",
+                  "tamil": "புத்தகங்கள்",
+                  "highlightNote": "das → die (plural)",
+                  "audioText": "die Bücher"
+                }
+              ]
+            },
+            {
+              "id": "de-g-pronouns",
+              "topicTag": "Pronouns",
+              "title": "Subject Pronouns",
+              "tamilTitle": "பிரதிபெயர்ச்சொற்கள்",
+              "explanationEnglish": "ich (I), du (you), er (he), sie (she), es (it), wir (we), sie (they).",
+              "explanationTamil": "ich (நான்), du (நீ), er (அவன்), sie (அவள்), wir (நாங்கள்), sie (அவர்கள்).",
+              "keyRuleEnglish": "ich = I · du = you · er/sie = he/she · wir = we",
+              "keyRuleTamil": "ich (நான்) · du (நீ) · er/sie (அவன்/அவள்) · wir (நாங்கள்)",
+              "examples": [
+                {
+                  "original": "Wir lesen.",
+                  "pronunciation": "Veer LAY-zen.",
+                  "english": "We read.",
+                  "tamil": "நாங்கள் படிக்கிறோம்.",
+                  "highlightNote": "wir = we",
+                  "audioText": "Wir lesen."
+                }
+              ]
+            },
+            {
+              "id": "de-g-adjectives",
+              "topicTag": "Adjectives",
+              "title": "Adjectives",
+              "tamilTitle": "பெயரடைகள்",
+              "explanationEnglish": "After 'ist/sind' (is/are), German adjectives stay in their base form ('Das Buch ist rot'). Before a noun, they take a small ending like -e ('das rote Buch').",
+              "explanationTamil": "'ist' (உள்ளது) என்பதற்குப் பின் பெயரடை மாறாது ('Das Buch ist rot'). பெயர்ச்சொல்லுக்கு முன் வந்தால் '-e' சேரும் ('das rote Buch').",
+              "keyRuleEnglish": "Das Buch ist groß · das große Buch",
+              "keyRuleTamil": "Das Buch ist groß (பெரியது) · das große Buch (பெரிய புத்தகம்)",
+              "examples": [
+                {
+                  "original": "Das Buch ist rot.",
+                  "pronunciation": "Dahs bookh ist roht.",
+                  "english": "The book is red.",
+                  "tamil": "அந்தப் புத்தகம் சிவப்பாக உள்ளது.",
+                  "highlightNote": "Predicate adjective stays unchanged",
+                  "audioText": "Das Buch ist rot."
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "id": "de-g1-q1",
+              "type": "multiple_choice",
+              "prompt": "Which definite article is used for ALL plural nouns in German?",
+              "tamilPrompt": "ஜெர்மனில் அனைத்துப் பன்மைப் பெயர்ச்சொற்களுக்கும் வரும் சுட்டிடைச்சொல் எது?",
+              "options": [
+                "die",
+                "der",
+                "das",
+                "ein"
+              ],
+              "correctAnswer": "die",
+              "explanationEnglish": "Plural 'the' is always 'die' (e.g., die Bücher).",
+              "explanationTamil": "பன்மையில் எப்போதும் 'die' வரும்."
+            },
+            {
+              "id": "de-g1-q2",
+              "type": "multiple_choice",
+              "prompt": "What is the plural of 'das Buch' (the book)?",
+              "tamilPrompt": "'das Buch' என்பதன் பன்மை வடிவம் எது?",
+              "options": [
+                "die Bücher",
+                "der Buchs",
+                "ein Bücher",
+                "das Buches"
+              ],
+              "correctAnswer": "die Bücher",
+              "explanationEnglish": "Plural article 'die' + umlaut and -er ending → 'die Bücher'.",
+              "explanationTamil": "die + Bücher என்பதே சரியான பன்மை."
+            },
+            {
+              "id": "de-g1-q3",
+              "type": "multiple_choice",
+              "prompt": "Which pronoun means 'I'?",
+              "tamilPrompt": "'நான்' என்பதைக் குறிக்கும் ஜெர்மன் சொல் எது?",
+              "options": [
+                "ich",
+                "wir",
+                "du",
+                "er"
+              ],
+              "correctAnswer": "ich",
+              "explanationEnglish": "'Ich' means 'I'.",
+              "explanationTamil": "'Ich' என்றால் 'நான்'."
+            },
+            {
+              "id": "de-g1-q4",
+              "type": "multiple_choice",
+              "prompt": "How do you say 'a book' (Buch is neuter)?",
+              "tamilPrompt": "'ஒரு புத்தகம்' என்பதை ஜெர்மனில் எப்படிச் சொல்வது?",
+              "options": [
+                "ein Buch",
+                "eine Buch",
+                "die Buch",
+                "der Buch"
+              ],
+              "correctAnswer": "ein Buch",
+              "explanationEnglish": "Neuter nouns take 'ein' for 'a/an': 'ein Buch'.",
+              "explanationTamil": "'Buch' பொதுப்பால் என்பதால் 'ein Buch' என வரும்."
+            }
+          ]
+        },
+        {
+          "id": "de-gram-2",
+          "unitId": "de-unit-3",
+          "order": 10,
+          "type": "grammar",
+          "title": "Verbs, Tenses, V2 Structure, Questions & Negatives",
+          "tamilTitle": "வினை, காலங்கள், V2 அமைப்பு, வினா & எதிர்மறை",
+          "subtitle": "Grammar Topics 6–9: V2 verb-second rule, Present/Past/Future, and 'nicht'",
+          "estimatedMinutes": 11,
+          "passScore": 90,
+          "teachingIntroEnglish": "German has a super clear golden rule: in statements, the conjugated verb is ALWAYS the 2nd element (V2 rule)!",
+          "teachingIntroTamil": "ஜெர்மன் வாக்கியங்களின் தங்க விதி: சாதாரண வாக்கியத்தில் வினைச்சொல் எப்போதும் 2-வது இடத்தில் (V2) வரும்!",
+          "grammarSections": [
+            {
+              "id": "de-g-verbs-tenses",
+              "topicTag": "Present, Past & Future Tense",
+              "title": "Verbs & Present, Past, Future Tenses",
+              "tamilTitle": "வினைச்சொற்களும் மூன்று காலங்களும்",
+              "explanationEnglish": "1. Present: Ich trinke Wasser (I drink water). 2. Past (Perfekt): Ich habe Wasser getrunken (I drank water). 3. Future: Ich werde Wasser trinken (I will drink water).",
+              "explanationTamil": "1. நிகழ்காலம்: Ich trinke Wasser. 2. இறந்தகாலம்: Ich habe Wasser getrunken. 3. எதிர்காலம்: Ich werde Wasser trinken.",
+              "keyRuleEnglish": "Present: trinke · Past: habe ... getrunken · Future: werde ... trinken",
+              "keyRuleTamil": "நிகழ்: trinke · இறந்த: habe...getrunken · எதிர்: werde...trinken",
+              "examples": [
+                {
+                  "original": "Heute trinke ich Wasser. (Present)",
+                  "pronunciation": "HOY-tuh TRING-kuh ikh VAH-ser.",
+                  "english": "Today I drink water.",
+                  "tamil": "இன்று நான் தண்ணீர் குடிக்கிறேன்.",
+                  "highlightNote": "Verb 'trinke' stays in 2nd position!",
+                  "audioText": "Heute trinke ich Wasser."
+                },
+                {
+                  "original": "Gestern habe ich Wasser getrunken. (Past)",
+                  "pronunciation": "GEHS-tern HAH-buh ikh VAH-ser guh-TROONG-ken.",
+                  "english": "Yesterday I drank water.",
+                  "tamil": "நேற்று நான் தண்ணீர் குடித்தேன்.",
+                  "highlightNote": "habe (2nd pos) + getrunken (end)",
+                  "audioText": "Gestern habe ich Wasser getrunken."
+                },
+                {
+                  "original": "Morgen werde ich Wasser trinken. (Future)",
+                  "pronunciation": "MOHR-gen VEHR-duh ikh VAH-ser TRING-ken.",
+                  "english": "Tomorrow I will drink water.",
+                  "tamil": "நாளை நான் தண்ணீர் குடிப்பேன்.",
+                  "highlightNote": "werde (2nd pos) + trinken (end)",
+                  "audioText": "Morgen werde ich Wasser trinken."
+                }
+              ]
+            },
+            {
+              "id": "de-g-verbs-tag",
+              "topicTag": "Verbs",
+              "title": "Present Tense Verb Endings",
+              "tamilTitle": "நிகழ்கால வினை விகுதிகள்",
+              "explanationEnglish": "Take the verb stem (trink-) and add: ich trinke (-e), du trinkst (-st), er/sie trinkt (-t), wir trinken (-en).",
+              "explanationTamil": "ich (-e), du (-st), er/sie (-t), wir (-en) என வினை முடிவுகள் அமையும்.",
+              "keyRuleEnglish": "ich -e · du -st · er/sie -t · wir -en",
+              "keyRuleTamil": "ich (-e) · du (-st) · er/sie (-t) · wir (-en)",
+              "examples": [
+                {
+                  "original": "Du trinkst Wasser.",
+                  "pronunciation": "Doo tringkst VAH-ser.",
+                  "english": "You drink water.",
+                  "tamil": "நீ தண்ணீர் குடிக்கிறாய்.",
+                  "highlightNote": "du → -st",
+                  "audioText": "Du trinkst Wasser."
+                }
+              ]
+            },
+            {
+              "id": "de-g-structure",
+              "topicTag": "Sentence Structure",
+              "title": "V2 Sentence Structure",
+              "tamilTitle": "V2 வாக்கிய அமைப்பு (வினை 2-வது இடம்)",
+              "explanationEnglish": "In German statements, the conjugated verb is ALWAYS the second idea: 'Ich lese ein Buch' OR 'Heute lese ich ein Buch'.",
+              "explanationTamil": "எழுவாய் முதலில் இருந்தாலும், நேரம் முதலில் இருந்தாலும் வினைச்சொல் எப்போதும் 2-வது இடத்தில் இருக்கும்!",
+              "keyRuleEnglish": "Position 1 (Subject or Time) + Position 2 (Conjugated Verb) + Rest",
+              "keyRuleTamil": "இடம் 1 + இடம் 2 (வினைச்சொல்) + மீதி",
+              "examples": [
+                {
+                  "original": "Ich lese ein Buch.",
+                  "pronunciation": "Ikh LAY-zuh ayn bookh.",
+                  "english": "I read a book.",
+                  "tamil": "நான் ஒரு புத்தகம் படிக்கிறேன்.",
+                  "highlightNote": "lese is in position 2",
+                  "audioText": "Ich lese ein Buch."
+                }
+              ]
+            },
+            {
+              "id": "de-g-qn",
+              "topicTag": "Questions & Negative Sentences",
+              "title": "Questions (Verb First) & Negatives ('nicht')",
+              "tamilTitle": "வினா (வினை முதலில்) & எதிர்மறை ('nicht')",
+              "explanationEnglish": "To ask a yes/no question, put the verb FIRST: 'Trinkst du Wasser?'. To negate a verb or adjective, add 'nicht' after the verb: 'Ich trinke nicht'.",
+              "explanationTamil": "கேள்வி கேட்க வினைச்சொல்லை முதலில் வைக்கவும் ('Trinkst du Wasser?'). எதிர்மறைக்கு 'nicht' சேர்க்கவும் ('Ich trinke nicht').",
+              "keyRuleEnglish": "Question: Verb + Subject...? · Negative: Subject + Verb + nicht",
+              "keyRuleTamil": "வினா: வினை + எழுவாய்...? · எதிர்மறை: எழுவாய் + வினை + nicht",
+              "examples": [
+                {
+                  "original": "Trinkst du Wasser?",
+                  "pronunciation": "Tringkst doo VAH-ser?",
+                  "english": "Do you drink water?",
+                  "tamil": "நீ தண்ணீர் குடிக்கிறாயா?",
+                  "highlightNote": "Verb moves to position 1 for questions",
+                  "audioText": "Trinkst du Wasser?"
+                },
+                {
+                  "original": "Ich lese nicht.",
+                  "pronunciation": "Ikh LAY-zuh nikht.",
+                  "english": "I do not read.",
+                  "tamil": "நான் படிக்கவில்லை.",
+                  "highlightNote": "'nicht' negates the verb",
+                  "audioText": "Ich lese nicht."
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "id": "de-g2-q1",
+              "type": "multiple_choice",
+              "prompt": "In a standard German statement, where does the conjugated verb sit?",
+              "tamilPrompt": "சாதாரண ஜெர்மன் வாக்கியத்தில் வினைச்சொல் எத்தனையாவது இடத்தில் வரும்?",
+              "options": [
+                "Always in 2nd position (V2)",
+                "Always at the very end",
+                "Always in 1st position",
+                "After the object"
+              ],
+              "correctAnswer": "Always in 2nd position (V2)",
+              "explanationEnglish": "German statements obey the V2 rule: the conjugated verb sits in 2nd position.",
+              "explanationTamil": "ஜெர்மன் வாக்கியத்தில் வினைச்சொல் எப்போதும் 2-வது இடத்தில் வரும்."
+            },
+            {
+              "id": "de-g2-q2",
+              "type": "multiple_choice",
+              "prompt": "How do you form a yes/no question like 'Do you read?'",
+              "tamilPrompt": "'நீ படிக்கிறாயா?' என்ற கேள்வியை எப்படி அமைப்பீர்கள்?",
+              "options": [
+                "Liest du?",
+                "Du liest?",
+                "Nicht du liest?",
+                "Du nicht liest?"
+              ],
+              "correctAnswer": "Liest du?",
+              "explanationEnglish": "Move the verb to position 1 before the subject: 'Liest du?'",
+              "explanationTamil": "வினைச்சொல்லை முதலில் வைத்தால் வினாவாகும்: 'Liest du?'."
+            },
+            {
+              "id": "de-g2-q3",
+              "type": "multiple_choice",
+              "prompt": "Which word negates a verb in 'Ich lese ___' (I do not read)?",
+              "tamilPrompt": "'நான் படிக்கவில்லை' என்பதற்கு எதிர்மறைச் சொல் எது?",
+              "options": [
+                "nicht",
+                "no",
+                "pas",
+                "masen"
+              ],
+              "correctAnswer": "nicht",
+              "explanationEnglish": "'Nicht' negates verbs and adjectives in German.",
+              "explanationTamil": "'nicht' என்பது ஜெர்மனின் எதிர்மறைச் சொல்."
+            },
+            {
+              "id": "de-g2-q4",
+              "type": "multiple_choice",
+              "prompt": "Which sentence is in the Future tense?",
+              "tamilPrompt": "எதிர்கால வாக்கியம் எது?",
+              "options": [
+                "Morgen werde ich Wasser trinken.",
+                "Gestern habe ich Wasser getrunken.",
+                "Heute trinke ich Wasser.",
+                "Ich trinke nicht."
+              ],
+              "correctAnswer": "Morgen werde ich Wasser trinken.",
+              "explanationEnglish": "'Morgen' (tomorrow) + 'werde ... trinken' expresses the future tense.",
+              "explanationTamil": "'Morgen' (நாளை) + 'werde ... trinken' எதிர்காலம்."
+            }
+          ]
+        },
+        {
+          "id": "de-gram-exam",
+          "unitId": "de-unit-3",
+          "order": 11,
+          "type": "topic_exam",
+          "title": "German Grammar Mastery Exam",
+          "tamilTitle": "ஜெர்மன் இலக்கணத் தேர்ச்சித் தேர்வு",
+          "subtitle": "Level 3 Assessment · Covers der/die/das, tenses, V2 rule, questions & nicht (90% to pass)",
+          "estimatedMinutes": 8,
+          "passScore": 90,
+          "teachingIntroEnglish": "Test all 9 German grammar topics taught in Level 3. Score 90% or higher to advance to Stage 4!",
+          "teachingIntroTamil": "நிலை 3-இல் கற்ற ஜெர்மன் இலக்கணத் தலைப்புகள் அனைத்தையும் சோதிக்கும் தேர்வு. 90% மேல் மதிப்பெண் பெற்று அடுத்த நிலைக்குச் செல்லுங்கள்.",
+          "quiz": [
+            {
+              "id": "de-ge-q1",
+              "type": "multiple_choice",
+              "prompt": "Which definite article is used for ALL plural nouns in German?",
+              "tamilPrompt": "அனைத்துப் பன்மைப் பெயர்ச்சொற்களுக்கும் வரும் சுட்டிடைச்சொல் எது?",
+              "options": [
+                "die",
+                "der",
+                "das",
+                "ein"
+              ],
+              "correctAnswer": "die",
+              "explanationEnglish": "Every plural noun takes 'die' (e.g., die Bücher).",
+              "explanationTamil": "பன்மையில் எப்போதும் 'die' வரும்."
+            },
+            {
+              "id": "de-ge-q2",
+              "type": "multiple_choice",
+              "prompt": "Where does the conjugated verb sit in a standard German statement (V2 rule)?",
+              "tamilPrompt": "சாதாரண ஜெர்மன் வாக்கியத்தில் வினைச்சொல் எந்த இடத்தில் வரும்?",
+              "options": [
+                "2nd position",
+                "1st position",
+                "Always at the very end",
+                "Before the article"
+              ],
+              "correctAnswer": "2nd position",
+              "explanationEnglish": "In statements, the conjugated verb strictly sits in 2nd position (V2).",
+              "explanationTamil": "சாதாரண வாக்கியத்தில் வினைச்சொல் எப்போதும் 2-வது இடத்தில் வரும்."
+            },
+            {
+              "id": "de-ge-q3",
+              "type": "multiple_choice",
+              "prompt": "Which pronoun pairs with the verb ending -st (e.g., trinkst)?",
+              "tamilPrompt": "-st (trinkst) என்ற வினை முடிவு எந்த எழுவாயுடன் வரும்?",
+              "options": [
+                "du (you)",
+                "ich (I)",
+                "wir (we)",
+                "er (he)"
+              ],
+              "correctAnswer": "du (you)",
+              "explanationEnglish": "'du' always takes the -st verb ending: du trinkst.",
+              "explanationTamil": "'du' என்பதற்கு -st விகுதி வரும்: du trinkst."
+            },
+            {
+              "id": "de-ge-q4",
+              "type": "multiple_choice",
+              "prompt": "How do you form the past tense sentence 'Yesterday I drank water'?",
+              "tamilPrompt": "'நேற்று நான் தண்ணீர் குடித்தேன்' என்ற இறந்தகால வாக்கியம் எது?",
+              "options": [
+                "Gestern habe ich Wasser getrunken.",
+                "Morgen werde ich Wasser trinken.",
+                "Heute trinke ich Wasser.",
+                "Ich trinke nicht."
+              ],
+              "correctAnswer": "Gestern habe ich Wasser getrunken.",
+              "explanationEnglish": "'Gestern' (yesterday) + 'habe ... getrunken' forms the Perfekt past tense.",
+              "explanationTamil": "'Gestern' + 'habe ... getrunken' இறந்தகால வடிவம்."
+            },
+            {
+              "id": "de-ge-q5",
+              "type": "multiple_choice",
+              "prompt": "Which word negates a verb in German ('I do not read')?",
+              "tamilPrompt": "வினைச்சொல்லை எதிர்மறையாக்கும் ஜெர்மன் சொல் எது?",
+              "options": [
+                "nicht",
+                "das",
+                "ein",
+                "warum"
+              ],
+              "correctAnswer": "nicht",
+              "explanationEnglish": "'Nicht' negates verbs: 'Ich lese nicht.'",
+              "explanationTamil": "'nicht' என்பது எதிர்மறைச் சொல்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de-unit-4",
+      "stageNumber": 4,
+      "stageName": "Sentence Formation & Mastery",
+      "tamilStageName": "வாக்கிய உருவாக்கமும் தேர்ச்சியும்",
+      "description": "Construct German sentences obeying V2 word order and pass the final exam.",
+      "lessons": [
+        {
+          "id": "de-sent-1",
+          "unitId": "de-unit-4",
+          "order": 12,
+          "type": "sentence_formation",
+          "title": "German Sentence Formation & Final Exam",
+          "tamilTitle": "ஜெர்மன் வாக்கிய உருவாக்கம் & இறுதித் தேர்வு",
+          "subtitle": "Build statements, questions, and negatives with V2 precision",
+          "estimatedMinutes": 9,
+          "passScore": 90,
+          "teachingIntroEnglish": "Use the Sentence Builder to practice V2 word order, then pass the Final Mastery Quiz at 90%.",
+          "teachingIntroTamil": "V2 விதியைப் பின்பற்றி வாக்கியங்களை உருவாக்கி இறுதித் தேர்வில் வெற்றி பெறுங்கள்.",
+          "sentenceExercises": [
+            {
+              "id": "de-sb-1",
+              "promptEnglish": "Build: 'I drink water.'",
+              "promptTamil": "உருவாக்குக: 'நான் தண்ணீர் குடிக்கிறேன்.'",
+              "grammarFocus": "V2 Word Order",
+              "targetSentence": "Ich trinke Wasser",
+              "pronunciation": "Ikh TRING-kuh VAH-ser",
+              "audioText": "Ich trinke Wasser.",
+              "correctTokens": [
+                "Ich",
+                "trinke",
+                "Wasser"
+              ],
+              "distractorTokens": [
+                "trinkst",
+                "nicht"
+              ],
+              "explanationEnglish": "Subject (Ich) + Verb in 2nd position (trinke) + Object (Wasser).",
+              "explanationTamil": "Ich + trinke (2-வது இடம்) + Wasser."
+            },
+            {
+              "id": "de-sb-2",
+              "promptEnglish": "Build: 'Today I read a book.'",
+              "promptTamil": "உருவாக்குக: 'இன்று நான் ஒரு புத்தகம் படிக்கிறேன்.'",
+              "grammarFocus": "V2 Inversion (Time first → Verb stays 2nd!)",
+              "targetSentence": "Heute lese ich ein Buch",
+              "pronunciation": "HOY-tuh LAY-zuh ikh ayn bookh",
+              "audioText": "Heute lese ich ein Buch.",
+              "correctTokens": [
+                "Heute",
+                "lese",
+                "ich",
+                "ein",
+                "Buch"
+              ],
+              "distractorTokens": [
+                "liest",
+                "eine"
+              ],
+              "explanationEnglish": "When 'Heute' takes position 1, the verb 'lese' stays in position 2, so 'ich' moves to position 3!",
+              "explanationTamil": "'Heute' முதலில் வந்தால் வினை 'lese' 2-வது இடத்திலும், 'ich' 3-வது இடத்திலும் வரும்!"
+            }
+          ],
+          "quiz": [
+            {
+              "id": "de-s1-q1",
+              "type": "sentence_order",
+              "prompt": "Arrange the words to say: 'Do you drink water?'",
+              "tamilPrompt": "'நீ தண்ணீர் குடிக்கிறாயா?' என்ற கேள்வியை உருவாக்குங்கள்.",
+              "audioText": "Trinkst du Wasser?",
+              "correctAnswer": "Trinkst du Wasser",
+              "correctTokens": [
+                "Trinkst",
+                "du",
+                "Wasser"
+              ],
+              "distractorTokens": [
+                "ich",
+                "trinke"
+              ],
+              "explanationEnglish": "Yes/no questions place the verb 'Trinkst' first, followed by 'du'.",
+              "explanationTamil": "கேள்வியில் வினை 'Trinkst' முதலில் வரும்."
+            },
+            {
+              "id": "de-s1-q2",
+              "type": "sentence_order",
+              "prompt": "Arrange the words to say: 'The book is red.'",
+              "tamilPrompt": "'அந்தப் புத்தகம் சிவப்பாக உள்ளது' என்ற வாக்கியத்தை உருவாக்குங்கள்.",
+              "audioText": "Das Buch ist rot.",
+              "correctAnswer": "Das Buch ist rot",
+              "correctTokens": [
+                "Das",
+                "Buch",
+                "ist",
+                "rot"
+              ],
+              "distractorTokens": [
+                "Die",
+                "nicht"
+              ],
+              "explanationEnglish": "'Das Buch' (neuter) + 'ist' (is) + 'rot' (red).",
+              "explanationTamil": "Das Buch + ist + rot."
+            },
+            {
+              "id": "de-s1-q3",
+              "type": "multiple_choice",
+              "prompt": "What does 'Ich lese nicht' mean?",
+              "tamilPrompt": "'Ich lese nicht' என்பதன் பொருள் என்ன?",
+              "displayTarget": "Ich lese nicht.",
+              "audioText": "Ich lese nicht.",
+              "options": [
+                "I do not read.",
+                "I read a book.",
+                "Do I read?",
+                "Yesterday I read."
+              ],
+              "correctAnswer": "I do not read.",
+              "explanationEnglish": "'Nicht' negates the verb 'lese' (read).",
+              "explanationTamil": "'Ich lese nicht' என்றால் 'நான் படிக்கவில்லை'."
+            },
+            {
+              "id": "de-s1-q4",
+              "type": "multiple_choice",
+              "prompt": "Which sentence obeys the German V2 rule when starting with 'Heute' (today)?",
+              "tamilPrompt": "'Heute' (இன்று) எனத் தொடங்கும் சரியான V2 வாக்கியம் எது?",
+              "options": [
+                "Heute trinke ich Wasser.",
+                "Heute ich trinke Wasser.",
+                "Heute Wasser ich trinke.",
+                "Trinke heute ich Wasser."
+              ],
+              "correctAnswer": "Heute trinke ich Wasser.",
+              "explanationEnglish": "The verb 'trinke' stays strictly in the 2nd position right after 'Heute'.",
+              "explanationTamil": "'Heute'-க்குப் பிறகு 2-வது இடத்தில் 'trinke' வினைச்சொல் வர வேண்டும்."
+            }
+          ]
+        },
+        {
+          "id": "de-final-exam",
+          "unitId": "de-unit-4",
+          "order": 13,
+          "type": "topic_exam",
+          "title": "German Course Proficiency Exam",
+          "tamilTitle": "ஜெர்மன் முழுத் தேர்ச்சி இறுதித் தேர்வு",
+          "subtitle": "Level 4 Capstone Assessment · Umlauts, Vocabulary, V2 Grammar & Sentences (90% to pass)",
+          "estimatedMinutes": 9,
+          "passScore": 90,
+          "teachingIntroEnglish": "Final German mastery exam! Pass with 90% or higher across umlauts, vocabulary, V2 word order, questions, and negatives.",
+          "teachingIntroTamil": "ஜெர்மன் இறுதித் தேர்வு! 90% மேல் மதிப்பெண் பெற்று முழுத் தேர்ச்சி பெறுங்கள்.",
+          "quiz": [
+            {
+              "id": "de-fe-q1",
+              "type": "char_to_sound",
+              "prompt": "How is 'Ö' pronounced in 'Öl'?",
+              "tamilPrompt": "'Öl' என்பதில் Ö எவ்வாறு ஒலிக்கப்படுகிறது?",
+              "displayTarget": "Ö",
+              "audioText": "Öl",
+              "options": [
+                "Say 'eh' with lips rounded like 'oh'",
+                "Sharp 'ss' sound",
+                "Hard 'k' sound",
+                "Silent vowel"
+              ],
+              "correctAnswer": "Say 'eh' with lips rounded like 'oh'",
+              "explanationEnglish": "Ö shapes your lips like 'oh' while saying 'eh'.",
+              "explanationTamil": "'எ' ஒலியை வட்டமான 'ஒ' உதடுகளுடன் சொல்ல வேண்டும்."
+            },
+            {
+              "id": "de-fe-q2",
+              "type": "multiple_choice",
+              "prompt": "What does 'das Buch' mean?",
+              "tamilPrompt": "'das Buch' என்பதன் பொருள் என்ன?",
+              "displayTarget": "das Buch",
+              "audioText": "das Buch",
+              "options": [
+                "the book · புத்தகம்",
+                "the water · தண்ணீர்",
+                "thank you · நன்றி",
+                "hello · வணக்கம்"
+              ],
+              "correctAnswer": "the book · புத்தகம்",
+              "explanationEnglish": "'Das Buch' is neuter singular for the book.",
+              "explanationTamil": "'Das Buch' என்றால் 'புத்தகம்'."
+            },
+            {
+              "id": "de-fe-q3",
+              "type": "sentence_order",
+              "prompt": "Arrange the words using V2 order: 'Today I read a book.'",
+              "tamilPrompt": "V2 விதிப்படி உருவாக்குக: 'இன்று நான் ஒரு புத்தகம் படிக்கிறேன்.'",
+              "audioText": "Heute lese ich ein Buch.",
+              "correctAnswer": "Heute lese ich ein Buch",
+              "correctTokens": [
+                "Heute",
+                "lese",
+                "ich",
+                "ein",
+                "Buch"
+              ],
+              "distractorTokens": [
+                "liest",
+                "eine"
+              ],
+              "explanationEnglish": "With 'Heute' first, the verb 'lese' stays in position 2.",
+              "explanationTamil": "'Heute' முதலில் வர, 'lese' 2-வது இடத்தில் நிற்கும்."
+            },
+            {
+              "id": "de-fe-q4",
+              "type": "sentence_order",
+              "prompt": "Arrange the words to ask: 'Do you drink water?'",
+              "tamilPrompt": "'நீ தண்ணீர் குடிக்கிறாயா?' என்ற கேள்வியை உருவாக்குங்கள்.",
+              "audioText": "Trinkst du Wasser?",
+              "correctAnswer": "Trinkst du Wasser",
+              "correctTokens": [
+                "Trinkst",
+                "du",
+                "Wasser"
+              ],
+              "distractorTokens": [
+                "trinke",
+                "nicht"
+              ],
+              "explanationEnglish": "Yes/no questions put the verb 'Trinkst' first.",
+              "explanationTamil": "வினாவில் வினை 'Trinkst' முதலில் வரும்."
+            },
+            {
+              "id": "de-fe-q5",
+              "type": "multiple_choice",
+              "prompt": "Which sentence means 'Tomorrow I will drink water'?",
+              "tamilPrompt": "'நாளை நான் தண்ணீர் குடிப்பேன்' என்பதற்கான வாக்கியம் எது?",
+              "options": [
+                "Morgen werde ich Wasser trinken.",
+                "Gestern habe ich Wasser getrunken.",
+                "Ich lese nicht.",
+                "Das Buch ist rot."
+              ],
+              "correctAnswer": "Morgen werde ich Wasser trinken.",
+              "explanationEnglish": "'Morgen' (tomorrow) + 'werde ... trinken' forms the future tense.",
+              "explanationTamil": "'Morgen' + 'werde ... trinken' எதிர்கால வாக்கியம்."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

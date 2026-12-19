@@ -1,0 +1,410 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global Safety Net: Default-deny catch-all
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // --- Pillar 3: Hardened Global Helpers ---
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedUser() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isValidCourseId(courseId) {
+      return courseId is string && courseId in ['spanish', 'japanese', 'french', 'german'];
+    }
+
+    function isValidUserProfile(data, userId) {
+      return data.keys().hasAll([
+          'uid',
+          'email',
+          'displayName',
+          'collegeCourse',
+          'knownLanguages',
+          'preferredLanguages',
+          'onboardingAnswers',
+          'onboardingCompleted',
+          'activeLanguageId',
+          'showTamilExplanations',
+          'speechRate',
+          'totalXp',
+          'dailyGoalXp',
+          'todayXp',
+          'todayDate',
+          'streakDays',
+          'studiedDates',
+          'reminderEnabled',
+          'reminderTime',
+          'createdAt',
+          'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'uid',
+          'email',
+          'displayName',
+          'fullName',
+          'learnerAge',
+          'germanLevel',
+          'collegeCourse',
+          'knownLanguages',
+          'preferredLanguages',
+          'onboardingAnswers',
+          'onboardingCompleted',
+          'activeLanguageId',
+          'showTamilExplanations',
+          'explanationLanguage',
+          'teacherCharacter',
+          'teacherAge',
+          'avatarId',
+          'playbackSpeed',
+          'speechRate',
+          'totalXp',
+          'dailyGoalXp',
+          'todayXp',
+          'todayDate',
+          'streakDays',
+          'lastStudyDate',
+          'studiedDates',
+          'reminderEnabled',
+          'reminderTime',
+          'createdAt',
+          'updatedAt'
+        ]) &&
+        isValidId(data.uid) &&
+        data.uid == request.auth.uid &&
+        data.uid == userId &&
+        data.email is string && data.email.size() >= 3 && data.email.size() <= 254 &&
+        data.displayName is string && data.displayName.size() <= 120 &&
+        (!('fullName' in data) || (data.fullName is string && data.fullName.size() >= 1 && data.fullName.size() <= 120)) &&
+        (!('learnerAge' in data) || (data.learnerAge is int && data.learnerAge >= 5 && data.learnerAge <= 100)) &&
+        (!('germanLevel' in data) || (data.germanLevel is string && data.germanLevel in ['Complete Beginner', 'Beginner', 'Intermediate'])) &&
+        data.collegeCourse is string && data.collegeCourse.size() <= 100 &&
+        data.knownLanguages is list && data.knownLanguages.size() <= 10 &&
+        (data.knownLanguages.size() == 0 || (data.knownLanguages[0] is string && data.knownLanguages[0].size() >= 1 && data.knownLanguages[0].size() <= 50)) &&
+        data.preferredLanguages is list && data.preferredLanguages.size() <= 4 &&
+        data.preferredLanguages.hasOnly(['spanish', 'japanese', 'french', 'german']) &&
+        data.onboardingAnswers is map && data.onboardingAnswers.keys().size() <= 24 &&
+        data.onboardingCompleted is bool &&
+        (!data.onboardingCompleted || (
+          data.collegeCourse.size() >= 2 &&
+          (data.preferredLanguages.size() >= 1 || ('q2' in data.onboardingAnswers))
+        )) &&
+        isValidCourseId(data.activeLanguageId) &&
+        data.showTamilExplanations is bool &&
+        (!('explanationLanguage' in data) || (data.explanationLanguage is string && data.explanationLanguage in ['tamil', 'english', 'hindi', 'telugu', 'malayalam', 'bilingual'])) &&
+        (!('teacherCharacter' in data) || (data.teacherCharacter is string && data.teacherCharacter in ['male', 'female'])) &&
+        (!('teacherAge' in data) || (data.teacherAge is int && data.teacherAge in [25, 35])) &&
+        (!('avatarId' in data) || (data.avatarId is string && data.avatarId.size() >= 1 && data.avatarId.size() <= 50)) &&
+        (!('playbackSpeed' in data) || ((data.playbackSpeed is int || data.playbackSpeed is float) && data.playbackSpeed >= 0.5 && data.playbackSpeed <= 2.0)) &&
+        data.speechRate is string && data.speechRate in ['normal', 'slow'] &&
+        data.totalXp is int && data.totalXp >= 0 && data.totalXp <= 10000000 &&
+        data.dailyGoalXp is int && data.dailyGoalXp >= 10 && data.dailyGoalXp <= 500 &&
+        data.todayXp is int && data.todayXp >= 0 && data.todayXp <= 100000 &&
+        data.todayDate is string && data.todayDate.size() == 10 && data.todayDate.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$') &&
+        data.streakDays is int && data.streakDays >= 0 && data.streakDays <= 10000 &&
+        (!('lastStudyDate' in data) || (data.lastStudyDate is string && data.lastStudyDate.size() == 10 && data.lastStudyDate.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$'))) &&
+        data.studiedDates is list && data.studiedDates.size() <= 30 &&
+        (data.studiedDates.size() == 0 || (data.studiedDates[0] is string && data.studiedDates[0].size() == 10)) &&
+        data.reminderEnabled is bool &&
+        data.reminderTime is string && data.reminderTime.size() == 5 && data.reminderTime.matches('^[0-9]{2}:[0-9]{2}$') &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidCourseProgress(data, userId, languageId) {
+      return data.keys().hasAll(['uid', 'languageId', 'lessons', 'flashcards', 'updatedAt']) &&
+        data.keys().hasOnly(['uid', 'languageId', 'lessons', 'flashcards', 'updatedAt']) &&
+        isValidId(data.uid) &&
+        data.uid == request.auth.uid &&
+        data.uid == userId &&
+        isValidCourseId(data.languageId) &&
+        data.languageId == languageId &&
+        data.lessons is map && data.lessons.keys().size() <= 60 &&
+        data.flashcards is map && data.flashcards.keys().size() <= 500 &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidTestHistory(data, userId) {
+      return data.keys().hasAll([
+          'uid',
+          'languageId',
+          'lessonId',
+          'lessonTitle',
+          'scoreMarks',
+          'totalMarks',
+          'scorePercent',
+          'passed',
+          'submittedAt',
+          'createdAt'
+        ]) &&
+        data.keys().hasOnly([
+          'uid',
+          'languageId',
+          'lessonId',
+          'lessonTitle',
+          'scoreMarks',
+          'totalMarks',
+          'scorePercent',
+          'passed',
+          'submittedAt',
+          'createdAt'
+        ]) &&
+        isValidId(data.uid) &&
+        data.uid == request.auth.uid &&
+        data.uid == userId &&
+        isValidCourseId(data.languageId) &&
+        data.lessonId is string && data.lessonId.size() >= 1 && data.lessonId.size() <= 80 &&
+        data.lessonTitle is string && data.lessonTitle.size() >= 1 && data.lessonTitle.size() <= 150 &&
+        data.scoreMarks is int && data.scoreMarks >= 0 && data.scoreMarks <= 100 &&
+        data.totalMarks is int && data.totalMarks >= 1 && data.totalMarks <= 100 &&
+        data.scorePercent is int && data.scorePercent >= 0 && data.scorePercent <= 100 &&
+        data.passed is bool &&
+        data.submittedAt is string && data.submittedAt.size() >= 10 && data.submittedAt.size() <= 40 &&
+        data.createdAt is timestamp;
+    }
+
+    function isValidLeaderboardEntry(data, userId) {
+      return data.keys().hasAll([
+          'uid',
+          'displayName',
+          'collegeCourse',
+          'activeLanguageId',
+          'totalXp',
+          'streakDays',
+          'completedLessonsCount',
+          'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'uid',
+          'displayName',
+          'photoUrl',
+          'collegeCourse',
+          'activeLanguageId',
+          'totalXp',
+          'streakDays',
+          'completedLessonsCount',
+          'mascotAvatar',
+          'updatedAt'
+        ]) &&
+        isValidId(data.uid) &&
+        data.uid == request.auth.uid &&
+        data.uid == userId &&
+        data.displayName is string && data.displayName.size() <= 120 &&
+        (!('photoUrl' in data) || (data.photoUrl is string && data.photoUrl.size() <= 500 && (data.photoUrl == '' || data.photoUrl.matches('^https://[a-zA-Z0-9._-]+(:[0-9]+)?(/.*)?$')))) &&
+        data.collegeCourse is string && data.collegeCourse.size() <= 100 &&
+        isValidCourseId(data.activeLanguageId) &&
+        data.totalXp is int && data.totalXp >= 0 && data.totalXp <= 10000000 &&
+        data.streakDays is int && data.streakDays >= 0 && data.streakDays <= 10000 &&
+        data.completedLessonsCount is int && data.completedLessonsCount >= 0 && data.completedLessonsCount <= 1000 &&
+        (!('mascotAvatar' in data) || (data.mascotAvatar is string && data.mascotAvatar.size() <= 50)) &&
+        data.updatedAt is timestamp;
+    }
+
+    // --- Collection: /users/{userId} (Strict Owner-Only PII) ---
+    match /users/{userId} {
+      allow get: if isSignedIn() && isVerifiedUser() && isValidId(userId) && isOwner(userId);
+      allow list: if false;
+
+      allow create: if isSignedIn() &&
+        isVerifiedUser() &&
+        isValidId(userId) &&
+        isOwner(userId) &&
+        isValidUserProfile(incoming(), userId) &&
+        incoming().createdAt == request.time &&
+        incoming().updatedAt == request.time;
+
+      allow update: if isSignedIn() &&
+        isVerifiedUser() &&
+        isValidId(userId) &&
+        isOwner(userId) &&
+        isValidUserProfile(incoming(), userId) &&
+        incoming().uid == existing().uid &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().updatedAt == request.time &&
+        (
+          // Action 1: Complete or update onboarding profile & preferences
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'displayName',
+            'fullName',
+            'learnerAge',
+            'germanLevel',
+            'email',
+            'collegeCourse',
+            'knownLanguages',
+            'preferredLanguages',
+            'onboardingAnswers',
+            'onboardingCompleted',
+            'activeLanguageId',
+            'showTamilExplanations',
+            'explanationLanguage',
+            'teacherCharacter',
+            'teacherAge',
+            'avatarId',
+            'playbackSpeed',
+            'speechRate',
+            'dailyGoalXp',
+            'reminderEnabled',
+            'reminderTime',
+            'updatedAt'
+          ]) ||
+          // Action 2: Sync study XP, streak, and learning preferences
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'fullName',
+            'learnerAge',
+            'germanLevel',
+            'activeLanguageId',
+            'showTamilExplanations',
+            'explanationLanguage',
+            'teacherCharacter',
+            'teacherAge',
+            'avatarId',
+            'playbackSpeed',
+            'speechRate',
+            'totalXp',
+            'dailyGoalXp',
+            'todayXp',
+            'todayDate',
+            'streakDays',
+            'lastStudyDate',
+            'studiedDates',
+            'reminderEnabled',
+            'reminderTime',
+            'updatedAt'
+          ])
+        );
+
+      allow delete: if false;
+
+      // --- Subcollection: /users/{userId}/courseProgress/{languageId} ---
+      match /courseProgress/{languageId} {
+        allow get: if isSignedIn() &&
+          isVerifiedUser() &&
+          isValidId(userId) &&
+          isValidCourseId(languageId) &&
+          isOwner(userId) &&
+          exists(/databases/$(database)/documents/users/$(userId));
+
+        allow list: if isSignedIn() &&
+          isVerifiedUser() &&
+          isOwner(userId) &&
+          existing().uid == request.auth.uid;
+
+        allow create: if isSignedIn() &&
+          isVerifiedUser() &&
+          isValidId(userId) &&
+          isValidCourseId(languageId) &&
+          isOwner(userId) &&
+          isValidCourseProgress(incoming(), userId, languageId) &&
+          incoming().updatedAt == request.time &&
+          exists(/databases/$(database)/documents/users/$(userId)) &&
+          get(/databases/$(database)/documents/users/$(userId)).data.uid == request.auth.uid;
+
+        allow update: if isSignedIn() &&
+          isVerifiedUser() &&
+          isValidId(userId) &&
+          isValidCourseId(languageId) &&
+          isOwner(userId) &&
+          isValidCourseProgress(incoming(), userId, languageId) &&
+          incoming().uid == existing().uid &&
+          incoming().languageId == existing().languageId &&
+          incoming().updatedAt == request.time &&
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'lessons',
+            'flashcards',
+            'updatedAt'
+          ]) &&
+          exists(/databases/$(database)/documents/users/$(userId)) &&
+          get(/databases/$(database)/documents/users/$(userId)).data.uid == request.auth.uid;
+
+        allow delete: if isSignedIn() &&
+          isVerifiedUser() &&
+          isValidId(userId) &&
+          isValidCourseId(languageId) &&
+          isOwner(userId) &&
+          exists(/databases/$(database)/documents/users/$(userId));
+      }
+
+      // --- Subcollection: /users/{userId}/testHistory/{attemptId} ---
+      match /testHistory/{attemptId} {
+        allow get: if isSignedIn() &&
+          isVerifiedUser() &&
+          isValidId(userId) &&
+          isValidId(attemptId) &&
+          isOwner(userId) &&
+          exists(/databases/$(database)/documents/users/$(userId));
+
+        allow list: if isSignedIn() &&
+          isVerifiedUser() &&
+          isOwner(userId) &&
+          existing().uid == request.auth.uid;
+
+        allow create: if isSignedIn() &&
+          isVerifiedUser() &&
+          isValidId(userId) &&
+          isValidId(attemptId) &&
+          isOwner(userId) &&
+          isValidTestHistory(incoming(), userId) &&
+          incoming().createdAt == request.time &&
+          exists(/databases/$(database)/documents/users/$(userId)) &&
+          get(/databases/$(database)/documents/users/$(userId)).data.uid == request.auth.uid;
+
+        allow update, delete: if false;
+      }
+    }
+
+    // --- Collection: /leaderboard/{userId} (Registered Users Directory) ---
+    match /leaderboard/{userId} {
+      allow get, list: if isSignedIn();
+
+      allow create: if isSignedIn() &&
+        isVerifiedUser() &&
+        isValidId(userId) &&
+        isOwner(userId) &&
+        isValidLeaderboardEntry(incoming(), userId) &&
+        incoming().updatedAt == request.time;
+
+      allow update: if isSignedIn() &&
+        isVerifiedUser() &&
+        isValidId(userId) &&
+        isOwner(userId) &&
+        isValidLeaderboardEntry(incoming(), userId) &&
+        incoming().uid == existing().uid &&
+        incoming().updatedAt == request.time &&
+        incoming().diff(existing()).affectedKeys().hasOnly([
+          'displayName',
+          'photoUrl',
+          'collegeCourse',
+          'activeLanguageId',
+          'totalXp',
+          'streakDays',
+          'completedLessonsCount',
+          'mascotAvatar',
+          'updatedAt'
+        ]);
+
+      allow delete: if false;
+    }
+  }
+}
